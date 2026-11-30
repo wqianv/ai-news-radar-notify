@@ -1,83 +1,1204 @@
 {
-  "generated_at": "2026-11-29T03:30:40.815448Z",
+  "generated_at": "2026-11-30T03:58:47.157950Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_0c37f42281b2",
-      "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-      "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-      "primary_url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-      "source": "公众号：MiniMax",
-      "source_name": "AI HOT",
+      "story_id": "story_287fd0487313",
+      "title": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
+      "url": "https://www.aibase.com/news/32586",
+      "primary_url": "https://www.aibase.com/news/32586",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "d13806a6b2b720022f0131290aa5f5a9dd87c369",
-          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-          "source": "公众号：MiniMax",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-11-28T12:52:31Z"
+          "id": "058d65306ff29900ded6d275d06c526deb7a233b",
+          "title": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
+          "url": "https://www.aibase.com/news/32586",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "14c4c1e1ef58c910613fb40f31f93cb33651266b",
+          "title": "ChatGPT 上线四周年周活达 12 亿，Claude Code 企业渗透率升至 58%",
+          "url": "https://www.aibase.com/zh/news/32586",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         }
       ],
-      "source_count": 1,
+      "source_count": 2,
       "source_names": [
-        "公众号：MiniMax"
+        "AIbase",
+        "Readhub · AI"
       ],
       "items": [
         {
-          "id": "d13806a6b2b720022f0131290aa5f5a9dd87c369",
-          "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-          "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-          "source": "公众号：MiniMax",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-11-28T12:52:31Z"
+          "id": "058d65306ff29900ded6d275d06c526deb7a233b",
+          "title": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
+          "url": "https://www.aibase.com/news/32586",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "14c4c1e1ef58c910613fb40f31f93cb33651266b",
+          "title": "ChatGPT 上线四周年周活达 12 亿，Claude Code 企业渗透率升至 58%",
+          "url": "https://www.aibase.com/zh/news/32586",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.69,
-      "importance": 0.69,
-      "importance_score": 0.69,
-      "importance_label": "值得关注",
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.3902,
-        "story_heat": 0.0
+        "recency": 1.0,
+        "story_heat": 0.25
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-11-28T12:52:31Z",
-      "latest_at": "2026-11-28T12:52:31Z",
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
       "primary_item": {
-        "id": "d13806a6b2b720022f0131290aa5f5a9dd87c369",
-        "title": "MiniMax 评估内部模型逆向能力：200 万行 Rust 克隆知名二进制分析软件",
-        "url": "https://aihot.news/items/j903zx9d0v80rsxi3aw7yj12s",
-        "source": "公众号：MiniMax",
-        "source_name": "AI HOT"
+        "id": "058d65306ff29900ded6d275d06c526deb7a233b",
+        "title": "ChatGPT上线四周年周活达12亿，Claude Code企业渗透率升至58%",
+        "url": "https://www.aibase.com/news/32586",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_79f14130ff7d",
-      "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
-      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
-      "primary_url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+      "story_id": "story_c2a4f085eac6",
+      "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5进入倒计时",
+      "url": "https://www.aibase.com/news/32596",
+      "primary_url": "https://www.aibase.com/news/32596",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "2994a91c80a1b092d12ab2fab674653f3e614782",
+          "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5进入倒计时",
+          "url": "https://www.aibase.com/news/32596",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "ada2e2a0903a3921acb2e4f61bf454221127799b",
+          "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5 进入倒计时",
+          "url": "https://www.aibase.com/zh/news/32596",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "2994a91c80a1b092d12ab2fab674653f3e614782",
+          "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5进入倒计时",
+          "url": "https://www.aibase.com/news/32596",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "ada2e2a0903a3921acb2e4f61bf454221127799b",
+          "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5 进入倒计时",
+          "url": "https://www.aibase.com/zh/news/32596",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "2994a91c80a1b092d12ab2fab674653f3e614782",
+        "title": "HungerG 揭开神秘面纱，阶跃星辰新一代旗舰模型 Step5进入倒计时",
+        "url": "https://www.aibase.com/news/32596",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_8bf7f7a31a97",
+      "title": "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%",
+      "url": "https://www.aibase.com/news/32591",
+      "primary_url": "https://www.aibase.com/news/32591",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "4ea5dcef9caaed8606fd99ceb10ba6f14e596f77",
+          "title": "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%",
+          "url": "https://www.aibase.com/news/32591",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "b151f474bbd4f9aebdce5e19080be226f9d8ce07",
+          "title": "MiniMax 披露内部模型评估：调度 2000 个智能体，软件逆向还原率超 90%",
+          "url": "https://www.aibase.com/zh/news/32591",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "4ea5dcef9caaed8606fd99ceb10ba6f14e596f77",
+          "title": "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%",
+          "url": "https://www.aibase.com/news/32591",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "b151f474bbd4f9aebdce5e19080be226f9d8ce07",
+          "title": "MiniMax 披露内部模型评估：调度 2000 个智能体，软件逆向还原率超 90%",
+          "url": "https://www.aibase.com/zh/news/32591",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "4ea5dcef9caaed8606fd99ceb10ba6f14e596f77",
+        "title": "MiniMax披露内部模型评估:调度2000个智能体，软件逆向还原率超90%",
+        "url": "https://www.aibase.com/news/32591",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_4cd8f1e8c5e2",
+      "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
+      "url": "https://www.aibase.com/news/32595",
+      "primary_url": "https://www.aibase.com/news/32595",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "8f078a71e819b2a7eecc49e157e6e7a354f66364",
+          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
+          "url": "https://www.aibase.com/news/32595",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "a8e9c4b4828461177587f73ebd5bee5fec2f9f2e",
+          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
+          "url": "https://www.aibase.com/zh/news/32595",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "8f078a71e819b2a7eecc49e157e6e7a354f66364",
+          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
+          "url": "https://www.aibase.com/news/32595",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "a8e9c4b4828461177587f73ebd5bee5fec2f9f2e",
+          "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
+          "url": "https://www.aibase.com/zh/news/32595",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "8f078a71e819b2a7eecc49e157e6e7a354f66364",
+        "title": "教育部发布中小学生 AI 素养框架：四个维度 12 项指标，分小学初中高中三学段培养",
+        "url": "https://www.aibase.com/news/32595",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_4d088b87835c",
+      "title": "用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问",
+      "url": "https://www.aibase.com/news/32593",
+      "primary_url": "https://www.aibase.com/news/32593",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "7ee950f502628fd0066962a3c795784cae7c2168",
+          "title": "用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问",
+          "url": "https://www.aibase.com/news/32593",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "1fb48fdc8cd1de4f2bcf19778d3f004121c0a917",
+          "title": "用 AI 转录约会并生成「情报报告」后被封号，消费级 AI 的隐私与伦理边界再受拷问",
+          "url": "https://www.aibase.com/zh/news/32593",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "7ee950f502628fd0066962a3c795784cae7c2168",
+          "title": "用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问",
+          "url": "https://www.aibase.com/news/32593",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "1fb48fdc8cd1de4f2bcf19778d3f004121c0a917",
+          "title": "用 AI 转录约会并生成「情报报告」后被封号，消费级 AI 的隐私与伦理边界再受拷问",
+          "url": "https://www.aibase.com/zh/news/32593",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "7ee950f502628fd0066962a3c795784cae7c2168",
+        "title": "用AI转录约会并生成“情报报告”后被封号，消费级AI的隐私与伦理边界再受拷问",
+        "url": "https://www.aibase.com/news/32593",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_dae4613fed64",
+      "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次",
+      "url": "https://www.aibase.com/news/32587",
+      "primary_url": "https://www.aibase.com/news/32587",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "50c939a692ca0d12e042f53c8f132170e09ba921",
+          "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次",
+          "url": "https://www.aibase.com/news/32587",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "c1a71d72ececb79b000bbbca16f2e490e6769ea8",
+          "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至 20 次",
+          "url": "https://www.aibase.com/zh/news/32587",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "50c939a692ca0d12e042f53c8f132170e09ba921",
+          "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次",
+          "url": "https://www.aibase.com/news/32587",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "c1a71d72ececb79b000bbbca16f2e490e6769ea8",
+          "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至 20 次",
+          "url": "https://www.aibase.com/zh/news/32587",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "50c939a692ca0d12e042f53c8f132170e09ba921",
+        "title": "苹果收紧 Siri AI 使用额度，免费用户单设备每日额度降至20次",
+        "url": "https://www.aibase.com/news/32587",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_25d9be387478",
+      "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
+      "url": "https://www.aibase.com/news/32588",
+      "primary_url": "https://www.aibase.com/news/32588",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c1e98056b61bd0eeb4bfee56cf4ebf0142817068",
+          "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
+          "url": "https://www.aibase.com/news/32588",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "c400115f09c4a03030df2e361808efa0ecaba4f6",
+          "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
+          "url": "https://www.aibase.com/zh/news/32588",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "c1e98056b61bd0eeb4bfee56cf4ebf0142817068",
+          "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
+          "url": "https://www.aibase.com/news/32588",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "c400115f09c4a03030df2e361808efa0ecaba4f6",
+          "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
+          "url": "https://www.aibase.com/zh/news/32588",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "c1e98056b61bd0eeb4bfee56cf4ebf0142817068",
+        "title": "谷歌电子电气工程师年薪超 40 万美元：AI 浪潮中被忽视的高薪硬件岗位",
+        "url": "https://www.aibase.com/news/32588",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_40d23ef16df8",
+      "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
+      "url": "https://www.aibase.com/news/32594",
+      "primary_url": "https://www.aibase.com/news/32594",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "0005a12062cccb3ecc23429c2b84fdbcf33b87f6",
+          "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
+          "url": "https://www.aibase.com/news/32594",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "68735919b10817046060ce2c618a5def900ee5c3",
+          "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
+          "url": "https://www.aibase.com/zh/news/32594",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "AIbase",
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "0005a12062cccb3ecc23429c2b84fdbcf33b87f6",
+          "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
+          "url": "https://www.aibase.com/news/32594",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        },
+        {
+          "id": "68735919b10817046060ce2c618a5def900ee5c3",
+          "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
+          "url": "https://www.aibase.com/zh/news/32594",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "industry",
+      "reasons": [
+        "multi_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "0005a12062cccb3ecc23429c2b84fdbcf33b87f6",
+        "title": "韩国满分考生 AI 作弊疑案调查升级：警方查扣其生前手机开展数字取证",
+        "url": "https://www.aibase.com/news/32594",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_f5790cec95bf",
+      "title": "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命",
+      "url": "https://www.aibase.com/news/32584",
+      "primary_url": "https://www.aibase.com/news/32584",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "f3dc04afe6b38418e16d111277d5368266ef398a",
+          "title": "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命",
+          "url": "https://www.aibase.com/news/32584",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "f3dc04afe6b38418e16d111277d5368266ef398a",
+          "title": "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命",
+          "url": "https://www.aibase.com/news/32584",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "f3dc04afe6b38418e16d111277d5368266ef398a",
+        "title": "Anthropic 封禁 Claude 协助游戏逆向：《GTA 6》非官方 PC 移植开发者转用本地 AI 续命",
+        "url": "https://www.aibase.com/news/32584",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_64be30281aa6",
+      "title": "ChatGPT 上线四周年：每周超 12 亿人在用，从聊天框一路干成“工作搭子”",
+      "url": "https://www.aibase.com/news/32592",
+      "primary_url": "https://www.aibase.com/news/32592",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "bb6476aeaa2d0665b148388302dd6efc0f39fac9",
+          "title": "ChatGPT 上线四周年：每周超 12 亿人在用，从聊天框一路干成“工作搭子”",
+          "url": "https://www.aibase.com/news/32592",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "bb6476aeaa2d0665b148388302dd6efc0f39fac9",
+          "title": "ChatGPT 上线四周年：每周超 12 亿人在用，从聊天框一路干成“工作搭子”",
+          "url": "https://www.aibase.com/news/32592",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "bb6476aeaa2d0665b148388302dd6efc0f39fac9",
+        "title": "ChatGPT 上线四周年：每周超 12 亿人在用，从聊天框一路干成“工作搭子”",
+        "url": "https://www.aibase.com/news/32592",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_4addb2150c9a",
+      "title": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
+      "url": "https://www.aibase.com/news/32585",
+      "primary_url": "https://www.aibase.com/news/32585",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "92cb3fba9c981bdd4dd2f6a0e96a9af2dd5174a5",
+          "title": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
+          "url": "https://www.aibase.com/news/32585",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "92cb3fba9c981bdd4dd2f6a0e96a9af2dd5174a5",
+          "title": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
+          "url": "https://www.aibase.com/news/32585",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "92cb3fba9c981bdd4dd2f6a0e96a9af2dd5174a5",
+        "title": "Claude 拒绝协助《GTA6》PC 移植，开发者转向本地 AI",
+        "url": "https://www.aibase.com/news/32585",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_0b6019bffea3",
+      "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
+      "url": "https://www.aibase.com/news/32582",
+      "primary_url": "https://www.aibase.com/news/32582",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d76107bf8f9dd3267cfaa2f6210ad441a1aa37db",
+          "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
+          "url": "https://www.aibase.com/news/32582",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d76107bf8f9dd3267cfaa2f6210ad441a1aa37db",
+          "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
+          "url": "https://www.aibase.com/news/32582",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "d76107bf8f9dd3267cfaa2f6210ad441a1aa37db",
+        "title": "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密",
+        "url": "https://www.aibase.com/news/32582",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_3e1c5e5350aa",
+      "title": "SK 目标扩容 K-AI 联盟至 100 家企业：打造 100 万亿韩元 AI 生态",
+      "url": "https://www.aibase.com/news/32590",
+      "primary_url": "https://www.aibase.com/news/32590",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ee89597a0cdfb0c666a51c4638d1d5f1072a36ba",
+          "title": "SK 目标扩容 K-AI 联盟至 100 家企业：打造 100 万亿韩元 AI 生态",
+          "url": "https://www.aibase.com/news/32590",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ee89597a0cdfb0c666a51c4638d1d5f1072a36ba",
+          "title": "SK 目标扩容 K-AI 联盟至 100 家企业：打造 100 万亿韩元 AI 生态",
+          "url": "https://www.aibase.com/news/32590",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "ee89597a0cdfb0c666a51c4638d1d5f1072a36ba",
+        "title": "SK 目标扩容 K-AI 联盟至 100 家企业：打造 100 万亿韩元 AI 生态",
+        "url": "https://www.aibase.com/news/32590",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_49fd564e881c",
+      "title": "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门",
+      "url": "https://www.aibase.com/news/32583",
+      "primary_url": "https://www.aibase.com/news/32583",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "486218b7ae99421ace3295bda794c07a476b712f",
+          "title": "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门",
+          "url": "https://www.aibase.com/news/32583",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "486218b7ae99421ace3295bda794c07a476b712f",
+          "title": "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门",
+          "url": "https://www.aibase.com/news/32583",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "486218b7ae99421ace3295bda794c07a476b712f",
+        "title": "一份技术报告专门辟出一节给芯片厂商提建议，英伟达 CEO 为此亲自登门",
+        "url": "https://www.aibase.com/news/32583",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_2d33b474bae9",
+      "title": "没有入局大模型，张朝阳:现在回头看，搜狐这个决定是庆幸的",
+      "url": "https://www.aibase.com/news/32581",
+      "primary_url": "https://www.aibase.com/news/32581",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "e42451bdb06677e9d6743fe63a3c885ea782bbd3",
+          "title": "没有入局大模型，张朝阳:现在回头看，搜狐这个决定是庆幸的",
+          "url": "https://www.aibase.com/news/32581",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "e42451bdb06677e9d6743fe63a3c885ea782bbd3",
+          "title": "没有入局大模型，张朝阳:现在回头看，搜狐这个决定是庆幸的",
+          "url": "https://www.aibase.com/news/32581",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "e42451bdb06677e9d6743fe63a3c885ea782bbd3",
+        "title": "没有入局大模型，张朝阳:现在回头看，搜狐这个决定是庆幸的",
+        "url": "https://www.aibase.com/news/32581",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_9c4fce0c178a",
+      "title": "淘宝、抖音、小红书商家可领!千问办公免费开放2000积分权益",
+      "url": "https://www.aibase.com/news/32597",
+      "primary_url": "https://www.aibase.com/news/32597",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "9622c7b03d7a55a5289501d829aa78aa82d667dd",
+          "title": "淘宝、抖音、小红书商家可领!千问办公免费开放2000积分权益",
+          "url": "https://www.aibase.com/news/32597",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "9622c7b03d7a55a5289501d829aa78aa82d667dd",
+          "title": "淘宝、抖音、小红书商家可领!千问办公免费开放2000积分权益",
+          "url": "https://www.aibase.com/news/32597",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "9622c7b03d7a55a5289501d829aa78aa82d667dd",
+        "title": "淘宝、抖音、小红书商家可领!千问办公免费开放2000积分权益",
+        "url": "https://www.aibase.com/news/32597",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_ee841a82dac6",
+      "title": "玩家开发《RAM Altman》恶搞奥尔特曼：扮演 OpenAI CEO 挨家挨户偷内存",
+      "url": "https://www.aibase.com/news/32589",
+      "primary_url": "https://www.aibase.com/news/32589",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1826366cfb603fa3e7a1ea3cf0c3b1ed337d2b54",
+          "title": "玩家开发《RAM Altman》恶搞奥尔特曼：扮演 OpenAI CEO 挨家挨户偷内存",
+          "url": "https://www.aibase.com/news/32589",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1826366cfb603fa3e7a1ea3cf0c3b1ed337d2b54",
+          "title": "玩家开发《RAM Altman》恶搞奥尔特曼：扮演 OpenAI CEO 挨家挨户偷内存",
+          "url": "https://www.aibase.com/news/32589",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-11-30T03:58:47.157950Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-11-30T03:58:47.157950Z",
+      "latest_at": "2026-11-30T03:58:47.157950Z",
+      "primary_item": {
+        "id": "1826366cfb603fa3e7a1ea3cf0c3b1ed337d2b54",
+        "title": "玩家开发《RAM Altman》恶搞奥尔特曼：扮演 OpenAI CEO 挨家挨户偷内存",
+        "url": "https://www.aibase.com/news/32589",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_cf370c15d54f",
+      "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+      "url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR",
+      "primary_url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR",
       "source": "InfoQ CN",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "8330e6a0627a4d215100aaf717e5fd7763870ddb",
-          "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
-          "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+          "id": "1549c2c03fef8041cc62f799856d2fbfb7b3f3cc",
+          "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+          "url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR",
           "source": "InfoQ CN",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-29T10:00:00Z"
+          "published_at": "2026-11-30T09:53:42Z"
         }
       ],
       "source_count": 1,
@@ -86,13 +1207,13 @@
       ],
       "items": [
         {
-          "id": "8330e6a0627a4d215100aaf717e5fd7763870ddb",
-          "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
-          "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+          "id": "1549c2c03fef8041cc62f799856d2fbfb7b3f3cc",
+          "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+          "url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR",
           "source": "InfoQ CN",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-29T10:00:00Z"
+          "published_at": "2026-11-30T09:53:42Z"
         }
       ],
       "item_count": 1,
@@ -111,32 +1232,32 @@
       "reasons": [
         "recent_ai_signal"
       ],
-      "earliest_at": "2026-11-29T10:00:00Z",
-      "latest_at": "2026-11-29T10:00:00Z",
+      "earliest_at": "2026-11-30T09:53:42Z",
+      "latest_at": "2026-11-30T09:53:42Z",
       "primary_item": {
-        "id": "8330e6a0627a4d215100aaf717e5fd7763870ddb",
-        "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
-        "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+        "id": "1549c2c03fef8041cc62f799856d2fbfb7b3f3cc",
+        "title": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+        "url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR",
         "source": "InfoQ CN",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_4788597a7ef4",
-      "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-      "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
-      "primary_url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+      "story_id": "story_09162c799953",
+      "title": "从微服务到智能体：分布式系统的下一次演进",
+      "url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59",
+      "primary_url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59",
       "source": "InfoQ CN",
       "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "34a51a72fd442cf33e1482fc22eba3c598ba4a9d",
-          "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-          "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+          "id": "4bb174a2826a897af807895242b31befd3fbec48",
+          "title": "从微服务到智能体：分布式系统的下一次演进",
+          "url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59",
           "source": "InfoQ CN",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-29T08:00:00Z"
+          "published_at": "2026-11-30T10:12:33Z"
         }
       ],
       "source_count": 1,
@@ -145,13 +1266,13 @@
       ],
       "items": [
         {
-          "id": "34a51a72fd442cf33e1482fc22eba3c598ba4a9d",
-          "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-          "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+          "id": "4bb174a2826a897af807895242b31befd3fbec48",
+          "title": "从微服务到智能体：分布式系统的下一次演进",
+          "url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59",
           "source": "InfoQ CN",
           "source_name": "OPML RSS",
           "site_id": "opmlrss",
-          "published_at": "2026-11-29T08:00:00Z"
+          "published_at": "2026-11-30T10:12:33Z"
         }
       ],
       "item_count": 1,
@@ -170,214 +1291,58 @@
       "reasons": [
         "recent_ai_signal"
       ],
-      "earliest_at": "2026-11-29T08:00:00Z",
-      "latest_at": "2026-11-29T08:00:00Z",
+      "earliest_at": "2026-11-30T10:12:33Z",
+      "latest_at": "2026-11-30T10:12:33Z",
       "primary_item": {
-        "id": "34a51a72fd442cf33e1482fc22eba3c598ba4a9d",
-        "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
-        "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+        "id": "4bb174a2826a897af807895242b31befd3fbec48",
+        "title": "从微服务到智能体：分布式系统的下一次演进",
+        "url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59",
         "source": "InfoQ CN",
         "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_5e6b027e78d8",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
-      "primary_url": "https://www.qbitai.com/2026/11/513428.html",
-      "source": "量子位 · 每日最新",
-      "source_name": "TopHub",
+      "story_id": "story_5b8f2e9a63c8",
+      "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+      "primary_url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+      "source": "InfoQ CN",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "57429301debc8a7ef30601d9356d2b7b73a4d415",
-          "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-          "url": "https://www.qbitai.com/2026/11/513428.html",
-          "source": "量子位 · 每日最新",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "6726ac008709ee74d1e8c5c721c8f1328380fbc6",
-          "title": "卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-          "url": "https://www.36kr.com/p/4088895210158473",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "36氪 · 24小时热榜",
-        "量子位 · 每日最新"
-      ],
-      "items": [
-        {
-          "id": "57429301debc8a7ef30601d9356d2b7b73a4d415",
-          "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-          "url": "https://www.qbitai.com/2026/11/513428.html",
-          "source": "量子位 · 每日最新",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "6726ac008709ee74d1e8c5c721c8f1328380fbc6",
-          "title": "卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-          "url": "https://www.36kr.com/p/4088895210158473",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.548,
-      "importance": 0.548,
-      "importance_score": 0.548,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
-      "primary_item": {
-        "id": "57429301debc8a7ef30601d9356d2b7b73a4d415",
-        "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-        "url": "https://www.qbitai.com/2026/11/513428.html",
-        "source": "量子位 · 每日最新",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_ced499cf6b66",
-      "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-      "url": "https://www.36kr.com/p/4088895506971012",
-      "primary_url": "https://www.36kr.com/p/4088895506971012",
-      "source": "36氪 · 24小时热榜",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "41953b60a6d8334d92e3663f0737a9754b6879f4",
-          "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-          "url": "https://www.36kr.com/p/4088895506971012",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "b9729824f4a4736f2c146fb0135ebe347a62aca4",
-          "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-          "url": "https://www.qbitai.com/2026/11/513463.html",
-          "source": "量子位 · 每日最新",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "36氪 · 24小时热榜",
-        "量子位 · 每日最新"
-      ],
-      "items": [
-        {
-          "id": "41953b60a6d8334d92e3663f0737a9754b6879f4",
-          "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-          "url": "https://www.36kr.com/p/4088895506971012",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "b9729824f4a4736f2c146fb0135ebe347a62aca4",
-          "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-          "url": "https://www.qbitai.com/2026/11/513463.html",
-          "source": "量子位 · 每日最新",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.548,
-      "importance": 0.548,
-      "importance_score": 0.548,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
-      "primary_item": {
-        "id": "41953b60a6d8334d92e3663f0737a9754b6879f4",
-        "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
-        "url": "https://www.36kr.com/p/4088895506971012",
-        "source": "36氪 · 24小时热榜",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_df37b0d32de3",
-      "title": "200亿美元…史上最贵AI自媒体",
-      "url": "https://www.qbitai.com/2026/11/513577.html",
-      "primary_url": "https://www.qbitai.com/2026/11/513577.html",
-      "source": "量子位 · 每日最新",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "1f8eb8cd5243ac3bf77b36743e06d7f4d25ab2ce",
-          "title": "200亿美元…史上最贵AI自媒体",
-          "url": "https://www.qbitai.com/2026/11/513577.html",
-          "source": "量子位 · 每日最新",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "833995d7f557330f3acc4719dd9dbcb10c7fe1ed",
+          "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+          "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+          "source": "InfoQ CN",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-11-30T11:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "量子位 · 每日最新"
+        "InfoQ CN"
       ],
       "items": [
         {
-          "id": "1f8eb8cd5243ac3bf77b36743e06d7f4d25ab2ce",
-          "title": "200亿美元…史上最贵AI自媒体",
-          "url": "https://www.qbitai.com/2026/11/513577.html",
-          "source": "量子位 · 每日最新",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "833995d7f557330f3acc4719dd9dbcb10c7fe1ed",
+          "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+          "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+          "source": "InfoQ CN",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-11-30T11:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
+      "score": 0.601,
+      "importance": 0.601,
+      "importance_score": 0.601,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
         "recency": 1.0,
         "story_heat": 0.0
       },
@@ -385,840 +1350,14 @@
       "reasons": [
         "recent_ai_signal"
       ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
+      "earliest_at": "2026-11-30T11:00:00Z",
+      "latest_at": "2026-11-30T11:00:00Z",
       "primary_item": {
-        "id": "1f8eb8cd5243ac3bf77b36743e06d7f4d25ab2ce",
-        "title": "200亿美元…史上最贵AI自媒体",
-        "url": "https://www.qbitai.com/2026/11/513577.html",
-        "source": "量子位 · 每日最新",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_46023aa4e170",
-      "title": "AI 到底有没有意识？Anthropic 说可能有，哲学家没有共识",
-      "url": "https://www.mittrchina.com/news/detail/17305",
-      "primary_url": "https://www.mittrchina.com/news/detail/17305",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "6724568c28596bb9afb9c3c25106d1c04e2d9a56",
-          "title": "AI 到底有没有意识？Anthropic 说可能有，哲学家没有共识",
-          "url": "https://www.mittrchina.com/news/detail/17305",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "6724568c28596bb9afb9c3c25106d1c04e2d9a56",
-          "title": "AI 到底有没有意识？Anthropic 说可能有，哲学家没有共识",
-          "url": "https://www.mittrchina.com/news/detail/17305",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
-      "primary_item": {
-        "id": "6724568c28596bb9afb9c3c25106d1c04e2d9a56",
-        "title": "AI 到底有没有意识？Anthropic 说可能有，哲学家没有共识",
-        "url": "https://www.mittrchina.com/news/detail/17305",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_499e13317b77",
-      "title": "AI 检测成大学生毕业路上最大拦路虎：超百所高校将其纳入论文审核，检测收费加重学生负担",
-      "url": "https://news.mydrivers.com/1/1169/1169363.htm",
-      "primary_url": "https://news.mydrivers.com/1/1169/1169363.htm",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "db18e617df0b85a9d7e9d87dafa2fa553a22bdcd",
-          "title": "AI 检测成大学生毕业路上最大拦路虎：超百所高校将其纳入论文审核，检测收费加重学生负担",
-          "url": "https://news.mydrivers.com/1/1169/1169363.htm",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "db18e617df0b85a9d7e9d87dafa2fa553a22bdcd",
-          "title": "AI 检测成大学生毕业路上最大拦路虎：超百所高校将其纳入论文审核，检测收费加重学生负担",
-          "url": "https://news.mydrivers.com/1/1169/1169363.htm",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
-      "primary_item": {
-        "id": "db18e617df0b85a9d7e9d87dafa2fa553a22bdcd",
-        "title": "AI 检测成大学生毕业路上最大拦路虎：超百所高校将其纳入论文审核，检测收费加重学生负担",
-        "url": "https://news.mydrivers.com/1/1169/1169363.htm",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_c251f81eee80",
-      "title": "AI 正在「挤爆」美国公共信息系统，数据掘金潮来袭",
-      "url": "https://www.mittrchina.com/news/detail/17308",
-      "primary_url": "https://www.mittrchina.com/news/detail/17308",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "b21f53de16f57c2f86ec2b5ccfbdeed42c7190d1",
-          "title": "AI 正在「挤爆」美国公共信息系统，数据掘金潮来袭",
-          "url": "https://www.mittrchina.com/news/detail/17308",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "b21f53de16f57c2f86ec2b5ccfbdeed42c7190d1",
-          "title": "AI 正在「挤爆」美国公共信息系统，数据掘金潮来袭",
-          "url": "https://www.mittrchina.com/news/detail/17308",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
-      "primary_item": {
-        "id": "b21f53de16f57c2f86ec2b5ccfbdeed42c7190d1",
-        "title": "AI 正在「挤爆」美国公共信息系统，数据掘金潮来袭",
-        "url": "https://www.mittrchina.com/news/detail/17308",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_21e096d0b491",
-      "title": "AI 进厂挑战：生产现场数据和数据背后的人",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34584374",
-      "primary_url": "https://m.thepaper.cn/newsDetail_forward_34584374",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "9b7929ff9274ea8ff0dcc481c8dd455e2c063559",
-          "title": "AI 进厂挑战：生产现场数据和数据背后的人",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34584374",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "9b7929ff9274ea8ff0dcc481c8dd455e2c063559",
-          "title": "AI 进厂挑战：生产现场数据和数据背后的人",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34584374",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
-      "primary_item": {
-        "id": "9b7929ff9274ea8ff0dcc481c8dd455e2c063559",
-        "title": "AI 进厂挑战：生产现场数据和数据背后的人",
-        "url": "https://m.thepaper.cn/newsDetail_forward_34584374",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_0b85917516b1",
-      "title": "Agent 上下文管理与可观测性设计",
-      "url": "https://juejin.cn/post/7712284742662078490",
-      "primary_url": "https://juejin.cn/post/7712284742662078490",
-      "source": "juejin",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "cc5cadf829e961b7ceea6eb0b56e4cb740e31736",
-          "title": "Agent 上下文管理与可观测性设计",
-          "url": "https://juejin.cn/post/7712284742662078490",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "items": [
-        {
-          "id": "cc5cadf829e961b7ceea6eb0b56e4cb740e31736",
-          "title": "Agent 上下文管理与可观测性设计",
-          "url": "https://juejin.cn/post/7712284742662078490",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:33:59.773000Z",
-      "latest_at": "2026-11-29T03:33:59.773000Z",
-      "primary_item": {
-        "id": "cc5cadf829e961b7ceea6eb0b56e4cb740e31736",
-        "title": "Agent 上下文管理与可观测性设计",
-        "url": "https://juejin.cn/post/7712284742662078490",
-        "source": "juejin",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_48c5f78080d6",
-      "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
-      "url": "https://juejin.cn/post/7712535963520892938",
-      "primary_url": "https://juejin.cn/post/7712535963520892938",
-      "source": "juejin",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "7a1fa0c18c2612294dbc93d078557fb6ca0ac302",
-          "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
-          "url": "https://juejin.cn/post/7712535963520892938",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "items": [
-        {
-          "id": "7a1fa0c18c2612294dbc93d078557fb6ca0ac302",
-          "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
-          "url": "https://juejin.cn/post/7712535963520892938",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:33:59.773000Z",
-      "latest_at": "2026-11-29T03:33:59.773000Z",
-      "primary_item": {
-        "id": "7a1fa0c18c2612294dbc93d078557fb6ca0ac302",
-        "title": "Agent 没有魔法，只有一个循环：自己写了个 DeepSeek 编码助手，拆开讲清它怎么干活",
-        "url": "https://juejin.cn/post/7712535963520892938",
-        "source": "juejin",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_ae49349f5590",
-      "title": "Antigravity 保姆级实战教程，从 0 到 1 万字干货！",
-      "url": "https://juejin.cn/post/7712366780576038962",
-      "primary_url": "https://juejin.cn/post/7712366780576038962",
-      "source": "掘金 · 人工智能本周最热",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "993ce070e2edaa0cd9d8cac6cba42e3a78aac4d6",
-          "title": "Antigravity 保姆级实战教程，从 0 到 1 万字干货！",
-          "url": "https://juejin.cn/post/7712366780576038962",
-          "source": "掘金 · 人工智能本周最热",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "掘金 · 人工智能本周最热"
-      ],
-      "items": [
-        {
-          "id": "993ce070e2edaa0cd9d8cac6cba42e3a78aac4d6",
-          "title": "Antigravity 保姆级实战教程，从 0 到 1 万字干货！",
-          "url": "https://juejin.cn/post/7712366780576038962",
-          "source": "掘金 · 人工智能本周最热",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
-      "primary_item": {
-        "id": "993ce070e2edaa0cd9d8cac6cba42e3a78aac4d6",
-        "title": "Antigravity 保姆级实战教程，从 0 到 1 万字干货！",
-        "url": "https://juejin.cn/post/7712366780576038962",
-        "source": "掘金 · 人工智能本周最热",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_5ddbde0e5503",
-      "title": "App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你",
-      "url": "https://sspai.com/post/119310",
-      "primary_url": "https://sspai.com/post/119310",
-      "source": "sspai",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "c13034563d531140b06ce5032983c920f550c217",
-          "title": "App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你",
-          "url": "https://sspai.com/post/119310",
-          "source": "sspai",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "sspai"
-      ],
-      "items": [
-        {
-          "id": "c13034563d531140b06ce5032983c920f550c217",
-          "title": "App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你",
-          "url": "https://sspai.com/post/119310",
-          "source": "sspai",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:33:59.773000Z",
-      "latest_at": "2026-11-29T03:33:59.773000Z",
-      "primary_item": {
-        "id": "c13034563d531140b06ce5032983c920f550c217",
-        "title": "App+1｜Yab：开源、AI 友好的双内核浏览器，给舍不得 Arc 的你",
-        "url": "https://sspai.com/post/119310",
-        "source": "sspai",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_8aa3687598a1",
-      "title": "Claude Code 团队是如何做代码审查的",
-      "url": "https://juejin.cn/post/7712880724412137513",
-      "primary_url": "https://juejin.cn/post/7712880724412137513",
-      "source": "juejin",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "79481f12199373a47f0aff9405c9bed1ae26c2dc",
-          "title": "Claude Code 团队是如何做代码审查的",
-          "url": "https://juejin.cn/post/7712880724412137513",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "items": [
-        {
-          "id": "79481f12199373a47f0aff9405c9bed1ae26c2dc",
-          "title": "Claude Code 团队是如何做代码审查的",
-          "url": "https://juejin.cn/post/7712880724412137513",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:33:59.773000Z",
-      "latest_at": "2026-11-29T03:33:59.773000Z",
-      "primary_item": {
-        "id": "79481f12199373a47f0aff9405c9bed1ae26c2dc",
-        "title": "Claude Code 团队是如何做代码审查的",
-        "url": "https://juejin.cn/post/7712880724412137513",
-        "source": "juejin",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_63dd9f0583e0",
-      "title": "Claude暗中破坏AI研究？开发者怒了",
-      "url": "https://www.36kr.com/p/4088741898058371",
-      "primary_url": "https://www.36kr.com/p/4088741898058371",
-      "source": "36氪 · 24小时热榜",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "efc5a6a61406709e3475a42984c31f8feb3a4a29",
-          "title": "Claude暗中破坏AI研究？开发者怒了",
-          "url": "https://www.36kr.com/p/4088741898058371",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "36氪 · 24小时热榜"
-      ],
-      "items": [
-        {
-          "id": "efc5a6a61406709e3475a42984c31f8feb3a4a29",
-          "title": "Claude暗中破坏AI研究？开发者怒了",
-          "url": "https://www.36kr.com/p/4088741898058371",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
-      "primary_item": {
-        "id": "efc5a6a61406709e3475a42984c31f8feb3a4a29",
-        "title": "Claude暗中破坏AI研究？开发者怒了",
-        "url": "https://www.36kr.com/p/4088741898058371",
-        "source": "36氪 · 24小时热榜",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_d6044167ab97",
-      "title": "Cloudflare 推出 Search for Agents：一键给网站加上面向智能体的搜索接口（全文转译 + 评论）",
-      "url": "https://juejin.cn/post/7712359514977255465",
-      "primary_url": "https://juejin.cn/post/7712359514977255465",
-      "source": "juejin",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "f436496dcb26863533573874ddf6a95fdd64d0f2",
-          "title": "Cloudflare 推出 Search for Agents：一键给网站加上面向智能体的搜索接口（全文转译 + 评论）",
-          "url": "https://juejin.cn/post/7712359514977255465",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "items": [
-        {
-          "id": "f436496dcb26863533573874ddf6a95fdd64d0f2",
-          "title": "Cloudflare 推出 Search for Agents：一键给网站加上面向智能体的搜索接口（全文转译 + 评论）",
-          "url": "https://juejin.cn/post/7712359514977255465",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:33:59.773000Z",
-      "latest_at": "2026-11-29T03:33:59.773000Z",
-      "primary_item": {
-        "id": "f436496dcb26863533573874ddf6a95fdd64d0f2",
-        "title": "Cloudflare 推出 Search for Agents：一键给网站加上面向智能体的搜索接口（全文转译 + 评论）",
-        "url": "https://juejin.cn/post/7712359514977255465",
-        "source": "juejin",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_dae5bb3fb084",
-      "title": "Spring AI 2.0 GA 深度复盘：Java 后端做 AI 的分水岭，到底画在哪？",
-      "url": "https://juejin.cn/post/7712409453094256682",
-      "primary_url": "https://juejin.cn/post/7712409453094256682",
-      "source": "juejin",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "15124eaf7ccc53671c6b615d5f042e9185d00e63",
-          "title": "Spring AI 2.0 GA 深度复盘：Java 后端做 AI 的分水岭，到底画在哪？",
-          "url": "https://juejin.cn/post/7712409453094256682",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "items": [
-        {
-          "id": "15124eaf7ccc53671c6b615d5f042e9185d00e63",
-          "title": "Spring AI 2.0 GA 深度复盘：Java 后端做 AI 的分水岭，到底画在哪？",
-          "url": "https://juejin.cn/post/7712409453094256682",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:33:59.773000Z",
-      "latest_at": "2026-11-29T03:33:59.773000Z",
-      "primary_item": {
-        "id": "15124eaf7ccc53671c6b615d5f042e9185d00e63",
-        "title": "Spring AI 2.0 GA 深度复盘：Java 后端做 AI 的分水岭，到底画在哪？",
-        "url": "https://juejin.cn/post/7712409453094256682",
-        "source": "juejin",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_23dae0749b50",
-      "title": "T3 Code 用量、口碑与同类产品：开源 Agent 控制台的头部之争",
-      "url": "https://juejin.cn/post/7712807993284640803",
-      "primary_url": "https://juejin.cn/post/7712807993284640803",
-      "source": "juejin",
-      "source_name": "NewsNow",
-      "sources": [
-        {
-          "id": "78f84b7055c92835159362fd2965241529fb9374",
-          "title": "T3 Code 用量、口碑与同类产品：开源 Agent 控制台的头部之争",
-          "url": "https://juejin.cn/post/7712807993284640803",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "items": [
-        {
-          "id": "78f84b7055c92835159362fd2965241529fb9374",
-          "title": "T3 Code 用量、口碑与同类产品：开源 Agent 控制台的头部之争",
-          "url": "https://juejin.cn/post/7712807993284640803",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-11-29T03:33:59.773000Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:33:59.773000Z",
-      "latest_at": "2026-11-29T03:33:59.773000Z",
-      "primary_item": {
-        "id": "78f84b7055c92835159362fd2965241529fb9374",
-        "title": "T3 Code 用量、口碑与同类产品：开源 Agent 控制台的头部之争",
-        "url": "https://juejin.cn/post/7712807993284640803",
-        "source": "juejin",
-        "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_2106bacacc06",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "primary_url": "https://www.qbitai.com/2026/11/513535.html",
-      "source": "量子位 · 每日最新",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "55c095994ef6ee75fa6a5593ea6a27478a09a8c9",
-          "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-          "url": "https://www.qbitai.com/2026/11/513535.html",
-          "source": "量子位 · 每日最新",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": "2026-11-29T03:30:40.815448Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "量子位 · 每日最新"
-      ],
-      "items": [
-        {
-          "id": "55c095994ef6ee75fa6a5593ea6a27478a09a8c9",
-          "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-          "url": "https://www.qbitai.com/2026/11/513535.html",
-          "source": "量子位 · 每日最新",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": "2026-11-29T03:30:40.815448Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-11-29T03:30:40.815448Z",
-      "latest_at": "2026-11-29T03:30:40.815448Z",
-      "primary_item": {
-        "id": "55c095994ef6ee75fa6a5593ea6a27478a09a8c9",
-        "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-        "url": "https://www.qbitai.com/2026/11/513535.html",
-        "source": "量子位 · 每日最新",
-        "source_name": "TopHub"
+        "id": "833995d7f557330f3acc4719dd9dbcb10c7fe1ed",
+        "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+        "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+        "source": "InfoQ CN",
+        "source_name": "OPML RSS"
       }
     }
   ]
