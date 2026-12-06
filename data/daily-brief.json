@@ -1,509 +1,24 @@
 {
-  "generated_at": "2026-12-05T04:07:03.739438Z",
+  "generated_at": "2026-12-06T03:43:10.018750Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_f0140765b546",
-      "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-          "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:38:42Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-          "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:38:42Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8274,
-      "importance": 0.8274,
-      "importance_score": 0.8274,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.772,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T22:38:42Z",
-      "latest_at": "2026-12-04T22:38:42Z",
-      "primary_item": {
-        "id": "c1ce61fb7e270a0dfa8706b5955e7be8ca02898a",
-        "title": "Copilot 使用指标 API 添加了用户拉取请求活动 / Copilot usage metrics API adds user pull request activity",
-        "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_f86a50bd121f",
-      "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-          "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T23:13:59Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-          "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-          "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T23:13:59Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8203,
-      "importance": 0.8203,
-      "importance_score": 0.8203,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7965,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T23:13:59Z",
-      "latest_at": "2026-12-04T23:13:59Z",
-      "primary_item": {
-        "id": "f7b5369b7f6709717044855a1dcec069c9be3401",
-        "title": "账单联系人电子邮件验证现已可用 / Billing contact email verification is now available",
-        "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_52b16148054e",
-      "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
-      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
-          "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
-          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:59:55Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
-          "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
-          "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T22:59:55Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8183,
-      "importance": 0.8183,
-      "importance_score": 0.8183,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7867,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T22:59:55Z",
-      "latest_at": "2026-12-04T22:59:55Z",
-      "primary_item": {
-        "id": "7d4dade2aba02feb0772d1fdf69bdeb91aa91514",
-        "title": "新的 GitHub 应用程序和 OAuth 应用程序需要过期的用户令牌 / New GitHub Apps and OAuth apps require expiring user tokens",
-        "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_9d249009f4cc",
-      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T20:53:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-          "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T20:53:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8128,
-      "importance": 0.8128,
-      "importance_score": 0.8128,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.6991,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T20:53:47Z",
-      "latest_at": "2026-12-04T20:53:47Z",
-      "primary_item": {
-        "id": "c4625a59bba576f9b35e7c4e56e60fa32e333d26",
-        "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布 / GitHub Copilot in VS Code, November 2026 releases",
-        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_de7ba3e56829",
-      "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-      "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-      "primary_url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-      "source": "TechCrunch：AI",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
-          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-05T01:29:08Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch：AI"
-      ],
-      "items": [
-        {
-          "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
-          "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-          "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-05T01:29:08Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7901,
-      "importance": 0.7901,
-      "importance_score": 0.7901,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8903,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-05T01:29:08Z",
-      "latest_at": "2026-12-05T01:29:08Z",
-      "primary_item": {
-        "id": "2ba68fb7fdba7aadc5eb55ed109f0be9cdb21a06",
-        "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
-        "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
-        "source": "TechCrunch：AI",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_d08f61a5bc74",
-      "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-      "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-      "primary_url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-      "source": "Replit：Blog",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "4d3412508fdae31d2ac0c812dc09b8b3a0fc8d70",
-          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-          "source": "Replit：Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-05T00:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Replit：Blog"
-      ],
-      "items": [
-        {
-          "id": "4d3412508fdae31d2ac0c812dc09b8b3a0fc8d70",
-          "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-          "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-          "source": "Replit：Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-05T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7777,
-      "importance": 0.7777,
-      "importance_score": 0.7777,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8284,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-05T00:00:00Z",
-      "latest_at": "2026-12-05T00:00:00Z",
-      "primary_item": {
-        "id": "4d3412508fdae31d2ac0c812dc09b8b3a0fc8d70",
-        "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
-        "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
-        "source": "Replit：Blog",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_95820ed58f2a",
-      "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-          "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T18:06:45Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-          "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T18:06:45Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7776,
-      "importance": 0.7776,
-      "importance_score": 0.7776,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.5831,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T18:06:45Z",
-      "latest_at": "2026-12-04T18:06:45Z",
-      "primary_item": {
-        "id": "f9e9ba4c458e0e7e54e2dbb6cb36913f15ac213e",
-        "title": "存储库代码覆盖率视图现已推出公共预览版 / Repository code coverage view is now in public preview",
-        "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_2cb585ffaad3",
-      "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-      "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-      "primary_url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "25c0e37beab1a0cc27d3166ac3dba6828fe10ba2",
-          "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T23:11:04Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "items": [
-        {
-          "id": "25c0e37beab1a0cc27d3166ac3dba6828fe10ba2",
-          "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-          "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T23:11:04Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7709,
-      "importance": 0.7709,
-      "importance_score": 0.7709,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7944,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T23:11:04Z",
-      "latest_at": "2026-12-04T23:11:04Z",
-      "primary_item": {
-        "id": "25c0e37beab1a0cc27d3166ac3dba6828fe10ba2",
-        "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
-        "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_aa1a4628033e",
-      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-      "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "primary_url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+      "story_id": "story_f34435d75921",
+      "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+      "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+      "primary_url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
       "source": "Ado Kukic",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "0323ada6173324892e3e3e594c58f7a6436b0adb",
-          "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+          "id": "87c3b53f9c5f3b958148913f91b3fa5f110c05c1",
+          "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+          "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
           "source": "Ado Kukic",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-04T22:50:08Z"
+          "published_at": "2026-12-06T00:00:14Z"
         }
       ],
       "source_count": 1,
@@ -512,25 +27,25 @@
       ],
       "items": [
         {
-          "id": "0323ada6173324892e3e3e594c58f7a6436b0adb",
-          "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-          "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+          "id": "87c3b53f9c5f3b958148913f91b3fa5f110c05c1",
+          "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+          "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
           "source": "Ado Kukic",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-04T22:50:08Z"
+          "published_at": "2026-12-06T00:00:14Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.768,
-      "importance": 0.768,
-      "importance_score": 0.768,
+      "score": 0.781,
+      "importance": 0.781,
+      "importance_score": 0.781,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7799,
+        "recency": 0.8452,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -538,512 +53,273 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-04T22:50:08Z",
-      "latest_at": "2026-12-04T22:50:08Z",
+      "earliest_at": "2026-12-06T00:00:14Z",
+      "latest_at": "2026-12-06T00:00:14Z",
       "primary_item": {
-        "id": "0323ada6173324892e3e3e594c58f7a6436b0adb",
-        "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-        "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+        "id": "87c3b53f9c5f3b958148913f91b3fa5f110c05c1",
+        "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+        "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
         "source": "Ado Kukic",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_b459f955fab7",
-      "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
-      "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-      "primary_url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-      "source": "SemiAnalysis",
+      "story_id": "story_43c79448b8a7",
+      "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+      "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+      "primary_url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+      "source": "Francois Chollet",
       "source_name": "AI HOT",
       "sources": [
         {
-          "id": "fa13da521a911b857aca058c182be874ee64f380",
-          "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
-          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "source": "SemiAnalysis",
+          "id": "fb1a593707f24c7ba7b0173cf14cf910f22f8622",
+          "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+          "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+          "source": "Francois Chollet",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-04T22:19:30Z"
+          "published_at": "2026-12-05T18:43:28Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "SemiAnalysis"
+        "Francois Chollet"
       ],
       "items": [
         {
-          "id": "fa13da521a911b857aca058c182be874ee64f380",
-          "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
-          "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-          "source": "SemiAnalysis",
+          "id": "fb1a593707f24c7ba7b0173cf14cf910f22f8622",
+          "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+          "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+          "source": "Francois Chollet",
           "source_name": "AI HOT",
           "site_id": "aihot",
-          "published_at": "2026-12-04T22:19:30Z"
+          "published_at": "2026-12-05T18:43:28Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7637,
-      "importance": 0.7637,
-      "importance_score": 0.7637,
+      "score": 0.737,
+      "importance": 0.737,
+      "importance_score": 0.737,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7586,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T22:19:30Z",
-      "latest_at": "2026-12-04T22:19:30Z",
-      "primary_item": {
-        "id": "fa13da521a911b857aca058c182be874ee64f380",
-        "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
-        "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
-        "source": "SemiAnalysis",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_5ba80abc57f1",
-      "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-      "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-      "primary_url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-      "source": "Amazon Science",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "2d43373113975c512d8e76601723bec0833b3cad",
-          "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-          "source": "Amazon Science",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T21:43:06Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Amazon Science"
-      ],
-      "items": [
-        {
-          "id": "2d43373113975c512d8e76601723bec0833b3cad",
-          "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-          "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-          "source": "Amazon Science",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T21:43:06Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7587,
-      "importance": 0.7587,
-      "importance_score": 0.7587,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.7334,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-04T21:43:06Z",
-      "latest_at": "2026-12-04T21:43:06Z",
-      "primary_item": {
-        "id": "2d43373113975c512d8e76601723bec0833b3cad",
-        "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
-        "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
-        "source": "Amazon Science",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_ad291785346f",
-      "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-      "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-      "primary_url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-      "source": "Artificial Analysis",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "07295a16c8f180819268a3cb798de19ecee962db",
-          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-          "source": "Artificial Analysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T20:27:32Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Artificial Analysis"
-      ],
-      "items": [
-        {
-          "id": "07295a16c8f180819268a3cb798de19ecee962db",
-          "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-          "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-          "source": "Artificial Analysis",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T20:27:32Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7482,
-      "importance": 0.7482,
-      "importance_score": 0.7482,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.6809,
+        "recency": 0.6252,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-04T20:27:32Z",
-      "latest_at": "2026-12-04T20:27:32Z",
+      "earliest_at": "2026-12-05T18:43:28Z",
+      "latest_at": "2026-12-05T18:43:28Z",
       "primary_item": {
-        "id": "07295a16c8f180819268a3cb798de19ecee962db",
-        "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
-        "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
-        "source": "Artificial Analysis",
+        "id": "fb1a593707f24c7ba7b0173cf14cf910f22f8622",
+        "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+        "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+        "source": "Francois Chollet",
         "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_8a3d6a2d3dd9",
-      "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-      "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-      "primary_url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-      "source": "Ado Kukic",
-      "source_name": "AI HOT",
+      "story_id": "story_c60a69d21ab5",
+      "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+      "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
+      "primary_url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
+      "source": "InfoQ CN",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "398a44b00c374d15c26b06cdacd5a25d23a2b576",
-          "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-          "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T19:04:15Z"
+          "id": "6597370222a8833fc19920e1bd55aa6e10026e33",
+          "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+          "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
+          "source": "InfoQ CN",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-06T11:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Ado Kukic"
+        "InfoQ CN"
       ],
       "items": [
         {
-          "id": "398a44b00c374d15c26b06cdacd5a25d23a2b576",
-          "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-          "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T19:04:15Z"
+          "id": "6597370222a8833fc19920e1bd55aa6e10026e33",
+          "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+          "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
+          "source": "InfoQ CN",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-06T11:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7366,
-      "importance": 0.7366,
-      "importance_score": 0.7366,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.623,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T19:04:15Z",
-      "latest_at": "2026-12-04T19:04:15Z",
-      "primary_item": {
-        "id": "398a44b00c374d15c26b06cdacd5a25d23a2b576",
-        "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-        "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-        "source": "Ado Kukic",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_3bb4e4a2c363",
-      "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-      "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-      "primary_url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-      "source": "Satya Nadella",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "90a92e958c00afa46034ca4a8fa8f24083462154",
-          "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-          "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-          "source": "Satya Nadella",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T18:04:24Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Satya Nadella"
-      ],
-      "items": [
-        {
-          "id": "90a92e958c00afa46034ca4a8fa8f24083462154",
-          "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-          "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-          "source": "Satya Nadella",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T18:04:24Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7283,
-      "importance": 0.7283,
-      "importance_score": 0.7283,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5815,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-04T18:04:24Z",
-      "latest_at": "2026-12-04T18:04:24Z",
-      "primary_item": {
-        "id": "90a92e958c00afa46034ca4a8fa8f24083462154",
-        "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-        "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-        "source": "Satya Nadella",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_4eab2070e4a3",
-      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-      "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-      "primary_url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-      "source": "Comfy Blog",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "25270fc3a4700115fa4367d66da12f862dbdf2ae",
-          "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-          "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-          "source": "Comfy Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T16:35:14Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Comfy Blog"
-      ],
-      "items": [
-        {
-          "id": "25270fc3a4700115fa4367d66da12f862dbdf2ae",
-          "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-          "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-          "source": "Comfy Blog",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T16:35:14Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7159,
-      "importance": 0.7159,
-      "importance_score": 0.7159,
+      "score": 0.64,
+      "importance": 0.64,
+      "importance_score": 0.64,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5196,
+        "source_tier": 0.5,
+        "ai_relevance": 0.8,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-04T16:35:14Z",
-      "latest_at": "2026-12-04T16:35:14Z",
+      "earliest_at": "2026-12-06T11:00:00Z",
+      "latest_at": "2026-12-06T11:00:00Z",
       "primary_item": {
-        "id": "25270fc3a4700115fa4367d66da12f862dbdf2ae",
-        "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-        "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-        "source": "Comfy Blog",
-        "source_name": "AI HOT"
+        "id": "6597370222a8833fc19920e1bd55aa6e10026e33",
+        "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+        "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
+        "source": "InfoQ CN",
+        "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_c599d4d7ab87",
-      "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-      "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-      "primary_url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-      "source": "OpenAI 官网动态",
-      "source_name": "AI HOT",
+      "story_id": "story_f427f14d5c90",
+      "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+      "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+      "primary_url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+      "source": "InfoQ CN",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "b58f947d42cd6b4dec9968f1e6b5219388ec5a63",
-          "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-          "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-          "source": "OpenAI 官网动态",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T16:00:00Z"
+          "id": "1a94640dc26edd40e6c037a31e3825a025882047",
+          "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+          "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+          "source": "InfoQ CN",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-06T10:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI 官网动态"
+        "InfoQ CN"
       ],
       "items": [
         {
-          "id": "b58f947d42cd6b4dec9968f1e6b5219388ec5a63",
-          "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-          "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-          "source": "OpenAI 官网动态",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-04T16:00:00Z"
+          "id": "1a94640dc26edd40e6c037a31e3825a025882047",
+          "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+          "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+          "source": "InfoQ CN",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-06T10:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.711,
-      "importance": 0.711,
-      "importance_score": 0.711,
+      "score": 0.613,
+      "importance": 0.613,
+      "importance_score": 0.613,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.4951,
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
-        "high_ai_relevance"
+        "recent_ai_signal"
       ],
-      "earliest_at": "2026-12-04T16:00:00Z",
-      "latest_at": "2026-12-04T16:00:00Z",
+      "earliest_at": "2026-12-06T10:00:00Z",
+      "latest_at": "2026-12-06T10:00:00Z",
       "primary_item": {
-        "id": "b58f947d42cd6b4dec9968f1e6b5219388ec5a63",
-        "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-        "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-        "source": "OpenAI 官网动态",
-        "source_name": "AI HOT"
+        "id": "1a94640dc26edd40e6c037a31e3825a025882047",
+        "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+        "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+        "source": "InfoQ CN",
+        "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_ff92ea1a43f3",
-      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "primary_url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_568c2f2c10c8",
+      "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+      "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+      "primary_url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+      "source": "InfoQ CN",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z"
+          "id": "4b638d6c920a11294477f6ea053c4aefd23a4d2e",
+          "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+          "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+          "source": "InfoQ CN",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-06T10:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub Changelog"
+        "InfoQ CN"
       ],
       "items": [
         {
-          "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-          "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-          "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-04T09:57:29Z"
+          "id": "4b638d6c920a11294477f6ea053c4aefd23a4d2e",
+          "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+          "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+          "source": "InfoQ CN",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-06T10:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7097,
-      "importance": 0.7097,
-      "importance_score": 0.7097,
-      "importance_label": "官方更新",
+      "score": 0.613,
+      "importance": 0.613,
+      "importance_score": 0.613,
+      "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.2433,
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "watch",
       "reasons": [
-        "official_source",
-        "high_ai_relevance"
+        "recent_ai_signal"
       ],
-      "earliest_at": "2026-12-04T09:57:29Z",
-      "latest_at": "2026-12-04T09:57:29Z",
+      "earliest_at": "2026-12-06T10:00:00Z",
+      "latest_at": "2026-12-06T10:00:00Z",
       "primary_item": {
-        "id": "7c369bf52fe5dcfc29ea91ba8db21a012902514e",
-        "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK / CodeQL 2.27.5/6 improves precision and updates bundled JDK",
-        "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "id": "4b638d6c920a11294477f6ea053c4aefd23a4d2e",
+        "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+        "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+        "source": "InfoQ CN",
+        "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_7e1688d1c657",
-      "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-      "url": "https://www.aibase.com/news/32714",
-      "primary_url": "https://www.aibase.com/news/32714",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_34ef841fbb5f",
+      "title": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 4 天） / Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "primary_url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+      "source": "Simon Willison",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T11:27:08.366355Z"
+          "id": "5f222bd8845d8830dbf6b4dc8746f63203381939",
+          "title": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 4 天） / Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T23:57:34Z"
         },
         {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
+          "id": "a05eb1bf29fd51520c8dc162a6bd43e76dfc99ec",
+          "title": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 4 天）",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -1052,23 +328,23 @@
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "Readhub · AI",
+        "Simon Willison"
       ],
       "items": [
         {
-          "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-          "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-          "url": "https://www.aibase.com/news/32714",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T11:27:08.366355Z"
+          "id": "5f222bd8845d8830dbf6b4dc8746f63203381939",
+          "title": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 4 天） / Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T23:57:34Z"
         },
         {
-          "id": "bdb9a5802c1a53626e885f1f282fd13e8777a745",
-          "title": "OpenAI 年化营收约 500 亿美元，第四季度表现低于内部预期近 20%",
-          "url": "https://www.aibase.com/zh/news/32714",
+          "id": "a05eb1bf29fd51520c8dc162a6bd43e76dfc99ec",
+          "title": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 4 天）",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
@@ -1077,187 +353,967 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6981,
-      "importance": 0.6981,
-      "importance_score": 0.6981,
+      "score": 0.5947,
+      "importance": 0.5947,
+      "importance_score": 0.5947,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.3056,
+        "source_tier": 0.5,
+        "ai_relevance": 0.67,
+        "recency": 0.8433,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T11:27:08.366355Z",
-      "latest_at": "2026-12-04T11:27:08.366355Z",
+      "earliest_at": "2026-12-05T23:57:34Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
       "primary_item": {
-        "id": "7aed7f2616c02a70a7813b7121c9aef48a71dc06",
-        "title": "OpenAI年化营收约500亿美元，第四季度表现低于内部预期近20%",
-        "url": "https://www.aibase.com/news/32714",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "5f222bd8845d8830dbf6b4dc8746f63203381939",
+        "title": "Datasette Agent：用于分析 SQLite 数据的 AI 助手（Datasette Advent 第 4 天） / Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-agent",
+        "source": "Simon Willison",
+        "source_name": "OPML RSS"
       }
     },
     {
-      "story_id": "story_b7edb99dddd2",
-      "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-      "url": "https://www.aibase.com/news/32719",
-      "primary_url": "https://www.aibase.com/news/32719",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_a388511cbc44",
+      "title": "数据集-llm 0.2a0 / datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "primary_url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+      "source": "Simon Willison",
+      "source_name": "OPML RSS",
       "sources": [
         {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T11:27:08.366355Z"
+          "id": "5a6112199e0711a700965512f25a553afafea521",
+          "title": "数据集-llm 0.2a0 / datasette-llm 0.2a0",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T23:12:52Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Simon Willison"
+      ],
+      "items": [
+        {
+          "id": "5a6112199e0711a700965512f25a553afafea521",
+          "title": "数据集-llm 0.2a0 / datasette-llm 0.2a0",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T23:12:52Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.5755,
+      "importance": 0.5755,
+      "importance_score": 0.5755,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.71,
+        "recency": 0.8123,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-05T23:12:52Z",
+      "latest_at": "2026-12-05T23:12:52Z",
+      "primary_item": {
+        "id": "5a6112199e0711a700965512f25a553afafea521",
+        "title": "数据集-llm 0.2a0 / datasette-llm 0.2a0",
+        "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+        "source": "Simon Willison",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_577b2de09593",
+      "title": "一位 GitHub 前 CEO 聘用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？ - Business Insider",
+      "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+      "primary_url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c82136031f10bc8f98ef78f904706e029d5f8bab",
+          "title": "一位 GitHub 前 CEO 聘用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？ - Business Insider",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:21:33.176000Z"
         },
         {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
+          "id": "a8908c007aea4bcb01785bc6753006d02f1e6be2",
+          "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T13:02:08.735000Z"
+        },
+        {
+          "id": "62c24226cc9332a90e57c179b470de68d65d7620",
+          "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？ / GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T12:00:01Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "c82136031f10bc8f98ef78f904706e029d5f8bab",
+          "title": "一位 GitHub 前 CEO 聘用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？ - Business Insider",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:21:33.176000Z"
+        },
+        {
+          "id": "a8908c007aea4bcb01785bc6753006d02f1e6be2",
+          "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-05T13:02:08.735000Z"
+        },
+        {
+          "id": "62c24226cc9332a90e57c179b470de68d65d7620",
+          "title": "一位 GitHub 前 CEO 雇用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？ / GitHub's former CEO hired a 14-year-old for his new startup. It made me rethink who has the edge in AI coding.",
+          "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-05T12:00:01Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5617,
+      "importance": 0.5617,
+      "importance_score": 0.5617,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9433,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T12:00:01Z",
+      "latest_at": "2026-12-06T02:21:33.176000Z",
+      "primary_item": {
+        "id": "c82136031f10bc8f98ef78f904706e029d5f8bab",
+        "title": "一位 GitHub 前 CEO 聘用了一名 14 岁少年。AI 能帮助青少年跟上资深程序员的步伐吗？ - Business Insider",
+        "url": "https://www.businessinsider.com/thomas-dohmke-entire-14-year-old-ai-intern-github-coding-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_d1aa340a6435",
+      "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "primary_url": "https://github.com/Alishahryar1/free-claude-code",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
+          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "GitHub · Trending Today",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
+        },
+        {
+          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
+          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T03:26:14.341000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "GitHub · Trending Today",
+        "github"
       ],
       "items": [
         {
-          "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-          "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-          "url": "https://www.aibase.com/news/32719",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T11:27:08.366355Z"
-        },
-        {
-          "id": "ffcfc04a41b14df9e7afb1e12c892347bfdb4aef",
-          "title": "微软新一代语音识别模型 MAI-Transcribe-2.5 正式上线",
-          "url": "https://www.aibase.com/zh/news/32719",
-          "source": "Readhub · AI",
+          "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
+          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "GitHub · Trending Today",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
+        },
+        {
+          "id": "7ad3cbe07d0ee3c125eaae99c56b832413b04759",
+          "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 /      free-claude-code",
+          "url": "https://github.com/Alishahryar1/free-claude-code",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T03:26:14.341000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.6981,
-      "importance": 0.6981,
-      "importance_score": 0.6981,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.3056,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "multi_source"
       ],
-      "earliest_at": "2026-12-04T11:27:08.366355Z",
-      "latest_at": "2026-12-04T11:27:08.366355Z",
+      "earliest_at": "2026-12-06T03:26:14.341000Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
       "primary_item": {
-        "id": "5808cb40806d90f0a6485c26a8ecf3df7c09ad22",
-        "title": "微软新一代语音识别模型MAI-Transcribe-2.5正式上线",
-        "url": "https://www.aibase.com/news/32719",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "21e33b0fa8c7ca81df127bb133a5a23bb7fa2752",
+        "title": "Alisahryar1 / 免费克劳德代码 / Alishahryar1 / free-claude-code",
+        "url": "https://github.com/Alishahryar1/free-claude-code",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
       }
     },
     {
-      "story_id": "story_4ffaf2878ad5",
-      "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
-      "url": "https://www.aibase.com/news/32710",
-      "primary_url": "https://www.aibase.com/news/32710",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_9b8780536da6",
+      "title": "Figma / mcp 服务器指南 / figma / mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "primary_url": "https://github.com/figma/mcp-server-guide",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
       "sources": [
         {
-          "id": "67594fe82f8981d715c37366d06e09ced4a81055",
-          "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
-          "url": "https://www.aibase.com/news/32710",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T11:02:08.366355Z"
-        },
-        {
-          "id": "35805c0bbfb78ab36bbe21bb23eb51400a2d5c8a",
-          "title": "阿里正式向全球开放「百慕大」科研大模型，打破 105 道 MIPLIB 历史纪录",
-          "url": "https://www.aibase.com/zh/news/32710",
-          "source": "Readhub · AI",
+          "id": "884145f6ff12966d66cac1d8e0ed6bdab3c4ab10",
+          "title": "Figma / mcp 服务器指南 / figma / mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "GitHub · Trending Today",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
+        },
+        {
+          "id": "5ecb478972f4dbcbacae9b3e2b7dd1400eef027f",
+          "title": "Figma / mcp 服务器指南 / figma /      mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T03:26:14.341000Z"
         }
       ],
       "source_count": 2,
       "source_names": [
-        "AIbase",
-        "Readhub · AI"
+        "GitHub · Trending Today",
+        "github"
       ],
       "items": [
         {
-          "id": "67594fe82f8981d715c37366d06e09ced4a81055",
-          "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
-          "url": "https://www.aibase.com/news/32710",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-04T11:02:08.366355Z"
+          "id": "884145f6ff12966d66cac1d8e0ed6bdab3c4ab10",
+          "title": "Figma / mcp 服务器指南 / figma / mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
         },
         {
-          "id": "35805c0bbfb78ab36bbe21bb23eb51400a2d5c8a",
-          "title": "阿里正式向全球开放「百慕大」科研大模型，打破 105 道 MIPLIB 历史纪录",
-          "url": "https://www.aibase.com/zh/news/32710",
+          "id": "5ecb478972f4dbcbacae9b3e2b7dd1400eef027f",
+          "title": "Figma / mcp 服务器指南 / figma /      mcp-server-guide",
+          "url": "https://github.com/figma/mcp-server-guide",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-06T03:26:14.341000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.548,
+      "importance": 0.548,
+      "importance_score": 0.548,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T03:26:14.341000Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
+      "primary_item": {
+        "id": "884145f6ff12966d66cac1d8e0ed6bdab3c4ab10",
+        "title": "Figma / mcp 服务器指南 / figma / mcp-server-guide",
+        "url": "https://github.com/figma/mcp-server-guide",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_9ed20d42d186",
+      "title": "引用 OpenAI 和 Anthropic 的联合声明 / Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "primary_url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "source": "Simon Willison",
+      "source_name": "OPML RSS",
+      "sources": [
+        {
+          "id": "84cdf617d1774220e5fbf84c69e5f50559ed4ca0",
+          "title": "引用 OpenAI 和 Anthropic 的联合声明 / Quoting Joint statement from OpenAI and Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T18:13:53Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Simon Willison"
+      ],
+      "items": [
+        {
+          "id": "84cdf617d1774220e5fbf84c69e5f50559ed4ca0",
+          "title": "引用 OpenAI 和 Anthropic 的联合声明 / Quoting Joint statement from OpenAI and Anthropic",
+          "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+          "source": "Simon Willison",
+          "source_name": "OPML RSS",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-05T18:13:53Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.5459,
+      "importance": 0.5459,
+      "importance_score": 0.5459,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.5,
+        "ai_relevance": 0.75,
+        "recency": 0.6047,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-05T18:13:53Z",
+      "latest_at": "2026-12-05T18:13:53Z",
+      "primary_item": {
+        "id": "84cdf617d1774220e5fbf84c69e5f50559ed4ca0",
+        "title": "引用 OpenAI 和 Anthropic 的联合声明 / Quoting Joint statement from OpenAI and Anthropic",
+        "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+        "source": "Simon Willison",
+        "source_name": "OPML RSS"
+      }
+    },
+    {
+      "story_id": "story_7c08f69e9a61",
+      "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+      "url": "https://kidger.site/thoughts/just-know-stuff",
+      "primary_url": "https://kidger.site/thoughts/just-know-stuff",
+      "source": "kidger.site",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "kidger.site",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:21:33.172000Z"
+        },
+        {
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "kidger.site"
+      ],
+      "items": [
+        {
+          "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "kidger.site",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:21:33.172000Z"
+        },
+        {
+          "id": "6a19a688e9d07dffeae9a8a79bd15f54ab6a9b1b",
+          "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023） / Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
+          "url": "https://kidger.site/thoughts/just-know-stuff",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-05T13:36:57Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5367,
+      "importance": 0.5367,
+      "importance_score": 0.5367,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9433,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-05T13:36:57Z",
+      "latest_at": "2026-12-06T02:21:33.172000Z",
+      "primary_item": {
+        "id": "1d42aac5fb92742392cdab3fdb32082f9b3d9abf",
+        "title": "只需懂得知识，还是如何在机器学习博士项目中取得成功（2023）",
+        "url": "https://kidger.site/thoughts/just-know-stuff",
+        "source": "kidger.site",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_25ccf90f4c6e",
+      "title": "智能体记忆的惨痛教训",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "primary_url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "hatchery.build",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "39c957a78afadcab6daa1530f05cdc2cdf3ab0d7",
+          "title": "智能体记忆的惨痛教训",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "hatchery.build",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:05:51.115000Z"
+        },
+        {
+          "id": "d2084f15102113946eaa7451f7a3518ac429ced8",
+          "title": "智能体记忆的惨痛教训 / The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:28Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hatchery.build"
+      ],
+      "items": [
+        {
+          "id": "39c957a78afadcab6daa1530f05cdc2cdf3ab0d7",
+          "title": "智能体记忆的惨痛教训",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "hatchery.build",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-06T02:05:51.115000Z"
+        },
+        {
+          "id": "d2084f15102113946eaa7451f7a3518ac429ced8",
+          "title": "智能体记忆的惨痛教训 / The bitter lesson for agent memory",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-06T00:06:28Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5345,
+      "importance": 0.5345,
+      "importance_score": 0.5345,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9324,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-06T00:06:28Z",
+      "latest_at": "2026-12-06T02:05:51.115000Z",
+      "primary_item": {
+        "id": "39c957a78afadcab6daa1530f05cdc2cdf3ab0d7",
+        "title": "智能体记忆的惨痛教训",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "source": "hatchery.build",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_b5d04c564bd0",
+      "title": "AI 威胁加密技术引关注，美国众议院将于 12 月 10 日召开专项听证会",
+      "url": "https://www.techflowpost.com/zh-CN/newsletter/148535",
+      "primary_url": "https://www.techflowpost.com/zh-CN/newsletter/148535",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "7137e65b1457b10d647e899ae8736ca2f3c7cebc",
+          "title": "AI 威胁加密技术引关注，美国众议院将于 12 月 10 日召开专项听证会",
+          "url": "https://www.techflowpost.com/zh-CN/newsletter/148535",
           "source": "Readhub · AI",
           "source_name": "TopHub",
           "site_id": "tophub",
           "published_at": null
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.6946,
-      "importance": 0.6946,
-      "importance_score": 0.6946,
+      "source_count": 1,
+      "source_names": [
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "7137e65b1457b10d647e899ae8736ca2f3c7cebc",
+          "title": "AI 威胁加密技术引关注，美国众议院将于 12 月 10 日召开专项听证会",
+          "url": "https://www.techflowpost.com/zh-CN/newsletter/148535",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.523,
+      "importance": 0.523,
+      "importance_score": 0.523,
       "importance_label": "值得关注",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.2882,
-        "story_heat": 0.25
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.0
       },
       "category": "watch",
       "reasons": [
-        "multi_source",
-        "high_ai_relevance"
+        "recent_ai_signal"
       ],
-      "earliest_at": "2026-12-04T11:02:08.366355Z",
-      "latest_at": "2026-12-04T11:27:08.366355Z",
+      "earliest_at": "2026-12-06T03:43:10.018750Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
       "primary_item": {
-        "id": "67594fe82f8981d715c37366d06e09ced4a81055",
-        "title": "阿里正式向全球开放“百慕大”科研大模型，打破105道MIPLIB历史纪录",
-        "url": "https://www.aibase.com/news/32710",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "7137e65b1457b10d647e899ae8736ca2f3c7cebc",
+        "title": "AI 威胁加密技术引关注，美国众议院将于 12 月 10 日召开专项听证会",
+        "url": "https://www.techflowpost.com/zh-CN/newsletter/148535",
+        "source": "Readhub · AI",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_ff3ad363dcbe",
+      "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！",
+      "url": "https://www.36kr.com/p/4098562168521729",
+      "primary_url": "https://www.36kr.com/p/4098562168521729",
+      "source": "36氪 · 24小时热榜",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "b10dd640cde23eaf3ec377fa4cbd8b2a062a0220",
+          "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！",
+          "url": "https://www.36kr.com/p/4098562168521729",
+          "source": "36氪 · 24小时热榜",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "36氪 · 24小时热榜"
+      ],
+      "items": [
+        {
+          "id": "b10dd640cde23eaf3ec377fa4cbd8b2a062a0220",
+          "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！",
+          "url": "https://www.36kr.com/p/4098562168521729",
+          "source": "36氪 · 24小时热榜",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.523,
+      "importance": 0.523,
+      "importance_score": 0.523,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-06T03:43:10.018750Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
+      "primary_item": {
+        "id": "b10dd640cde23eaf3ec377fa4cbd8b2a062a0220",
+        "title": "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！",
+        "url": "https://www.36kr.com/p/4098562168521729",
+        "source": "36氪 · 24小时热榜",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_503a85a0d16b",
+      "title": "Claude Code 团队是如何做代码审查的",
+      "url": "https://juejin.cn/post/7714593032323645466",
+      "primary_url": "https://juejin.cn/post/7714593032323645466",
+      "source": "掘金 · 人工智能本周最热",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "c2d218804dbf814bb6a09a78b8f04f0559a22c6c",
+          "title": "Claude Code 团队是如何做代码审查的",
+          "url": "https://juejin.cn/post/7714593032323645466",
+          "source": "掘金 · 人工智能本周最热",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "掘金 · 人工智能本周最热"
+      ],
+      "items": [
+        {
+          "id": "c2d218804dbf814bb6a09a78b8f04f0559a22c6c",
+          "title": "Claude Code 团队是如何做代码审查的",
+          "url": "https://juejin.cn/post/7714593032323645466",
+          "source": "掘金 · 人工智能本周最热",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.523,
+      "importance": 0.523,
+      "importance_score": 0.523,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-06T03:43:10.018750Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
+      "primary_item": {
+        "id": "c2d218804dbf814bb6a09a78b8f04f0559a22c6c",
+        "title": "Claude Code 团队是如何做代码审查的",
+        "url": "https://juejin.cn/post/7714593032323645466",
+        "source": "掘金 · 人工智能本周最热",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_f1ef9dab3b44",
+      "title": "Claude之父：黄仁勋是个贪婪的人",
+      "url": "https://www.qbitai.com/2026/12/515393.html",
+      "primary_url": "https://www.qbitai.com/2026/12/515393.html",
+      "source": "量子位 · 每日最新",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "ffd26f5c9c6ae7a974b2865ec32c0e573531c3e8",
+          "title": "Claude之父：黄仁勋是个贪婪的人",
+          "url": "https://www.qbitai.com/2026/12/515393.html",
+          "source": "量子位 · 每日最新",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "量子位 · 每日最新"
+      ],
+      "items": [
+        {
+          "id": "ffd26f5c9c6ae7a974b2865ec32c0e573531c3e8",
+          "title": "Claude之父：黄仁勋是个贪婪的人",
+          "url": "https://www.qbitai.com/2026/12/515393.html",
+          "source": "量子位 · 每日最新",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.523,
+      "importance": 0.523,
+      "importance_score": 0.523,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-06T03:43:10.018750Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
+      "primary_item": {
+        "id": "ffd26f5c9c6ae7a974b2865ec32c0e573531c3e8",
+        "title": "Claude之父：黄仁勋是个贪婪的人",
+        "url": "https://www.qbitai.com/2026/12/515393.html",
+        "source": "量子位 · 每日最新",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_5e637bc432df",
+      "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+      "url": "https://www.qbitai.com/2026/12/515539.html",
+      "primary_url": "https://www.qbitai.com/2026/12/515539.html",
+      "source": "量子位 · 每日最新",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "faa0b1e634245b57f0f4a5e4ecc8388184203488",
+          "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+          "url": "https://www.qbitai.com/2026/12/515539.html",
+          "source": "量子位 · 每日最新",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "量子位 · 每日最新"
+      ],
+      "items": [
+        {
+          "id": "faa0b1e634245b57f0f4a5e4ecc8388184203488",
+          "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+          "url": "https://www.qbitai.com/2026/12/515539.html",
+          "source": "量子位 · 每日最新",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.523,
+      "importance": 0.523,
+      "importance_score": 0.523,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-06T03:43:10.018750Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
+      "primary_item": {
+        "id": "faa0b1e634245b57f0f4a5e4ecc8388184203488",
+        "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+        "url": "https://www.qbitai.com/2026/12/515539.html",
+        "source": "量子位 · 每日最新",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_41fc9f5eef6a",
+      "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+      "url": "https://www.qbitai.com/2026/12/515552.html",
+      "primary_url": "https://www.qbitai.com/2026/12/515552.html",
+      "source": "量子位 · 每日最新",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "9e546cc62bd95e8c951a00391455419c5de30a80",
+          "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+          "url": "https://www.qbitai.com/2026/12/515552.html",
+          "source": "量子位 · 每日最新",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "量子位 · 每日最新"
+      ],
+      "items": [
+        {
+          "id": "9e546cc62bd95e8c951a00391455419c5de30a80",
+          "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+          "url": "https://www.qbitai.com/2026/12/515552.html",
+          "source": "量子位 · 每日最新",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.523,
+      "importance": 0.523,
+      "importance_score": 0.523,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-06T03:43:10.018750Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
+      "primary_item": {
+        "id": "9e546cc62bd95e8c951a00391455419c5de30a80",
+        "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+        "url": "https://www.qbitai.com/2026/12/515552.html",
+        "source": "量子位 · 每日最新",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_b388999b6c9f",
+      "title": "FBI 警告：黑客越来越多利用 AI 攻击美国目标，加快窃取数据",
+      "url": "https://www.gelonghui.com/live/2796252",
+      "primary_url": "https://www.gelonghui.com/live/2796252",
+      "source": "Readhub · AI",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "59d90c1dca7145459b963b4302597a9205a9d60b",
+          "title": "FBI 警告：黑客越来越多利用 AI 攻击美国目标，加快窃取数据",
+          "url": "https://www.gelonghui.com/live/2796252",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Readhub · AI"
+      ],
+      "items": [
+        {
+          "id": "59d90c1dca7145459b963b4302597a9205a9d60b",
+          "title": "FBI 警告：黑客越来越多利用 AI 攻击美国目标，加快窃取数据",
+          "url": "https://www.gelonghui.com/live/2796252",
+          "source": "Readhub · AI",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.523,
+      "importance": 0.523,
+      "importance_score": 0.523,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "watch",
+      "reasons": [
+        "recent_ai_signal"
+      ],
+      "earliest_at": "2026-12-06T03:43:10.018750Z",
+      "latest_at": "2026-12-06T03:43:10.018750Z",
+      "primary_item": {
+        "id": "59d90c1dca7145459b963b4302597a9205a9d60b",
+        "title": "FBI 警告：黑客越来越多利用 AI 攻击美国目标，加快窃取数据",
+        "url": "https://www.gelonghui.com/live/2796252",
+        "source": "Readhub · AI",
+        "source_name": "TopHub"
       }
     }
   ]
