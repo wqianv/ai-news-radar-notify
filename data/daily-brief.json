@@ -1,24 +1,85 @@
 {
-  "generated_at": "2026-12-07T04:02:54.529599Z",
+  "generated_at": "2026-12-08T08:01:39.207831Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_68e2305f391a",
-      "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
-      "url": "https://www.aibase.com/news/32732",
-      "primary_url": "https://www.aibase.com/news/32732",
+      "story_id": "story_58b934a41ffd",
+      "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "primary_url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
+          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T00:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Hugging Face Blog"
+      ],
+      "items": [
+        {
+          "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
+          "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "source": "Hugging Face Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-08T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8181,
+      "importance": 0.8181,
+      "importance_score": 0.8181,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.6655,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-08T00:00:00Z",
+      "latest_at": "2026-12-08T00:00:00Z",
+      "primary_item": {
+        "id": "ef281ed01eb3d7f9d7a7653257727aeb2edb36bf",
+        "title": "集线器上的后量子 SSH / Post-quantum SSH on the Hub",
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "source": "Hugging Face Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_056c2efa4f07",
+      "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+      "url": "https://www.aibase.com/news/32768",
+      "primary_url": "https://www.aibase.com/news/32768",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c74e5ae12ca9f764a3fc2edca0b4f4768de59698",
-          "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
-          "url": "https://www.aibase.com/news/32732",
+          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
+          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+          "url": "https://www.aibase.com/news/32768",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -27,13 +88,13 @@
       ],
       "items": [
         {
-          "id": "c74e5ae12ca9f764a3fc2edca0b4f4768de59698",
-          "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
-          "url": "https://www.aibase.com/news/32732",
+          "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
+          "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+          "url": "https://www.aibase.com/news/32768",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -53,32 +114,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "c74e5ae12ca9f764a3fc2edca0b4f4768de59698",
-        "title": "17 岁前 Kimi 少年转投 Discovery Loop，谷歌四元老坐镇刚融 80 亿",
-        "url": "https://www.aibase.com/news/32732",
+        "id": "61ea2ce8b27e5faf467343f0679dc1c96b40d3c6",
+        "title": "Anthropic数学家称借Claude攻克abc与Vojta等数十道数论难题，暂发41个占位文件防复现",
+        "url": "https://www.aibase.com/news/32768",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_6dd15d9491a9",
-      "title": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
-      "url": "https://www.aibase.com/news/32725",
-      "primary_url": "https://www.aibase.com/news/32725",
+      "story_id": "story_b79ce84d6639",
+      "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+      "url": "https://www.aibase.com/news/32766",
+      "primary_url": "https://www.aibase.com/news/32766",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0c8e436db9c89b4597347ed4e041c47cb02fc636",
-          "title": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
-          "url": "https://www.aibase.com/news/32725",
+          "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
+          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+          "url": "https://www.aibase.com/news/32766",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -87,13 +148,13 @@
       ],
       "items": [
         {
-          "id": "0c8e436db9c89b4597347ed4e041c47cb02fc636",
-          "title": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
-          "url": "https://www.aibase.com/news/32725",
+          "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
+          "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+          "url": "https://www.aibase.com/news/32766",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -113,32 +174,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "0c8e436db9c89b4597347ed4e041c47cb02fc636",
-        "title": "AI 数据中心狂飙缺焊工电工，SpaceX 总裁称技工薪资常超应届工程师",
-        "url": "https://www.aibase.com/news/32725",
+        "id": "32983ba41b9f3586dc1c3f3fe8611bf7818d724c",
+        "title": "Gemini 聊天框要塞广告？谷歌悄悄招人推进对话匹配",
+        "url": "https://www.aibase.com/news/32766",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_95cb2fd04041",
-      "title": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
-      "url": "https://www.aibase.com/news/32720",
-      "primary_url": "https://www.aibase.com/news/32720",
+      "story_id": "story_17e89419e72c",
+      "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+      "url": "https://www.aibase.com/news/32772",
+      "primary_url": "https://www.aibase.com/news/32772",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "529bfac31a608e1e916fecf8d0a956efd623cb96",
-          "title": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
-          "url": "https://www.aibase.com/news/32720",
+          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
+          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+          "url": "https://www.aibase.com/news/32772",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -147,13 +208,13 @@
       ],
       "items": [
         {
-          "id": "529bfac31a608e1e916fecf8d0a956efd623cb96",
-          "title": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
-          "url": "https://www.aibase.com/news/32720",
+          "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
+          "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+          "url": "https://www.aibase.com/news/32772",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -173,32 +234,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "529bfac31a608e1e916fecf8d0a956efd623cb96",
-        "title": "AI“氛围编程”赛道迎洗牌:估值1亿美元的Anything关停应用构建与Agent平台",
-        "url": "https://www.aibase.com/news/32720",
+        "id": "767307d754e43074f7848c6baa0d16aa1b24a798",
+        "title": "Kimi Code 桌面版上线内置浏览器：实时围观 Agent 操作，圈选网页一键修改",
+        "url": "https://www.aibase.com/news/32772",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_80ec663396f7",
-      "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
-      "url": "https://www.aibase.com/news/32733",
-      "primary_url": "https://www.aibase.com/news/32733",
+      "story_id": "story_99a20cdeb379",
+      "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
+      "url": "https://www.aibase.com/news/32756",
+      "primary_url": "https://www.aibase.com/news/32756",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e9496c5697ea476a51e3ab3a7f6aee6080171726",
-          "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
-          "url": "https://www.aibase.com/news/32733",
+          "id": "c0072d3d75e5f61d493ef22169930c35bf5cebb3",
+          "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
+          "url": "https://www.aibase.com/news/32756",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -207,13 +268,13 @@
       ],
       "items": [
         {
-          "id": "e9496c5697ea476a51e3ab3a7f6aee6080171726",
-          "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
-          "url": "https://www.aibase.com/news/32733",
+          "id": "c0072d3d75e5f61d493ef22169930c35bf5cebb3",
+          "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
+          "url": "https://www.aibase.com/news/32756",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -233,32 +294,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "e9496c5697ea476a51e3ab3a7f6aee6080171726",
-        "title": "Anthropic 与 OpenAI 联合发声：测试发现密码学弱点，2027 上半年加速切换后量子",
-        "url": "https://www.aibase.com/news/32733",
+        "id": "c0072d3d75e5f61d493ef22169930c35bf5cebb3",
+        "title": "MiniMax开源MFlashKV:国产SSD方案降低约99.4%成本",
+        "url": "https://www.aibase.com/news/32756",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_b1822e85909f",
-      "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
-      "url": "https://www.aibase.com/news/32722",
-      "primary_url": "https://www.aibase.com/news/32722",
+      "story_id": "story_9dc9732bcb84",
+      "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+      "url": "https://www.aibase.com/news/32770",
+      "primary_url": "https://www.aibase.com/news/32770",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "8524067ea4286a47e2071a8f6fd0df31ab801546",
-          "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
-          "url": "https://www.aibase.com/news/32722",
+          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
+          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+          "url": "https://www.aibase.com/news/32770",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -267,13 +328,13 @@
       ],
       "items": [
         {
-          "id": "8524067ea4286a47e2071a8f6fd0df31ab801546",
-          "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
-          "url": "https://www.aibase.com/news/32722",
+          "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
+          "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+          "url": "https://www.aibase.com/news/32770",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -293,32 +354,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "8524067ea4286a47e2071a8f6fd0df31ab801546",
-        "title": "Anthropic与OpenAI宣布加速迁移至后量子密码标准，缓解AI加密安全恐慌",
-        "url": "https://www.aibase.com/news/32722",
+        "id": "8a48c128a97e30ff1b25758b6b970cbc2005bf15",
+        "title": "Suno 拟推“含人量”标识，区分 AI 辅助与一键生成",
+        "url": "https://www.aibase.com/news/32770",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_40153a1c2530",
-      "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
-      "url": "https://www.aibase.com/news/32729",
-      "primary_url": "https://www.aibase.com/news/32729",
+      "story_id": "story_b71375856ad1",
+      "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
+      "url": "https://www.aibase.com/news/32754",
+      "primary_url": "https://www.aibase.com/news/32754",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "bd9052f9a94eb3fca61182a29794ee35be8b3dce",
-          "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
-          "url": "https://www.aibase.com/news/32729",
+          "id": "e3e4078df5eca13ed1256cd0a619240a6f227443",
+          "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
+          "url": "https://www.aibase.com/news/32754",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -327,13 +388,13 @@
       ],
       "items": [
         {
-          "id": "bd9052f9a94eb3fca61182a29794ee35be8b3dce",
-          "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
-          "url": "https://www.aibase.com/news/32729",
+          "id": "e3e4078df5eca13ed1256cd0a619240a6f227443",
+          "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
+          "url": "https://www.aibase.com/news/32754",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -353,32 +414,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "bd9052f9a94eb3fca61182a29794ee35be8b3dce",
-        "title": "Character.AI 破产拍卖引轩然大波，2100 万账户隐私去向遭 42 州围剿",
-        "url": "https://www.aibase.com/news/32729",
+        "id": "e3e4078df5eca13ed1256cd0a619240a6f227443",
+        "title": "Suno拟推新标签与“线性笔记”功能，划分AI音乐人类参与度",
+        "url": "https://www.aibase.com/news/32754",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_cbd0b9b9dab9",
-      "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
-      "url": "https://www.aibase.com/news/32726",
-      "primary_url": "https://www.aibase.com/news/32726",
+      "story_id": "story_bbe6276c34d2",
+      "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+      "url": "https://www.aibase.com/news/32773",
+      "primary_url": "https://www.aibase.com/news/32773",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "2607b60e5b1f0cdcda91a747b8b73caa9e0d22c2",
-          "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
-          "url": "https://www.aibase.com/news/32726",
+          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+          "url": "https://www.aibase.com/news/32773",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -387,13 +448,13 @@
       ],
       "items": [
         {
-          "id": "2607b60e5b1f0cdcda91a747b8b73caa9e0d22c2",
-          "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
-          "url": "https://www.aibase.com/news/32726",
+          "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+          "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+          "url": "https://www.aibase.com/news/32773",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -413,32 +474,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "2607b60e5b1f0cdcda91a747b8b73caa9e0d22c2",
-        "title": "MiniMax M4技术细节披露:2.74万亿参数，过去一年完成80%基建重构",
-        "url": "https://www.aibase.com/news/32726",
+        "id": "fde8750f934b355d3a489eec8f11c39db9bfc835",
+        "title": "冰球大小甜甜圈造型，OpenAI 首款 AI 硬件围绕 ChatGPT Dots 打造",
+        "url": "https://www.aibase.com/news/32773",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_e1ced80bd4ec",
-      "title": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
-      "url": "https://www.aibase.com/news/32731",
-      "primary_url": "https://www.aibase.com/news/32731",
+      "story_id": "story_35f9a62846a0",
+      "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+      "url": "https://www.aibase.com/news/32759",
+      "primary_url": "https://www.aibase.com/news/32759",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "492f44657e57a8e855a0fc851de7160ab5e89e1b",
-          "title": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
-          "url": "https://www.aibase.com/news/32731",
+          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
+          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+          "url": "https://www.aibase.com/news/32759",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -447,13 +508,13 @@
       ],
       "items": [
         {
-          "id": "492f44657e57a8e855a0fc851de7160ab5e89e1b",
-          "title": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
-          "url": "https://www.aibase.com/news/32731",
+          "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
+          "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+          "url": "https://www.aibase.com/news/32759",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -473,32 +534,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "492f44657e57a8e855a0fc851de7160ab5e89e1b",
-        "title": "OpenAI 将于韩国开设首家 Dots AI 智能体快闪店，12月17日亮相",
-        "url": "https://www.aibase.com/news/32731",
+        "id": "a3c74834a77f324af3eeb452bd071a60678a5db6",
+        "title": "半年未手写代码成常态?段永平:Claude已包揽99%编码工作",
+        "url": "https://www.aibase.com/news/32759",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_2eccef8facc9",
-      "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
-      "url": "https://www.aibase.com/news/32723",
-      "primary_url": "https://www.aibase.com/news/32723",
+      "story_id": "story_3a194c4d2c2d",
+      "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
+      "url": "https://www.aibase.com/news/32755",
+      "primary_url": "https://www.aibase.com/news/32755",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0c2fc33855eb16c8b27b6cc1d99db6cd5edb1cfd",
-          "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
-          "url": "https://www.aibase.com/news/32723",
+          "id": "b0c79e071704826b3c28f364b44d75e486da1655",
+          "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
+          "url": "https://www.aibase.com/news/32755",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -507,13 +568,13 @@
       ],
       "items": [
         {
-          "id": "0c2fc33855eb16c8b27b6cc1d99db6cd5edb1cfd",
-          "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
-          "url": "https://www.aibase.com/news/32723",
+          "id": "b0c79e071704826b3c28f364b44d75e486da1655",
+          "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
+          "url": "https://www.aibase.com/news/32755",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -533,32 +594,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "0c2fc33855eb16c8b27b6cc1d99db6cd5edb1cfd",
-        "title": "YouTube 宣布将“完全由 AI 生成”的音乐排除出订阅分成池，并推出声音克隆检测工具",
-        "url": "https://www.aibase.com/news/32723",
+        "id": "b0c79e071704826b3c28f364b44d75e486da1655",
+        "title": "单次直出 45 秒视频！阿里推新模型 HappyWan，API 最低每秒 0.3 元",
+        "url": "https://www.aibase.com/news/32755",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_80f41ae5c240",
-      "title": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
-      "url": "https://www.aibase.com/news/32727",
-      "primary_url": "https://www.aibase.com/news/32727",
+      "story_id": "story_0413e70e98ee",
+      "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+      "url": "https://www.aibase.com/news/32760",
+      "primary_url": "https://www.aibase.com/news/32760",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "5e31d84f06aaae46df8a57016433a99893b88129",
-          "title": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
-          "url": "https://www.aibase.com/news/32727",
+          "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
+          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+          "url": "https://www.aibase.com/news/32760",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -567,13 +628,13 @@
       ],
       "items": [
         {
-          "id": "5e31d84f06aaae46df8a57016433a99893b88129",
-          "title": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
-          "url": "https://www.aibase.com/news/32727",
+          "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
+          "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+          "url": "https://www.aibase.com/news/32760",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -593,32 +654,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "5e31d84f06aaae46df8a57016433a99893b88129",
-        "title": "张朝阳谈 AI 大模型：烧钱太猛回报难测，真人账号才是核心",
-        "url": "https://www.aibase.com/news/32727",
+        "id": "2ce97fff12315e401ecae427e4b5eb22012cacf4",
+        "title": "字节整合AI开发入口，扣子更名TRAE轻量版并入TRAE生态",
+        "url": "https://www.aibase.com/news/32760",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_bceeca9b5451",
-      "title": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
-      "url": "https://www.aibase.com/news/32721",
-      "primary_url": "https://www.aibase.com/news/32721",
+      "story_id": "story_9d7595d04f6d",
+      "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+      "url": "https://www.aibase.com/news/32769",
+      "primary_url": "https://www.aibase.com/news/32769",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a1a4cc4f017cb54e93429896fe1ffeb9d9457380",
-          "title": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
-          "url": "https://www.aibase.com/news/32721",
+          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
+          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "url": "https://www.aibase.com/news/32769",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -627,13 +688,13 @@
       ],
       "items": [
         {
-          "id": "a1a4cc4f017cb54e93429896fe1ffeb9d9457380",
-          "title": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
-          "url": "https://www.aibase.com/news/32721",
+          "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
+          "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+          "url": "https://www.aibase.com/news/32769",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -653,32 +714,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "a1a4cc4f017cb54e93429896fe1ffeb9d9457380",
-        "title": "美国国家安全局拟收紧管控，谷歌等巨头已暂停研究",
-        "url": "https://www.aibase.com/news/32721",
+        "id": "c2fb644a102a3ca1662160a8237472a45fcf95d9",
+        "title": "开源工具Strata走红GitHub，推动大模型加速向消费级本地端下沉",
+        "url": "https://www.aibase.com/news/32769",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f36706548986",
-      "title": "苹果内部讨论 AI 智能体版 App Store，或实现应用与 Agent 同步安装",
-      "url": "https://www.aibase.com/news/32728",
-      "primary_url": "https://www.aibase.com/news/32728",
+      "story_id": "story_3096f2f85e9d",
+      "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+      "url": "https://www.aibase.com/news/32762",
+      "primary_url": "https://www.aibase.com/news/32762",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "d7dc87e728288631a77611e59eb82b5d3fd352a1",
-          "title": "苹果内部讨论 AI 智能体版 App Store，或实现应用与 Agent 同步安装",
-          "url": "https://www.aibase.com/news/32728",
+          "id": "8e4d9462f94acb60cb1a30439f3e23d1250cc37b",
+          "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+          "url": "https://www.aibase.com/news/32762",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -687,13 +748,13 @@
       ],
       "items": [
         {
-          "id": "d7dc87e728288631a77611e59eb82b5d3fd352a1",
-          "title": "苹果内部讨论 AI 智能体版 App Store，或实现应用与 Agent 同步安装",
-          "url": "https://www.aibase.com/news/32728",
+          "id": "8e4d9462f94acb60cb1a30439f3e23d1250cc37b",
+          "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+          "url": "https://www.aibase.com/news/32762",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -713,32 +774,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "d7dc87e728288631a77611e59eb82b5d3fd352a1",
-        "title": "苹果内部讨论 AI 智能体版 App Store，或实现应用与 Agent 同步安装",
-        "url": "https://www.aibase.com/news/32728",
+        "id": "8e4d9462f94acb60cb1a30439f3e23d1250cc37b",
+        "title": "微软开源 Sico-GUI 操控安卓！弃自家模型改用阿里千问 3.5",
+        "url": "https://www.aibase.com/news/32762",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_70360f191f58",
-      "title": "苹果或推 AI 助手应用商店，破解“自我颠覆”还是守住百亿现金奶牛？",
-      "url": "https://www.aibase.com/news/32724",
-      "primary_url": "https://www.aibase.com/news/32724",
+      "story_id": "story_648d294bf35f",
+      "title": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+      "url": "https://www.aibase.com/news/32758",
+      "primary_url": "https://www.aibase.com/news/32758",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "06eedae2c06979cb237fbf35853568515864d361",
-          "title": "苹果或推 AI 助手应用商店，破解“自我颠覆”还是守住百亿现金奶牛？",
-          "url": "https://www.aibase.com/news/32724",
+          "id": "7b94879a17184990022653a355550c17d086a0fc",
+          "title": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+          "url": "https://www.aibase.com/news/32758",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -747,13 +808,13 @@
       ],
       "items": [
         {
-          "id": "06eedae2c06979cb237fbf35853568515864d361",
-          "title": "苹果或推 AI 助手应用商店，破解“自我颠覆”还是守住百亿现金奶牛？",
-          "url": "https://www.aibase.com/news/32724",
+          "id": "7b94879a17184990022653a355550c17d086a0fc",
+          "title": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+          "url": "https://www.aibase.com/news/32758",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -773,32 +834,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "06eedae2c06979cb237fbf35853568515864d361",
-        "title": "苹果或推 AI 助手应用商店，破解“自我颠覆”还是守住百亿现金奶牛？",
-        "url": "https://www.aibase.com/news/32724",
+        "id": "7b94879a17184990022653a355550c17d086a0fc",
+        "title": "微软开源手机操作AI「Sico-GUI」实现操作经验反哺训练",
+        "url": "https://www.aibase.com/news/32758",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_c188357c6481",
-      "title": "麦肯锡推“AI 版年度总结”，为 3.5 万员工生成专属使用画像",
-      "url": "https://www.aibase.com/news/32730",
-      "primary_url": "https://www.aibase.com/news/32730",
+      "story_id": "story_f6bc6afaf3fd",
+      "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+      "url": "https://www.aibase.com/news/32761",
+      "primary_url": "https://www.aibase.com/news/32761",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1ef3299a10db5486eb0cb7975d26704275531a8e",
-          "title": "麦肯锡推“AI 版年度总结”，为 3.5 万员工生成专属使用画像",
-          "url": "https://www.aibase.com/news/32730",
+          "id": "182c5dae1273ac78a2a7ce4b4d754343dd728444",
+          "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+          "url": "https://www.aibase.com/news/32761",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
@@ -807,13 +868,13 @@
       ],
       "items": [
         {
-          "id": "1ef3299a10db5486eb0cb7975d26704275531a8e",
-          "title": "麦肯锡推“AI 版年度总结”，为 3.5 万员工生成专属使用画像",
-          "url": "https://www.aibase.com/news/32730",
+          "id": "182c5dae1273ac78a2a7ce4b4d754343dd728444",
+          "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+          "url": "https://www.aibase.com/news/32761",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-07T04:02:54.529599Z"
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
@@ -833,59 +894,59 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T04:02:54.529599Z",
-      "latest_at": "2026-12-07T04:02:54.529599Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "1ef3299a10db5486eb0cb7975d26704275531a8e",
-        "title": "麦肯锡推“AI 版年度总结”，为 3.5 万员工生成专属使用画像",
-        "url": "https://www.aibase.com/news/32730",
+        "id": "182c5dae1273ac78a2a7ce4b4d754343dd728444",
+        "title": "更换AI工具无需重新积累数据，英伟达等四家公司推动智能体互通",
+        "url": "https://www.aibase.com/news/32761",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_10091fac81d9",
-      "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
-      "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
-      "primary_url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
-      "source": "OpenRouter：Announcements",
-      "source_name": "AI HOT",
+      "story_id": "story_518b5911a181",
+      "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+      "url": "https://www.aibase.com/news/32765",
+      "primary_url": "https://www.aibase.com/news/32765",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "6a8103bd47d5aabfd188d28cde0e54e382072d60",
-          "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
-          "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
-          "source": "OpenRouter：Announcements",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-07T00:00:00Z"
+          "id": "1323afeaff0382bcce1d8a0965372db17853bd94",
+          "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+          "url": "https://www.aibase.com/news/32765",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenRouter：Announcements"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "6a8103bd47d5aabfd188d28cde0e54e382072d60",
-          "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
-          "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
-          "source": "OpenRouter：Announcements",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-07T00:00:00Z"
+          "id": "1323afeaff0382bcce1d8a0965372db17853bd94",
+          "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+          "url": "https://www.aibase.com/news/32765",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7783,
-      "importance": 0.7783,
-      "importance_score": 0.7783,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8313,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -893,59 +954,59 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-07T00:00:00Z",
-      "latest_at": "2026-12-07T00:00:00Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "6a8103bd47d5aabfd188d28cde0e54e382072d60",
-        "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
-        "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
-        "source": "OpenRouter：Announcements",
-        "source_name": "AI HOT"
+        "id": "1323afeaff0382bcce1d8a0965372db17853bd94",
+        "title": "段永平称 Claude 写 99% 代码、码农或消失，但 AI 未必全面胜出",
+        "url": "https://www.aibase.com/news/32765",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_9c5dc54dacf1",
-      "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-      "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-      "primary_url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-      "source": "公众号：数字生命卡兹克",
-      "source_name": "AI HOT",
+      "story_id": "story_d5bb14704cef",
+      "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+      "url": "https://www.aibase.com/news/32771",
+      "primary_url": "https://www.aibase.com/news/32771",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "13e23938db1773cda6940ddf574d5ad19a925932",
-          "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-          "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-          "source": "公众号：数字生命卡兹克",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T23:56:00Z"
+          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
+          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "url": "https://www.aibase.com/news/32771",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "公众号：数字生命卡兹克"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "13e23938db1773cda6940ddf574d5ad19a925932",
-          "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-          "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-          "source": "公众号：数字生命卡兹克",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T23:56:00Z"
+          "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
+          "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+          "url": "https://www.aibase.com/news/32771",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7777,
-      "importance": 0.7777,
-      "importance_score": 0.7777,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.8285,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -953,59 +1014,59 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-06T23:56:00Z",
-      "latest_at": "2026-12-06T23:56:00Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "13e23938db1773cda6940ddf574d5ad19a925932",
-        "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-        "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-        "source": "公众号：数字生命卡兹克",
-        "source_name": "AI HOT"
+        "id": "e8b5881f15d061a6d5ec5c8614c758a61925382e",
+        "title": "消息称支付宝AI再落一子:灵光接管阿宝，全面切入生活服务",
+        "url": "https://www.aibase.com/news/32771",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f00cd6904ba5",
-      "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-      "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-      "primary_url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
+      "story_id": "story_9919092abbe7",
+      "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+      "url": "https://www.aibase.com/news/32764",
+      "primary_url": "https://www.aibase.com/news/32764",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "331a613529a3a9192bcb57e0bbb43ee6fa074049",
-          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-          "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T22:56:58Z"
+          "id": "097f22b6a8eb6412998c263131e34f4c613ab5f9",
+          "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+          "url": "https://www.aibase.com/news/32764",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "IT之家·人工智能"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "331a613529a3a9192bcb57e0bbb43ee6fa074049",
-          "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-          "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T22:56:58Z"
+          "id": "097f22b6a8eb6412998c263131e34f4c613ab5f9",
+          "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+          "url": "https://www.aibase.com/news/32764",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7695,
-      "importance": 0.7695,
-      "importance_score": 0.7695,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7875,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1013,59 +1074,59 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-06T22:56:58Z",
-      "latest_at": "2026-12-06T22:56:58Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "331a613529a3a9192bcb57e0bbb43ee6fa074049",
-        "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-        "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
+        "id": "097f22b6a8eb6412998c263131e34f4c613ab5f9",
+        "title": "灵光直连支付宝小程序，首批接入瑞幸、肯德基、星巴克、蜜雪冰城等16项商家服务",
+        "url": "https://www.aibase.com/news/32764",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_21af1b38899f",
-      "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
-      "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
-      "primary_url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
-      "source": "Ado Kukic",
-      "source_name": "AI HOT",
+      "story_id": "story_ede806f835e7",
+      "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
+      "url": "https://www.aibase.com/news/32763",
+      "primary_url": "https://www.aibase.com/news/32763",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "0be6f9fbedcc205881ed48c9ef92a927cc31e044",
-          "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
-          "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T21:21:56Z"
+          "id": "b452a42c51e3b01560819839695e90a4b6cbbaa6",
+          "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
+          "url": "https://www.aibase.com/news/32763",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Ado Kukic"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "0be6f9fbedcc205881ed48c9ef92a927cc31e044",
-          "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
-          "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T21:21:56Z"
+          "id": "b452a42c51e3b01560819839695e90a4b6cbbaa6",
+          "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
+          "url": "https://www.aibase.com/news/32763",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7563,
-      "importance": 0.7563,
-      "importance_score": 0.7563,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7215,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1073,132 +1134,74 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-06T21:21:56Z",
-      "latest_at": "2026-12-06T21:21:56Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "0be6f9fbedcc205881ed48c9ef92a927cc31e044",
-        "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
-        "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
-        "source": "Ado Kukic",
-        "source_name": "AI HOT"
+        "id": "b452a42c51e3b01560819839695e90a4b6cbbaa6",
+        "title": "补齐物理 AI 关键拼图！AMD 收购华沙仿真大厂 Robotec.ai",
+        "url": "https://www.aibase.com/news/32763",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_3ded888f4506",
-      "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
-      "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
-      "primary_url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
-      "source": "Ado Kukic",
-      "source_name": "AI HOT",
+      "story_id": "story_363ea18e3010",
+      "title": "豆包App接入演唱会购票: 查场次、选票价、对话内下单",
+      "url": "https://www.aibase.com/news/32757",
+      "primary_url": "https://www.aibase.com/news/32757",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "f2ff4f1234db6d0a81db4932b59f6d5ac8ffb526",
-          "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
-          "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T19:05:28Z"
+          "id": "4449bb47028c18739f24a98e7f9e11fa5246a163",
+          "title": "豆包App接入演唱会购票: 查场次、选票价、对话内下单",
+          "url": "https://www.aibase.com/news/32757",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Ado Kukic"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "f2ff4f1234db6d0a81db4932b59f6d5ac8ffb526",
-          "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
-          "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T19:05:28Z"
+          "id": "4449bb47028c18739f24a98e7f9e11fa5246a163",
+          "title": "豆包App接入演唱会购票: 查场次、选票价、对话内下单",
+          "url": "https://www.aibase.com/news/32757",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-08T08:01:39.207831Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7374,
-      "importance": 0.7374,
-      "importance_score": 0.7374,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.6268,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-06T19:05:28Z",
-      "latest_at": "2026-12-06T19:05:28Z",
+      "earliest_at": "2026-12-08T08:01:39.207831Z",
+      "latest_at": "2026-12-08T08:01:39.207831Z",
       "primary_item": {
-        "id": "f2ff4f1234db6d0a81db4932b59f6d5ac8ffb526",
-        "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
-        "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
-        "source": "Ado Kukic",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_e6b2b3c8f72c",
-      "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
-      "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-      "primary_url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-      "source": "Mustafa Suleyman",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "f33fb259b37b0d135b91a20c165b50c21451ecab",
-          "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
-          "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-          "source": "Mustafa Suleyman",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T17:26:36Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Mustafa Suleyman"
-      ],
-      "items": [
-        {
-          "id": "f33fb259b37b0d135b91a20c165b50c21451ecab",
-          "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
-          "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-          "source": "Mustafa Suleyman",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-06T17:26:36Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7236,
-      "importance": 0.7236,
-      "importance_score": 0.7236,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.5581,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-06T17:26:36Z",
-      "latest_at": "2026-12-06T17:26:36Z",
-      "primary_item": {
-        "id": "f33fb259b37b0d135b91a20c165b50c21451ecab",
-        "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
-        "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
-        "source": "Mustafa Suleyman",
-        "source_name": "AI HOT"
+        "id": "4449bb47028c18739f24a98e7f9e11fa5246a163",
+        "title": "豆包App接入演唱会购票: 查场次、选票价、对话内下单",
+        "url": "https://www.aibase.com/news/32757",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     }
   ]
