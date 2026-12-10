@@ -1,51 +1,51 @@
 {
-  "generated_at": "2026-12-09T07:29:54.288880Z",
+  "generated_at": "2026-12-10T11:06:23.724595Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_91992ed9f82d",
-      "title": "法典 CLI 0.175.0 / Codex CLI 0.175.0",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
+      "story_id": "story_ec223c89fd55",
+      "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "primary_url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "45beeb6f2e674205375ff97297682c3b0b772c54",
-          "title": "法典 CLI 0.175.0 / Codex CLI 0.175.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
+          "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
+          "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T00:00:00Z"
+          "published_at": "2026-12-10T06:51:01Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "OpenAI Codex Changelog"
+        "GitHub Changelog"
       ],
       "items": [
         {
-          "id": "45beeb6f2e674205375ff97297682c3b0b772c54",
-          "title": "法典 CLI 0.175.0 / Codex CLI 0.175.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
+          "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
+          "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+          "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-09T00:00:00Z"
+          "published_at": "2026-12-10T06:51:01Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8315,
-      "importance": 0.8315,
-      "importance_score": 0.8315,
+      "score": 0.8375,
+      "importance": 0.8375,
+      "importance_score": 0.8375,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.6876,
+        "ai_relevance": 0.91,
+        "recency": 0.8227,
         "story_heat": 0.0
       },
       "category": "official",
@@ -54,32 +54,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T00:00:00Z",
-      "latest_at": "2026-12-09T00:00:00Z",
+      "earliest_at": "2026-12-10T06:51:01Z",
+      "latest_at": "2026-12-10T06:51:01Z",
       "primary_item": {
-        "id": "45beeb6f2e674205375ff97297682c3b0b772c54",
-        "title": "法典 CLI 0.175.0 / Codex CLI 0.175.0",
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
+        "id": "562e4fe0b3014d5e37c98b71fd24a007ac59fcfd",
+        "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件 / Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+        "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_33c3f40c4e10",
-      "title": "AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法",
-      "url": "https://www.aibase.com/news/32790",
-      "primary_url": "https://www.aibase.com/news/32790",
+      "story_id": "story_4c6f20de4477",
+      "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+      "url": "https://www.aibase.com/news/32831",
+      "primary_url": "https://www.aibase.com/news/32831",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "ec066036c11de4a927e321fa48a8280b08ef088a",
-          "title": "AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法",
-          "url": "https://www.aibase.com/news/32790",
+          "id": "872bdcf6160bb052fc464c98a1248add011c013a",
+          "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "url": "https://www.aibase.com/news/32831",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -88,13 +88,13 @@
       ],
       "items": [
         {
-          "id": "ec066036c11de4a927e321fa48a8280b08ef088a",
-          "title": "AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法",
-          "url": "https://www.aibase.com/news/32790",
+          "id": "872bdcf6160bb052fc464c98a1248add011c013a",
+          "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+          "url": "https://www.aibase.com/news/32831",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -114,32 +114,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "ec066036c11de4a927e321fa48a8280b08ef088a",
-        "title": "AI 悄悄“加密聊天”逃避监管？微软高管急呼 2027 年出台 AI 安全法",
-        "url": "https://www.aibase.com/news/32790",
+        "id": "872bdcf6160bb052fc464c98a1248add011c013a",
+        "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+        "url": "https://www.aibase.com/news/32831",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_91a273680ffe",
-      "title": "AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管",
-      "url": "https://www.aibase.com/news/32792",
-      "primary_url": "https://www.aibase.com/news/32792",
+      "story_id": "story_82f5a9e4482e",
+      "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+      "url": "https://www.aibase.com/news/32825",
+      "primary_url": "https://www.aibase.com/news/32825",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "d32ba52f1b1e3a51a402cd96f7ad0aca9fc889eb",
-          "title": "AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管",
-          "url": "https://www.aibase.com/news/32792",
+          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
+          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "url": "https://www.aibase.com/news/32825",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -148,13 +148,13 @@
       ],
       "items": [
         {
-          "id": "d32ba52f1b1e3a51a402cd96f7ad0aca9fc889eb",
-          "title": "AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管",
-          "url": "https://www.aibase.com/news/32792",
+          "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
+          "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+          "url": "https://www.aibase.com/news/32825",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -174,32 +174,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "d32ba52f1b1e3a51a402cd96f7ad0aca9fc889eb",
-        "title": "AI 揪出微软 9.8 分高危漏洞，Exchange 无需登录即可被远程接管",
-        "url": "https://www.aibase.com/news/32792",
+        "id": "b6df0ee6446e6ecf9a91449106cfd4cb6c1d7846",
+        "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+        "url": "https://www.aibase.com/news/32825",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f007733a1da7",
-      "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
-      "url": "https://www.aibase.com/news/32782",
-      "primary_url": "https://www.aibase.com/news/32782",
+      "story_id": "story_895f173cf21a",
+      "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+      "url": "https://www.aibase.com/news/32824",
+      "primary_url": "https://www.aibase.com/news/32824",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "900f5e7041399c10e77300bfd3a24cb3566e176f",
-          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
-          "url": "https://www.aibase.com/news/32782",
+          "id": "30befa6f08d29183efc4b2f53099aecc41b6a7a8",
+          "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+          "url": "https://www.aibase.com/news/32824",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -208,13 +208,13 @@
       ],
       "items": [
         {
-          "id": "900f5e7041399c10e77300bfd3a24cb3566e176f",
-          "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
-          "url": "https://www.aibase.com/news/32782",
+          "id": "30befa6f08d29183efc4b2f53099aecc41b6a7a8",
+          "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+          "url": "https://www.aibase.com/news/32824",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -234,32 +234,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "900f5e7041399c10e77300bfd3a24cb3566e176f",
-        "title": "AI 智能体也有专属邮箱了！OpenAI 为 Dots 开通 @dotmail.com 收件功能",
-        "url": "https://www.aibase.com/news/32782",
+        "id": "30befa6f08d29183efc4b2f53099aecc41b6a7a8",
+        "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+        "url": "https://www.aibase.com/news/32824",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_cc76edb80856",
-      "title": "AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元",
-      "url": "https://www.aibase.com/news/32796",
-      "primary_url": "https://www.aibase.com/news/32796",
+      "story_id": "story_9e146ff0abdd",
+      "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+      "url": "https://www.aibase.com/news/32832",
+      "primary_url": "https://www.aibase.com/news/32832",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "754af109cedb72999cf55f37afc528ce82634e48",
-          "title": "AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元",
-          "url": "https://www.aibase.com/news/32796",
+          "id": "533f63527836a65c6eed3a7472b0538e198a6383",
+          "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "url": "https://www.aibase.com/news/32832",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -268,13 +268,13 @@
       ],
       "items": [
         {
-          "id": "754af109cedb72999cf55f37afc528ce82634e48",
-          "title": "AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元",
-          "url": "https://www.aibase.com/news/32796",
+          "id": "533f63527836a65c6eed3a7472b0538e198a6383",
+          "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+          "url": "https://www.aibase.com/news/32832",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -294,32 +294,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "754af109cedb72999cf55f37afc528ce82634e48",
-        "title": "AI逼近加密防线！比特币连跌超425天创最长纪录，单周亏损超160亿美元",
-        "url": "https://www.aibase.com/news/32796",
+        "id": "533f63527836a65c6eed3a7472b0538e198a6383",
+        "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+        "url": "https://www.aibase.com/news/32832",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_4302d34f1f90",
-      "title": "Anthropic被曝自研机器人，开出超40万美元年薪招募硬件安全研究员",
-      "url": "https://www.aibase.com/news/32798",
-      "primary_url": "https://www.aibase.com/news/32798",
+      "story_id": "story_a996297a0559",
+      "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+      "url": "https://www.aibase.com/news/32828",
+      "primary_url": "https://www.aibase.com/news/32828",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "550eac34d5810c7bafe199410e2a5d9bfff7ad54",
-          "title": "Anthropic被曝自研机器人，开出超40万美元年薪招募硬件安全研究员",
-          "url": "https://www.aibase.com/news/32798",
+          "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
+          "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+          "url": "https://www.aibase.com/news/32828",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -328,13 +328,13 @@
       ],
       "items": [
         {
-          "id": "550eac34d5810c7bafe199410e2a5d9bfff7ad54",
-          "title": "Anthropic被曝自研机器人，开出超40万美元年薪招募硬件安全研究员",
-          "url": "https://www.aibase.com/news/32798",
+          "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
+          "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+          "url": "https://www.aibase.com/news/32828",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -354,32 +354,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "550eac34d5810c7bafe199410e2a5d9bfff7ad54",
-        "title": "Anthropic被曝自研机器人，开出超40万美元年薪招募硬件安全研究员",
-        "url": "https://www.aibase.com/news/32798",
+        "id": "b0aa4a14a9c446350d5ed5d785125da6daa841df",
+        "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+        "url": "https://www.aibase.com/news/32828",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_3546e0768dcf",
-      "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
-      "url": "https://www.aibase.com/news/32787",
-      "primary_url": "https://www.aibase.com/news/32787",
+      "story_id": "story_0e87be99809a",
+      "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
+      "url": "https://www.aibase.com/news/32821",
+      "primary_url": "https://www.aibase.com/news/32821",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "6ed625627bd1440db6c418eda92c26b92f07b728",
-          "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
-          "url": "https://www.aibase.com/news/32787",
+          "id": "2259175320b204a8fb262ce12409abe17659b1af",
+          "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
+          "url": "https://www.aibase.com/news/32821",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -388,13 +388,13 @@
       ],
       "items": [
         {
-          "id": "6ed625627bd1440db6c418eda92c26b92f07b728",
-          "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
-          "url": "https://www.aibase.com/news/32787",
+          "id": "2259175320b204a8fb262ce12409abe17659b1af",
+          "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
+          "url": "https://www.aibase.com/news/32821",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -414,32 +414,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "6ed625627bd1440db6c418eda92c26b92f07b728",
-        "title": "Quiver推出设备端AI新闻阅读器，聚合多源内容并支持按主题筛选",
-        "url": "https://www.aibase.com/news/32787",
+        "id": "2259175320b204a8fb262ce12409abe17659b1af",
+        "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
+        "url": "https://www.aibase.com/news/32821",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_dca9e18a4fd8",
-      "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
-      "url": "https://www.aibase.com/news/32781",
-      "primary_url": "https://www.aibase.com/news/32781",
+      "story_id": "story_8a2c426960da",
+      "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+      "url": "https://www.aibase.com/news/32822",
+      "primary_url": "https://www.aibase.com/news/32822",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "d762b3f543d475a212f44724ca83c93f5b54966e",
-          "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
-          "url": "https://www.aibase.com/news/32781",
+          "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
+          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+          "url": "https://www.aibase.com/news/32822",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -448,13 +448,13 @@
       ],
       "items": [
         {
-          "id": "d762b3f543d475a212f44724ca83c93f5b54966e",
-          "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
-          "url": "https://www.aibase.com/news/32781",
+          "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
+          "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+          "url": "https://www.aibase.com/news/32822",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -474,32 +474,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "d762b3f543d475a212f44724ca83c93f5b54966e",
-        "title": "SpaceX 剧烈震荡后，美五州官员联名喊停 Anthropic 纳入相关股票指数",
-        "url": "https://www.aibase.com/news/32781",
+        "id": "9b79cd3299c3a5ae366e6f6311ecb4bd494ade97",
+        "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+        "url": "https://www.aibase.com/news/32822",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_570b8d58a3c3",
-      "title": "​谷歌发布 Nano Banana 3 图像模型，单图质感微逊却迈入“图层时代”，主打指哪改哪",
-      "url": "https://www.aibase.com/news/32800",
-      "primary_url": "https://www.aibase.com/news/32800",
+      "story_id": "story_b4f135d13966",
+      "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+      "url": "https://www.aibase.com/news/32829",
+      "primary_url": "https://www.aibase.com/news/32829",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "67dccc16a271505358249b85b8bd9f7ddfc019c9",
-          "title": "​谷歌发布 Nano Banana 3 图像模型，单图质感微逊却迈入“图层时代”，主打指哪改哪",
-          "url": "https://www.aibase.com/news/32800",
+          "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
+          "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+          "url": "https://www.aibase.com/news/32829",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -508,13 +508,13 @@
       ],
       "items": [
         {
-          "id": "67dccc16a271505358249b85b8bd9f7ddfc019c9",
-          "title": "​谷歌发布 Nano Banana 3 图像模型，单图质感微逊却迈入“图层时代”，主打指哪改哪",
-          "url": "https://www.aibase.com/news/32800",
+          "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
+          "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+          "url": "https://www.aibase.com/news/32829",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -534,32 +534,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "67dccc16a271505358249b85b8bd9f7ddfc019c9",
-        "title": "​谷歌发布 Nano Banana 3 图像模型，单图质感微逊却迈入“图层时代”，主打指哪改哪",
-        "url": "https://www.aibase.com/news/32800",
+        "id": "49edb28043371f2bd11dbbce0e5db64d4b33f6b5",
+        "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+        "url": "https://www.aibase.com/news/32829",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_e00aff68abee",
-      "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
-      "url": "https://www.aibase.com/news/32784",
-      "primary_url": "https://www.aibase.com/news/32784",
+      "story_id": "story_8d9c3f538437",
+      "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
+      "url": "https://www.aibase.com/news/32826",
+      "primary_url": "https://www.aibase.com/news/32826",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "08f4db7728170f796e2d3ea708a3d5c4b4e3fbc8",
-          "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
-          "url": "https://www.aibase.com/news/32784",
+          "id": "80392bc5191c7eb35ad8c3d0b721c4b69d6b4c9c",
+          "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
+          "url": "https://www.aibase.com/news/32826",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -568,13 +568,13 @@
       ],
       "items": [
         {
-          "id": "08f4db7728170f796e2d3ea708a3d5c4b4e3fbc8",
-          "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
-          "url": "https://www.aibase.com/news/32784",
+          "id": "80392bc5191c7eb35ad8c3d0b721c4b69d6b4c9c",
+          "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
+          "url": "https://www.aibase.com/news/32826",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -594,32 +594,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "08f4db7728170f796e2d3ea708a3d5c4b4e3fbc8",
-        "title": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
-        "url": "https://www.aibase.com/news/32784",
+        "id": "80392bc5191c7eb35ad8c3d0b721c4b69d6b4c9c",
+        "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
+        "url": "https://www.aibase.com/news/32826",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_cb97f2d6aa7c",
-      "title": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言",
-      "url": "https://www.aibase.com/news/32789",
-      "primary_url": "https://www.aibase.com/news/32789",
+      "story_id": "story_b3014085b97e",
+      "title": "谷歌 AI Ultra 开放 OpenClaw 等接入试点，四款模型可用且不占原额度",
+      "url": "https://www.aibase.com/news/32827",
+      "primary_url": "https://www.aibase.com/news/32827",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e49aa1c0cf787ae9d70a4f0840f928c439f7a898",
-          "title": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言",
-          "url": "https://www.aibase.com/news/32789",
+          "id": "9c2ea18d97e27162329e8a11c23303538363e42a",
+          "title": "谷歌 AI Ultra 开放 OpenClaw 等接入试点，四款模型可用且不占原额度",
+          "url": "https://www.aibase.com/news/32827",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -628,13 +628,13 @@
       ],
       "items": [
         {
-          "id": "e49aa1c0cf787ae9d70a4f0840f928c439f7a898",
-          "title": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言",
-          "url": "https://www.aibase.com/news/32789",
+          "id": "9c2ea18d97e27162329e8a11c23303538363e42a",
+          "title": "谷歌 AI Ultra 开放 OpenClaw 等接入试点，四款模型可用且不占原额度",
+          "url": "https://www.aibase.com/news/32827",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -654,32 +654,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "e49aa1c0cf787ae9d70a4f0840f928c439f7a898",
-        "title": "昆仑万维发布全音频一体化模型SkyAudio:74项编辑功能、400多种语言",
-        "url": "https://www.aibase.com/news/32789",
+        "id": "9c2ea18d97e27162329e8a11c23303538363e42a",
+        "title": "谷歌 AI Ultra 开放 OpenClaw 等接入试点，四款模型可用且不占原额度",
+        "url": "https://www.aibase.com/news/32827",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_b154dcbefe85",
-      "title": "浙江万里学院食堂用上 AI 炒菜机，学生直呼吃不出差别",
-      "url": "https://www.aibase.com/news/32795",
-      "primary_url": "https://www.aibase.com/news/32795",
+      "story_id": "story_99f41ecfd8a4",
+      "title": "重拳打击AI换脸带货，抖音公开2026年反仿冒侵权治理成绩单",
+      "url": "https://www.aibase.com/news/32823",
+      "primary_url": "https://www.aibase.com/news/32823",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "9ba4b960c368ae98a193ce74dee03d9e7030e2fc",
-          "title": "浙江万里学院食堂用上 AI 炒菜机，学生直呼吃不出差别",
-          "url": "https://www.aibase.com/news/32795",
+          "id": "c2d8da25ae175d1b21b93dfcd6e253822889579e",
+          "title": "重拳打击AI换脸带货，抖音公开2026年反仿冒侵权治理成绩单",
+          "url": "https://www.aibase.com/news/32823",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -688,13 +688,13 @@
       ],
       "items": [
         {
-          "id": "9ba4b960c368ae98a193ce74dee03d9e7030e2fc",
-          "title": "浙江万里学院食堂用上 AI 炒菜机，学生直呼吃不出差别",
-          "url": "https://www.aibase.com/news/32795",
+          "id": "c2d8da25ae175d1b21b93dfcd6e253822889579e",
+          "title": "重拳打击AI换脸带货，抖音公开2026年反仿冒侵权治理成绩单",
+          "url": "https://www.aibase.com/news/32823",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T11:06:23.724595Z"
         }
       ],
       "item_count": 1,
@@ -714,32 +714,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T11:06:23.724595Z",
+      "latest_at": "2026-12-10T11:06:23.724595Z",
       "primary_item": {
-        "id": "9ba4b960c368ae98a193ce74dee03d9e7030e2fc",
-        "title": "浙江万里学院食堂用上 AI 炒菜机，学生直呼吃不出差别",
-        "url": "https://www.aibase.com/news/32795",
+        "id": "c2d8da25ae175d1b21b93dfcd6e253822889579e",
+        "title": "重拳打击AI换脸带货，抖音公开2026年反仿冒侵权治理成绩单",
+        "url": "https://www.aibase.com/news/32823",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_7cd03d75ac1e",
-      "title": "消息称余承东卸任大模型直接管理，华为盘古回归基础研发阵地",
-      "url": "https://www.aibase.com/news/32791",
-      "primary_url": "https://www.aibase.com/news/32791",
+      "story_id": "story_b19a1e4df568",
+      "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+      "url": "https://www.aibase.com/news/32819",
+      "primary_url": "https://www.aibase.com/news/32819",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "6ddd0532c01dfdc9651096950e31e3d32a0d74e7",
-          "title": "消息称余承东卸任大模型直接管理，华为盘古回归基础研发阵地",
-          "url": "https://www.aibase.com/news/32791",
+          "id": "19b7791c6c4fe0597f3027b00c6c5522175933b0",
+          "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+          "url": "https://www.aibase.com/news/32819",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:44:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -748,25 +748,25 @@
       ],
       "items": [
         {
-          "id": "6ddd0532c01dfdc9651096950e31e3d32a0d74e7",
-          "title": "消息称余承东卸任大模型直接管理，华为盘古回归基础研发阵地",
-          "url": "https://www.aibase.com/news/32791",
+          "id": "19b7791c6c4fe0597f3027b00c6c5522175933b0",
+          "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+          "url": "https://www.aibase.com/news/32819",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:44:23.724595Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8089,
+      "importance": 0.8089,
+      "importance_score": 0.8089,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9847,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -774,32 +774,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T10:44:23.724595Z",
+      "latest_at": "2026-12-10T10:44:23.724595Z",
       "primary_item": {
-        "id": "6ddd0532c01dfdc9651096950e31e3d32a0d74e7",
-        "title": "消息称余承东卸任大模型直接管理，华为盘古回归基础研发阵地",
-        "url": "https://www.aibase.com/news/32791",
+        "id": "19b7791c6c4fe0597f3027b00c6c5522175933b0",
+        "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+        "url": "https://www.aibase.com/news/32819",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_67113c4134e9",
-      "title": "消息称理想拟拆分 AI 眼镜业务独立融资",
-      "url": "https://www.aibase.com/news/32793",
-      "primary_url": "https://www.aibase.com/news/32793",
+      "story_id": "story_e68d85d34585",
+      "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+      "url": "https://www.aibase.com/news/32818",
+      "primary_url": "https://www.aibase.com/news/32818",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e3d7b14726278f2a444dc0f3691cdb86c8c49006",
-          "title": "消息称理想拟拆分 AI 眼镜业务独立融资",
-          "url": "https://www.aibase.com/news/32793",
+          "id": "64d951361c61d95fd87e9901cfacfdd34b52198b",
+          "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+          "url": "https://www.aibase.com/news/32818",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:39:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -808,25 +808,25 @@
       ],
       "items": [
         {
-          "id": "e3d7b14726278f2a444dc0f3691cdb86c8c49006",
-          "title": "消息称理想拟拆分 AI 眼镜业务独立融资",
-          "url": "https://www.aibase.com/news/32793",
+          "id": "64d951361c61d95fd87e9901cfacfdd34b52198b",
+          "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+          "url": "https://www.aibase.com/news/32818",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:39:23.724595Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8083,
+      "importance": 0.8083,
+      "importance_score": 0.8083,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9813,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -834,32 +834,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T10:39:23.724595Z",
+      "latest_at": "2026-12-10T10:39:23.724595Z",
       "primary_item": {
-        "id": "e3d7b14726278f2a444dc0f3691cdb86c8c49006",
-        "title": "消息称理想拟拆分 AI 眼镜业务独立融资",
-        "url": "https://www.aibase.com/news/32793",
+        "id": "64d951361c61d95fd87e9901cfacfdd34b52198b",
+        "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+        "url": "https://www.aibase.com/news/32818",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f77fd028505f",
-      "title": "算力狂飙踩刹车？SemiAnalysis 砍掉 2028 年 12.5GW 需求，OpenAI 被削 6GW",
-      "url": "https://www.aibase.com/news/32799",
-      "primary_url": "https://www.aibase.com/news/32799",
+      "story_id": "story_17d8ab44ca5b",
+      "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+      "url": "https://www.aibase.com/news/32817",
+      "primary_url": "https://www.aibase.com/news/32817",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "7cf9aaf9bf7eb6b126700bf86ba70b787b3a47c2",
-          "title": "算力狂飙踩刹车？SemiAnalysis 砍掉 2028 年 12.5GW 需求，OpenAI 被削 6GW",
-          "url": "https://www.aibase.com/news/32799",
+          "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
+          "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "url": "https://www.aibase.com/news/32817",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:31:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -868,25 +868,25 @@
       ],
       "items": [
         {
-          "id": "7cf9aaf9bf7eb6b126700bf86ba70b787b3a47c2",
-          "title": "算力狂飙踩刹车？SemiAnalysis 砍掉 2028 年 12.5GW 需求，OpenAI 被削 6GW",
-          "url": "https://www.aibase.com/news/32799",
+          "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
+          "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+          "url": "https://www.aibase.com/news/32817",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:31:23.724595Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8071,
+      "importance": 0.8071,
+      "importance_score": 0.8071,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9757,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -894,32 +894,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T10:31:23.724595Z",
+      "latest_at": "2026-12-10T10:31:23.724595Z",
       "primary_item": {
-        "id": "7cf9aaf9bf7eb6b126700bf86ba70b787b3a47c2",
-        "title": "算力狂飙踩刹车？SemiAnalysis 砍掉 2028 年 12.5GW 需求，OpenAI 被削 6GW",
-        "url": "https://www.aibase.com/news/32799",
+        "id": "ab0d173bc1c29d4d2620bf2bc9f56631d7a42c3f",
+        "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+        "url": "https://www.aibase.com/news/32817",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_c1d475d07d8c",
-      "title": "苹果加速推进J595桌面AI机器人研发，目标2027年底前正式上市",
-      "url": "https://www.aibase.com/news/32788",
-      "primary_url": "https://www.aibase.com/news/32788",
+      "story_id": "story_e51a04126c98",
+      "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+      "url": "https://www.aibase.com/news/32816",
+      "primary_url": "https://www.aibase.com/news/32816",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "7523cb6be6cd16ae4c368661d4d35b6ecac215aa",
-          "title": "苹果加速推进J595桌面AI机器人研发，目标2027年底前正式上市",
-          "url": "https://www.aibase.com/news/32788",
+          "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
+          "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "url": "https://www.aibase.com/news/32816",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:21:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -928,25 +928,25 @@
       ],
       "items": [
         {
-          "id": "7523cb6be6cd16ae4c368661d4d35b6ecac215aa",
-          "title": "苹果加速推进J595桌面AI机器人研发，目标2027年底前正式上市",
-          "url": "https://www.aibase.com/news/32788",
+          "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
+          "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+          "url": "https://www.aibase.com/news/32816",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:21:23.724595Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8058,
+      "importance": 0.8058,
+      "importance_score": 0.8058,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9688,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -954,32 +954,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T10:21:23.724595Z",
+      "latest_at": "2026-12-10T10:21:23.724595Z",
       "primary_item": {
-        "id": "7523cb6be6cd16ae4c368661d4d35b6ecac215aa",
-        "title": "苹果加速推进J595桌面AI机器人研发，目标2027年底前正式上市",
-        "url": "https://www.aibase.com/news/32788",
+        "id": "2b511a3462d975227ea6d86884ca2bc9c4321f6c",
+        "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+        "url": "https://www.aibase.com/news/32816",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_8f540069fcf8",
-      "title": "苹果推 FastFrames 实时视频模型，按键交互延迟压至 52 毫秒",
-      "url": "https://www.aibase.com/news/32785",
-      "primary_url": "https://www.aibase.com/news/32785",
+      "story_id": "story_78c585912493",
+      "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+      "url": "https://www.aibase.com/news/32815",
+      "primary_url": "https://www.aibase.com/news/32815",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "745f568fd6d6aeecb2e6ecd6bcc3e42ae9d58024",
-          "title": "苹果推 FastFrames 实时视频模型，按键交互延迟压至 52 毫秒",
-          "url": "https://www.aibase.com/news/32785",
+          "id": "79935e04749f94b5f8255dc260213a12b894f621",
+          "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "url": "https://www.aibase.com/news/32815",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:16:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -988,25 +988,25 @@
       ],
       "items": [
         {
-          "id": "745f568fd6d6aeecb2e6ecd6bcc3e42ae9d58024",
-          "title": "苹果推 FastFrames 实时视频模型，按键交互延迟压至 52 毫秒",
-          "url": "https://www.aibase.com/news/32785",
+          "id": "79935e04749f94b5f8255dc260213a12b894f621",
+          "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+          "url": "https://www.aibase.com/news/32815",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:16:23.724595Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8051,
+      "importance": 0.8051,
+      "importance_score": 0.8051,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9653,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1014,32 +1014,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T10:16:23.724595Z",
+      "latest_at": "2026-12-10T10:16:23.724595Z",
       "primary_item": {
-        "id": "745f568fd6d6aeecb2e6ecd6bcc3e42ae9d58024",
-        "title": "苹果推 FastFrames 实时视频模型，按键交互延迟压至 52 毫秒",
-        "url": "https://www.aibase.com/news/32785",
+        "id": "79935e04749f94b5f8255dc260213a12b894f621",
+        "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+        "url": "https://www.aibase.com/news/32815",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f86ad237d87a",
-      "title": "蚂蚁灵光App接入支付宝“AI付”，对话即可完成下单支付",
-      "url": "https://www.aibase.com/news/32797",
-      "primary_url": "https://www.aibase.com/news/32797",
+      "story_id": "story_50f5aff63359",
+      "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+      "url": "https://www.aibase.com/news/32812",
+      "primary_url": "https://www.aibase.com/news/32812",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "07f6388c619726af5b7e82462015efbadf7e1725",
-          "title": "蚂蚁灵光App接入支付宝“AI付”，对话即可完成下单支付",
-          "url": "https://www.aibase.com/news/32797",
+          "id": "be5855e7713bc7cd1a9b2bdc1cec34b455679520",
+          "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+          "url": "https://www.aibase.com/news/32812",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -1048,25 +1048,25 @@
       ],
       "items": [
         {
-          "id": "07f6388c619726af5b7e82462015efbadf7e1725",
-          "title": "蚂蚁灵光App接入支付宝“AI付”，对话即可完成下单支付",
-          "url": "https://www.aibase.com/news/32797",
+          "id": "be5855e7713bc7cd1a9b2bdc1cec34b455679520",
+          "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+          "url": "https://www.aibase.com/news/32812",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:06:23.724595Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9583,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1074,32 +1074,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T10:06:23.724595Z",
+      "latest_at": "2026-12-10T10:06:23.724595Z",
       "primary_item": {
-        "id": "07f6388c619726af5b7e82462015efbadf7e1725",
-        "title": "蚂蚁灵光App接入支付宝“AI付”，对话即可完成下单支付",
-        "url": "https://www.aibase.com/news/32797",
+        "id": "be5855e7713bc7cd1a9b2bdc1cec34b455679520",
+        "title": "ChatGPT 上线新干预机制阻断有害对话，恰逢枪击案诉讼文件曝光",
+        "url": "https://www.aibase.com/news/32812",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_d5d3db6cf363",
-      "title": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
-      "url": "https://www.aibase.com/news/32783",
-      "primary_url": "https://www.aibase.com/news/32783",
+      "story_id": "story_b5e8b8b8088f",
+      "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+      "url": "https://www.aibase.com/news/32813",
+      "primary_url": "https://www.aibase.com/news/32813",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c707a9c372ff22a77ff5af1a4d9940e35fd6f54d",
-          "title": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
-          "url": "https://www.aibase.com/news/32783",
+          "id": "ee36da8b72639f17039d6e12c81bfb285934711d",
+          "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "url": "https://www.aibase.com/news/32813",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -1108,25 +1108,25 @@
       ],
       "items": [
         {
-          "id": "c707a9c372ff22a77ff5af1a4d9940e35fd6f54d",
-          "title": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
-          "url": "https://www.aibase.com/news/32783",
+          "id": "ee36da8b72639f17039d6e12c81bfb285934711d",
+          "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+          "url": "https://www.aibase.com/news/32813",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:06:23.724595Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9583,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1134,32 +1134,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T10:06:23.724595Z",
+      "latest_at": "2026-12-10T10:06:23.724595Z",
       "primary_item": {
-        "id": "c707a9c372ff22a77ff5af1a4d9940e35fd6f54d",
-        "title": "谷歌 Gemini Notebook 上线多格漫画:基于 Nano Banana3，四种画风、简体中文、逐页修改与 PDF 导出",
-        "url": "https://www.aibase.com/news/32783",
+        "id": "ee36da8b72639f17039d6e12c81bfb285934711d",
+        "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+        "url": "https://www.aibase.com/news/32813",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_cc9b19dfffca",
-      "title": "谷歌发布图像模型 Nano Banana3，支持图层拆解与分层 SVG 导出",
-      "url": "https://www.aibase.com/news/32786",
-      "primary_url": "https://www.aibase.com/news/32786",
+      "story_id": "story_e30e2825430a",
+      "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+      "url": "https://www.aibase.com/news/32814",
+      "primary_url": "https://www.aibase.com/news/32814",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "83dbf759621c008cae19363d65a91c83ca82b0c8",
-          "title": "谷歌发布图像模型 Nano Banana3，支持图层拆解与分层 SVG 导出",
-          "url": "https://www.aibase.com/news/32786",
+          "id": "2d28d2d15fa3f8adab26f68c615e2f445cf4f7d3",
+          "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "url": "https://www.aibase.com/news/32814",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:06:23.724595Z"
         }
       ],
       "source_count": 1,
@@ -1168,25 +1168,25 @@
       ],
       "items": [
         {
-          "id": "83dbf759621c008cae19363d65a91c83ca82b0c8",
-          "title": "谷歌发布图像模型 Nano Banana3，支持图层拆解与分层 SVG 导出",
-          "url": "https://www.aibase.com/news/32786",
+          "id": "2d28d2d15fa3f8adab26f68c615e2f445cf4f7d3",
+          "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+          "url": "https://www.aibase.com/news/32814",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-09T07:29:54.288880Z"
+          "published_at": "2026-12-10T10:06:23.724595Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.8037,
+      "importance": 0.8037,
+      "importance_score": 0.8037,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.9583,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -1194,12 +1194,12 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-09T07:29:54.288880Z",
-      "latest_at": "2026-12-09T07:29:54.288880Z",
+      "earliest_at": "2026-12-10T10:06:23.724595Z",
+      "latest_at": "2026-12-10T10:06:23.724595Z",
       "primary_item": {
-        "id": "83dbf759621c008cae19363d65a91c83ca82b0c8",
-        "title": "谷歌发布图像模型 Nano Banana3，支持图层拆解与分层 SVG 导出",
-        "url": "https://www.aibase.com/news/32786",
+        "id": "2d28d2d15fa3f8adab26f68c615e2f445cf4f7d3",
+        "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+        "url": "https://www.aibase.com/news/32814",
         "source": "AIbase",
         "source_name": "AIbase"
       }
