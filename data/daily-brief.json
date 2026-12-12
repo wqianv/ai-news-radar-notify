@@ -1,88 +1,313 @@
 {
-  "generated_at": "2026-12-11T11:56:01.584578Z",
+  "generated_at": "2026-12-12T12:10:53.725723Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_91992ed9f82d",
-      "title": "法典 CLI 0.176.1 / Codex CLI 0.176.1",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source": "OpenAI Codex Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_29a161524d04",
+      "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+      "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
+      "primary_url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
+      "source": "The Decoder：AI News",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
-          "title": "法典 CLI 0.176.1 / Codex CLI 0.176.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
-          "title": "法典 CLI 0.177.0 / Codex CLI 0.177.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
-          "title": "法典 CLI 0.177.1 / Codex CLI 0.177.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
+          "id": "5b60f385761561eeb9e5daa768bf4827619662ae",
+          "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+          "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
+          "source": "The Decoder：AI News",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T11:01:38Z"
         }
       ],
-      "source_count": 3,
+      "source_count": 1,
       "source_names": [
-        "OpenAI Codex Changelog"
+        "The Decoder：AI News"
       ],
       "items": [
         {
-          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
-          "title": "法典 CLI 0.176.1 / Codex CLI 0.176.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
-          "title": "法典 CLI 0.177.0 / Codex CLI 0.177.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
-          "title": "法典 CLI 0.177.1 / Codex CLI 0.177.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
+          "id": "5b60f385761561eeb9e5daa768bf4827619662ae",
+          "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+          "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
+          "source": "The Decoder：AI News",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T11:01:38Z"
         }
       ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.8446,
-      "importance": 0.8446,
-      "importance_score": 0.8446,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8024,
+      "importance": 0.8024,
+      "importance_score": 0.8024,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9519,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-12T11:01:38Z",
+      "latest_at": "2026-12-12T11:01:38Z",
+      "primary_item": {
+        "id": "5b60f385761561eeb9e5daa768bf4827619662ae",
+        "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
+        "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
+        "source": "The Decoder：AI News",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_7b467ee777e9",
+      "title": "GitHub Copilot 中的 GPT-6.3 Astra / GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "primary_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+          "title": "GitHub Copilot 中的 GPT-6.3 Astra / GPT-6.3 Astra in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-12T00:36:06Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+          "title": "GitHub Copilot 中的 GPT-6.3 Astra / GPT-6.3 Astra in GitHub Copilot",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-12T00:36:06Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7885,
+      "importance": 0.7885,
+      "importance_score": 0.7885,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
-        "ai_relevance": 0.98,
-        "recency": 0.5028,
-        "story_heat": 0.5
+        "ai_relevance": 0.95,
+        "recency": 0.5175,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-12T00:36:06Z",
+      "latest_at": "2026-12-12T00:36:06Z",
+      "primary_item": {
+        "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
+        "title": "GitHub Copilot 中的 GPT-6.3 Astra / GPT-6.3 Astra in GitHub Copilot",
+        "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_143765968384",
+      "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+      "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+      "primary_url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "959affbd75bf34f9458b482682080e3837ce1e50",
+          "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+          "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T08:32:33Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "IT之家·人工智能"
+      ],
+      "items": [
+        {
+          "id": "959affbd75bf34f9458b482682080e3837ce1e50",
+          "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+          "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T08:32:33Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7817,
+      "importance": 0.7817,
+      "importance_score": 0.7817,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8484,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-12T08:32:33Z",
+      "latest_at": "2026-12-12T08:32:33Z",
+      "primary_item": {
+        "id": "959affbd75bf34f9458b482682080e3837ce1e50",
+        "title": "OpenAI 高管演示 GPT-6.3 Astra 可按时间要求调整回答节奏",
+        "url": "https://aihot.news/items/poebb6bm0hcue3hgggn2th2b8",
+        "source": "IT之家·人工智能",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_fc9f516dbeac",
+      "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
+          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-12T00:11:13Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
+          "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-12T00:11:13Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.773,
+      "importance": 0.773,
+      "importance_score": 0.773,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.5002,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-12T00:11:13Z",
+      "latest_at": "2026-12-12T00:11:13Z",
+      "primary_item": {
+        "id": "69fa178938e34606202a1cf72611229e5f5a6146",
+        "title": "GitHub Copilot 使用情况报告的改进 / Improvements to GitHub Copilot usage reporting",
+        "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_a0beaac744c1",
+      "title": "GPT-6.3 Astra 简介 / Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+          "title": "GPT-6.3 Astra 简介 / Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T19:00:00Z"
+        },
+        {
+          "id": "2378bf9bc27c5ee501363fc3b6fb6cb09320a12d",
+          "title": "GPT-6.3 阿斯特拉 / GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T18:57:48Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "OpenAI News"
+      ],
+      "items": [
+        {
+          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+          "title": "GPT-6.3 Astra 简介 / Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI News",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T19:00:00Z"
+        },
+        {
+          "id": "2378bf9bc27c5ee501363fc3b6fb6cb09320a12d",
+          "title": "GPT-6.3 阿斯特拉 / GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T18:57:48Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.7668,
+      "importance": 0.7668,
+      "importance_score": 0.7668,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.95,
+        "recency": 0.2841,
+        "story_heat": 0.25
       },
       "category": "official",
       "reasons": [
@@ -91,1154 +316,900 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-11T00:00:00Z",
-      "latest_at": "2026-12-11T00:00:00Z",
+      "earliest_at": "2026-12-11T18:57:48Z",
+      "latest_at": "2026-12-11T19:00:00Z",
       "primary_item": {
-        "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
-        "title": "法典 CLI 0.176.1 / Codex CLI 0.176.1",
-        "url": "https://developers.openai.com/codex/changelog",
-        "source": "OpenAI Codex Changelog",
+        "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+        "title": "GPT-6.3 Astra 简介 / Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "source": "OpenAI News",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_557a02034466",
-      "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-      "url": "https://www.aibase.com/news/32859",
-      "primary_url": "https://www.aibase.com/news/32859",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_3b8a3fcf5746",
+      "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
+      "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+      "primary_url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+      "source": "Latent Space",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "url": "https://www.aibase.com/news/32859",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "38ca7ed4b179113917180636114746fd7a83827c",
+          "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
+          "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+          "source": "Latent Space",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T04:30:34Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "Latent Space"
       ],
       "items": [
         {
-          "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-          "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-          "url": "https://www.aibase.com/news/32859",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "38ca7ed4b179113917180636114746fd7a83827c",
+          "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
+          "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+          "source": "Latent Space",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T04:30:34Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7481,
+      "importance": 0.7481,
+      "importance_score": 0.7481,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.6803,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:56:01.584578Z",
-      "latest_at": "2026-12-11T11:56:01.584578Z",
+      "earliest_at": "2026-12-12T04:30:34Z",
+      "latest_at": "2026-12-12T04:30:34Z",
       "primary_item": {
-        "id": "33a974319de85e405d851dc4aa2f669c9d163932",
-        "title": "AI服务器只租不卖还要查岗？英伟达拟改租赁模式防转卖",
-        "url": "https://www.aibase.com/news/32859",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "38ca7ed4b179113917180636114746fd7a83827c",
+        "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
+        "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
+        "source": "Latent Space",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_07c5ad2054e0",
-      "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
-      "url": "https://www.aibase.com/news/32855",
-      "primary_url": "https://www.aibase.com/news/32855",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_be55317ea03d",
+      "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+      "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+      "primary_url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+      "source": "卡尔的 AI 沃茨",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
-          "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
-          "url": "https://www.aibase.com/news/32855",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "3c7f88454290a7267c74ce959a65500fb934f678",
+          "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+          "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+          "source": "卡尔的 AI 沃茨",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T03:26:19Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "卡尔的 AI 沃茨"
       ],
       "items": [
         {
-          "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
-          "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
-          "url": "https://www.aibase.com/news/32855",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "3c7f88454290a7267c74ce959a65500fb934f678",
+          "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+          "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+          "source": "卡尔的 AI 沃茨",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T03:26:19Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7391,
+      "importance": 0.7391,
+      "importance_score": 0.7391,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.6357,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:56:01.584578Z",
-      "latest_at": "2026-12-11T11:56:01.584578Z",
+      "earliest_at": "2026-12-12T03:26:19Z",
+      "latest_at": "2026-12-12T03:26:19Z",
       "primary_item": {
-        "id": "4f9de99b01aa69e108fe8324fdfd1885582ae158",
-        "title": "字节跳动发布最新员工Token管理方案:研发序列月享1500美元额度",
-        "url": "https://www.aibase.com/news/32855",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "3c7f88454290a7267c74ce959a65500fb934f678",
+        "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+        "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+        "source": "卡尔的 AI 沃茨",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_060c843039d4",
-      "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-      "url": "https://www.aibase.com/news/32851",
-      "primary_url": "https://www.aibase.com/news/32851",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_c00e356d7e0b",
+      "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
+      "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
+      "primary_url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
+      "source": "公众号：数字生命卡兹克",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "315c2bde1d0b2bb1be108ab3c3c93415d180f621",
-          "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-          "url": "https://www.aibase.com/news/32851",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "8f902a4b8431a8b7c95ebae82c423957984bc58c",
+          "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
+          "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T00:02:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "公众号：数字生命卡兹克"
       ],
       "items": [
         {
-          "id": "315c2bde1d0b2bb1be108ab3c3c93415d180f621",
-          "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-          "url": "https://www.aibase.com/news/32851",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "8f902a4b8431a8b7c95ebae82c423957984bc58c",
+          "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
+          "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-12T00:02:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
+      "score": 0.7108,
+      "importance": 0.7108,
+      "importance_score": 0.7108,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.4938,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:56:01.584578Z",
-      "latest_at": "2026-12-11T11:56:01.584578Z",
+      "earliest_at": "2026-12-12T00:02:00Z",
+      "latest_at": "2026-12-12T00:02:00Z",
       "primary_item": {
-        "id": "315c2bde1d0b2bb1be108ab3c3c93415d180f621",
-        "title": "打通飞书、钉钉与网盘！Kimi Work 接入超 30 款办公插件",
-        "url": "https://www.aibase.com/news/32851",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "8f902a4b8431a8b7c95ebae82c423957984bc58c",
+        "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
+        "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
+        "source": "公众号：数字生命卡兹克",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_0cb0800ed6ec",
-      "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-      "url": "https://www.aibase.com/news/32853",
-      "primary_url": "https://www.aibase.com/news/32853",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_dd771960aa9c",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "primary_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "source": "Google DeepMind",
+      "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "e67abb0cde8b806e744187b0293834785460edc8",
-          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "url": "https://www.aibase.com/news/32853",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T14:59:34Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "Google DeepMind"
       ],
       "items": [
         {
-          "id": "e67abb0cde8b806e744187b0293834785460edc8",
-          "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-          "url": "https://www.aibase.com/news/32853",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+          "title": "Easing power grid congestion",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+          "source": "Google DeepMind",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T14:59:34Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
+      "score": 0.6844,
+      "importance": 0.6844,
+      "importance_score": 0.6844,
+      "importance_label": "官方更新",
       "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.1171,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "official",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "official_source",
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:56:01.584578Z",
-      "latest_at": "2026-12-11T11:56:01.584578Z",
+      "earliest_at": "2026-12-11T14:59:34Z",
+      "latest_at": "2026-12-11T14:59:34Z",
       "primary_item": {
-        "id": "e67abb0cde8b806e744187b0293834785460edc8",
-        "title": "桌面版 Chrome 的 Gemini 升级！支持参考文件与智能自动技能",
-        "url": "https://www.aibase.com/news/32853",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "937ae7273650b3616fb4adc277990bfb63219cbb",
+        "title": "Easing power grid congestion",
+        "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+        "source": "Google DeepMind",
+        "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_d229c2ded04b",
-      "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-      "url": "https://www.aibase.com/news/32856",
-      "primary_url": "https://www.aibase.com/news/32856",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_6508e0dcf0db",
+      "title": "OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用",
+      "url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm",
+      "primary_url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm",
+      "source": "OpenClaw",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
-          "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-          "url": "https://www.aibase.com/news/32856",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "2210230a5e64be1511336d68341cc94e8a7f27f3",
+          "title": "OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用",
+          "url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm",
+          "source": "OpenClaw",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T20:02:51Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "OpenClaw"
       ],
       "items": [
         {
-          "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
-          "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-          "url": "https://www.aibase.com/news/32856",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "2210230a5e64be1511336d68341cc94e8a7f27f3",
+          "title": "OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用",
+          "url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm",
+          "source": "OpenClaw",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T20:02:51Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
+      "score": 0.6775,
+      "importance": 0.6775,
+      "importance_score": 0.6775,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.3277,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:56:01.584578Z",
-      "latest_at": "2026-12-11T11:56:01.584578Z",
+      "earliest_at": "2026-12-11T20:02:51Z",
+      "latest_at": "2026-12-11T20:02:51Z",
       "primary_item": {
-        "id": "d71d485a69e675b98fa470b71da9f67d42ba0788",
-        "title": "缩小近三分之二排查范围！谷歌 DeepMind 推出 AlphaFold Kinome",
-        "url": "https://www.aibase.com/news/32856",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "2210230a5e64be1511336d68341cc94e8a7f27f3",
+        "title": "OpenAI 发布 GPT-6.3 Astra，OpenClaw 已可试用",
+        "url": "https://aihot.news/items/mdvu0f37yjnrmatvgw0buifrm",
+        "source": "OpenClaw",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_e8394b458ae9",
-      "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-      "url": "https://www.aibase.com/news/32852",
-      "primary_url": "https://www.aibase.com/news/32852",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_77e40a0d1373",
+      "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+      "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
+      "primary_url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
+      "source": "OpenAI",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
-          "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-          "url": "https://www.aibase.com/news/32852",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "e801d27d9c60b0548f442c2e1f8194c096e644ea",
+          "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+          "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
+          "source": "OpenAI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T20:01:52Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "OpenAI"
       ],
       "items": [
         {
-          "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
-          "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-          "url": "https://www.aibase.com/news/32852",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "e801d27d9c60b0548f442c2e1f8194c096e644ea",
+          "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+          "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
+          "source": "OpenAI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T20:01:52Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
+      "score": 0.6774,
+      "importance": 0.6774,
+      "importance_score": 0.6774,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.3271,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:56:01.584578Z",
-      "latest_at": "2026-12-11T11:56:01.584578Z",
+      "earliest_at": "2026-12-11T20:01:52Z",
+      "latest_at": "2026-12-11T20:01:52Z",
       "primary_item": {
-        "id": "20f031ecf025cfdd8bd95a5fafe91c9d90af048a",
-        "title": "网易有道CEO周枫:AI从对话问答工具变成“生产力AI”",
-        "url": "https://www.aibase.com/news/32852",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "e801d27d9c60b0548f442c2e1f8194c096e644ea",
+        "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+        "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
+        "source": "OpenAI",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_567daf3d1ace",
-      "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-      "url": "https://www.aibase.com/news/32854",
-      "primary_url": "https://www.aibase.com/news/32854",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_7bb41985f338",
+      "title": "Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作",
+      "url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk",
+      "primary_url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk",
+      "source": "Ado Kukic",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
-          "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-          "url": "https://www.aibase.com/news/32854",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "b84eb3b696039c699143d3235f4e7885bf17bc36",
+          "title": "Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作",
+          "url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T20:00:02Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "Ado Kukic"
       ],
       "items": [
         {
-          "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
-          "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-          "url": "https://www.aibase.com/news/32854",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "b84eb3b696039c699143d3235f4e7885bf17bc36",
+          "title": "Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作",
+          "url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T20:00:02Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
+      "score": 0.6772,
+      "importance": 0.6772,
+      "importance_score": 0.6772,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.3258,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:56:01.584578Z",
-      "latest_at": "2026-12-11T11:56:01.584578Z",
+      "earliest_at": "2026-12-11T20:00:02Z",
+      "latest_at": "2026-12-11T20:00:02Z",
       "primary_item": {
-        "id": "de2bbcb925bc69b577e9f30787f89b190f438ad2",
-        "title": "超八成大企认清 AI 攻击威胁，却仅一成用先进 AI 搞防御",
-        "url": "https://www.aibase.com/news/32854",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "b84eb3b696039c699143d3235f4e7885bf17bc36",
+        "title": "Anthropic 演示 Claude 后台 computer use：在桌面应用后台工作",
+        "url": "https://aihot.news/items/wh2o9rnwu6cwffg9pmlw568nk",
+        "source": "Ado Kukic",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_8ce95c2ca49b",
-      "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-      "url": "https://www.aibase.com/news/32857",
-      "primary_url": "https://www.aibase.com/news/32857",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_185b7213f372",
+      "title": "OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音",
+      "url": "https://aihot.news/items/mnypfsrt66aj617to4qwafaxz",
+      "primary_url": "https://aihot.news/items/mnypfsrt66aj617to4qwafaxz",
+      "source": "OpenAI",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
-          "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-          "url": "https://www.aibase.com/news/32857",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "a91a671c139f9606e35ecc83b88629ebd66737b7",
+          "title": "OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音",
+          "url": "https://aihot.news/items/mnypfsrt66aj617to4qwafaxz",
+          "source": "OpenAI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:56:22Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "OpenAI"
       ],
       "items": [
         {
-          "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
-          "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-          "url": "https://www.aibase.com/news/32857",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:56:01.584578Z"
+          "id": "a91a671c139f9606e35ecc83b88629ebd66737b7",
+          "title": "OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音",
+          "url": "https://aihot.news/items/mnypfsrt66aj617to4qwafaxz",
+          "source": "OpenAI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:56:22Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
+      "score": 0.6766,
+      "importance": 0.6766,
+      "importance_score": 0.6766,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.3232,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:56:01.584578Z",
-      "latest_at": "2026-12-11T11:56:01.584578Z",
+      "earliest_at": "2026-12-11T19:56:22Z",
+      "latest_at": "2026-12-11T19:56:22Z",
       "primary_item": {
-        "id": "7253bac06b9cb28a50d73e5dd6f5012b17d5b828",
-        "title": "阿里云发布Qwen-SVG:纯代码统一生成视觉、语言与音频",
-        "url": "https://www.aibase.com/news/32857",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "a91a671c139f9606e35ecc83b88629ebd66737b7",
+        "title": "OpenAI 发布 GPT-6.3 Astra，可直接感知动态画面与声音",
+        "url": "https://aihot.news/items/mnypfsrt66aj617to4qwafaxz",
+        "source": "OpenAI",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_7aa3361f139d",
-      "title": "香港明年4月将推出为期18个月全民免费AI技能提升计划",
-      "url": "https://www.aibase.com/news/32850",
-      "primary_url": "https://www.aibase.com/news/32850",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_d0f0b188b445",
+      "title": "GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
+      "url": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx",
+      "primary_url": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx",
+      "source": "OpenRouter",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "b0f8c89503be5297bc46d310dddeb398c77b8026",
-          "title": "香港明年4月将推出为期18个月全民免费AI技能提升计划",
-          "url": "https://www.aibase.com/news/32850",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:28:01.584578Z"
+          "id": "3cfa08e0da3236efec20eb94b702ea278d4d5061",
+          "title": "GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
+          "url": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx",
+          "source": "OpenRouter",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:18:54Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "OpenRouter"
       ],
       "items": [
         {
-          "id": "b0f8c89503be5297bc46d310dddeb398c77b8026",
-          "title": "香港明年4月将推出为期18个月全民免费AI技能提升计划",
-          "url": "https://www.aibase.com/news/32850",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:28:01.584578Z"
+          "id": "3cfa08e0da3236efec20eb94b702ea278d4d5061",
+          "title": "GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
+          "url": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx",
+          "source": "OpenRouter",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:18:54Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8081,
-      "importance": 0.8081,
-      "importance_score": 0.8081,
-      "importance_label": "行业动态",
+      "score": 0.6714,
+      "importance": 0.6714,
+      "importance_score": 0.6714,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9806,
+        "recency": 0.2972,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:28:01.584578Z",
-      "latest_at": "2026-12-11T11:28:01.584578Z",
+      "earliest_at": "2026-12-11T19:18:54Z",
+      "latest_at": "2026-12-11T19:18:54Z",
       "primary_item": {
-        "id": "b0f8c89503be5297bc46d310dddeb398c77b8026",
-        "title": "香港明年4月将推出为期18个月全民免费AI技能提升计划",
-        "url": "https://www.aibase.com/news/32850",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "3cfa08e0da3236efec20eb94b702ea278d4d5061",
+        "title": "GPT-6.3 Astra 上线 OpenRouter，速度较 GPT-6.2 提升 25%",
+        "url": "https://aihot.news/items/r7fvv9qzg0g94mzh7n2cxmmjx",
+        "source": "OpenRouter",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_1706f500534a",
-      "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
-      "url": "https://www.aibase.com/news/32849",
-      "primary_url": "https://www.aibase.com/news/32849",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_5d8257a32e86",
+      "title": "OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
+      "url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+      "primary_url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+      "source": "OpenAI Developers",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
-          "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
-          "url": "https://www.aibase.com/news/32849",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:25:01.584578Z"
+          "id": "03a0b7dd1e5333d56e3725407c467e29629998d1",
+          "title": "OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
+          "url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+          "source": "OpenAI Developers",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:15:05Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "OpenAI Developers"
       ],
       "items": [
         {
-          "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
-          "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
-          "url": "https://www.aibase.com/news/32849",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T11:25:01.584578Z"
+          "id": "03a0b7dd1e5333d56e3725407c467e29629998d1",
+          "title": "OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
+          "url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+          "source": "OpenAI Developers",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:15:05Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8077,
-      "importance": 0.8077,
-      "importance_score": 0.8077,
-      "importance_label": "行业动态",
+      "score": 0.6709,
+      "importance": 0.6709,
+      "importance_score": 0.6709,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9785,
+        "recency": 0.2946,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T11:25:01.584578Z",
-      "latest_at": "2026-12-11T11:25:01.584578Z",
+      "earliest_at": "2026-12-11T19:15:05Z",
+      "latest_at": "2026-12-11T19:15:05Z",
       "primary_item": {
-        "id": "ea13140c9af4b4513ef48fbd0c13db88f53bffdb",
-        "title": "Anthropic 掌门人隔空发声：黄仁勋、扎克伯格低估 AI 风险",
-        "url": "https://www.aibase.com/news/32849",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "03a0b7dd1e5333d56e3725407c467e29629998d1",
+        "title": "OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
+        "url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+        "source": "OpenAI Developers",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_eabc0db40976",
-      "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-      "url": "https://www.aibase.com/news/32847",
-      "primary_url": "https://www.aibase.com/news/32847",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_c3a12b890837",
+      "title": "OpenAI 发布 GPT-6.3 Astra，称 Terminal-Bench 4.1 上以更低单任务成本领先",
+      "url": "https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d",
+      "primary_url": "https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d",
+      "source": "OpenAI Developers",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
-          "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "url": "https://www.aibase.com/news/32847",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "6726cb555340eb3351526ce19d70775417786c63",
+          "title": "OpenAI 发布 GPT-6.3 Astra，称 Terminal-Bench 4.1 上以更低单任务成本领先",
+          "url": "https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d",
+          "source": "OpenAI Developers",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:14:57Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "OpenAI Developers"
       ],
       "items": [
         {
-          "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
-          "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-          "url": "https://www.aibase.com/news/32847",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "6726cb555340eb3351526ce19d70775417786c63",
+          "title": "OpenAI 发布 GPT-6.3 Astra，称 Terminal-Bench 4.1 上以更低单任务成本领先",
+          "url": "https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d",
+          "source": "OpenAI Developers",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:14:57Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8037,
-      "importance": 0.8037,
-      "importance_score": 0.8037,
-      "importance_label": "行业动态",
+      "score": 0.6709,
+      "importance": 0.6709,
+      "importance_score": 0.6709,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9583,
+        "recency": 0.2945,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T10:56:01.584578Z",
-      "latest_at": "2026-12-11T10:56:01.584578Z",
+      "earliest_at": "2026-12-11T19:14:57Z",
+      "latest_at": "2026-12-11T19:14:57Z",
       "primary_item": {
-        "id": "d3e2ed44cc6b79f2aa2584738dd69cfe1968183d",
-        "title": "AI 智能体参与汽车研发！马自达联手 OpenAI 探索工程设计新模式",
-        "url": "https://www.aibase.com/news/32847",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "6726cb555340eb3351526ce19d70775417786c63",
+        "title": "OpenAI 发布 GPT-6.3 Astra，称 Terminal-Bench 4.1 上以更低单任务成本领先",
+        "url": "https://aihot.news/items/ylm66ef38pv7d0xce5v8klq7d",
+        "source": "OpenAI Developers",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_889deb873f93",
-      "title": "Meta FAIR发布脑感知解码器，读取30秒fMRI脑信号即可重建视听与对话",
-      "url": "https://www.aibase.com/news/32846",
-      "primary_url": "https://www.aibase.com/news/32846",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_9ab99ee098d0",
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+      "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+      "primary_url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+      "source": "OpenAI Developers",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "ac5661c2d4fcce7d1e764d99ea15e743ee9e4e94",
-          "title": "Meta FAIR发布脑感知解码器，读取30秒fMRI脑信号即可重建视听与对话",
-          "url": "https://www.aibase.com/news/32846",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "ba51ba53acc5cce1315bc73e1cf3a2e4fe525d2b",
+          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+          "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+          "source": "OpenAI Developers",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:14:53Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "OpenAI Developers"
       ],
       "items": [
         {
-          "id": "ac5661c2d4fcce7d1e764d99ea15e743ee9e4e94",
-          "title": "Meta FAIR发布脑感知解码器，读取30秒fMRI脑信号即可重建视听与对话",
-          "url": "https://www.aibase.com/news/32846",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "ba51ba53acc5cce1315bc73e1cf3a2e4fe525d2b",
+          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+          "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+          "source": "OpenAI Developers",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:14:53Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8037,
-      "importance": 0.8037,
-      "importance_score": 0.8037,
-      "importance_label": "行业动态",
+      "score": 0.6709,
+      "importance": 0.6709,
+      "importance_score": 0.6709,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9583,
+        "recency": 0.2944,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T10:56:01.584578Z",
-      "latest_at": "2026-12-11T10:56:01.584578Z",
+      "earliest_at": "2026-12-11T19:14:53Z",
+      "latest_at": "2026-12-11T19:14:53Z",
       "primary_item": {
-        "id": "ac5661c2d4fcce7d1e764d99ea15e743ee9e4e94",
-        "title": "Meta FAIR发布脑感知解码器，读取30秒fMRI脑信号即可重建视听与对话",
-        "url": "https://www.aibase.com/news/32846",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "ba51ba53acc5cce1315bc73e1cf3a2e4fe525d2b",
+        "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+        "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+        "source": "OpenAI Developers",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_e487ce5e2c67",
-      "title": "“千问大小姐”上线APP，千问回应:暂无豆姐、大肥鱼入驻的计划",
-      "url": "https://www.aibase.com/news/32848",
-      "primary_url": "https://www.aibase.com/news/32848",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_8ec578b8b1dc",
+      "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+      "url": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
+      "primary_url": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
+      "source": "Arena",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "f4c204cacacf942bb522ee6ca7c0a85a371ce22f",
-          "title": "“千问大小姐”上线APP，千问回应:暂无豆姐、大肥鱼入驻的计划",
-          "url": "https://www.aibase.com/news/32848",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "e477fecfa9f0993b2f1f2dbd90c47592b551322f",
+          "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+          "url": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
+          "source": "Arena",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:14:36Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "Arena"
       ],
       "items": [
         {
-          "id": "f4c204cacacf942bb522ee6ca7c0a85a371ce22f",
-          "title": "“千问大小姐”上线APP，千问回应:暂无豆姐、大肥鱼入驻的计划",
-          "url": "https://www.aibase.com/news/32848",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "e477fecfa9f0993b2f1f2dbd90c47592b551322f",
+          "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+          "url": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
+          "source": "Arena",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:14:36Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8037,
-      "importance": 0.8037,
-      "importance_score": 0.8037,
-      "importance_label": "行业动态",
+      "score": 0.6708,
+      "importance": 0.6708,
+      "importance_score": 0.6708,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9583,
+        "recency": 0.2942,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T10:56:01.584578Z",
-      "latest_at": "2026-12-11T10:56:01.584578Z",
+      "earliest_at": "2026-12-11T19:14:36Z",
+      "latest_at": "2026-12-11T19:14:36Z",
       "primary_item": {
-        "id": "f4c204cacacf942bb522ee6ca7c0a85a371ce22f",
-        "title": "“千问大小姐”上线APP，千问回应:暂无豆姐、大肥鱼入驻的计划",
-        "url": "https://www.aibase.com/news/32848",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "e477fecfa9f0993b2f1f2dbd90c47592b551322f",
+        "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+        "url": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
+        "source": "Arena",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_964939cf7c02",
-      "title": "全天候主动干活？Anthropic 推出工作智能体 Claude Duet",
-      "url": "https://www.aibase.com/news/32845",
-      "primary_url": "https://www.aibase.com/news/32845",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_c2a2e4a335c8",
+      "title": "Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+      "url": "https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1",
+      "primary_url": "https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1",
+      "source": "Ado Kukic",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "4399c1d4688ce7c7540a5c906415f2ab976d6da9",
-          "title": "全天候主动干活？Anthropic 推出工作智能体 Claude Duet",
-          "url": "https://www.aibase.com/news/32845",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "b031d40abe28713cba868f61fa1d4e385a0c82f6",
+          "title": "Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+          "url": "https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:00:02Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "Ado Kukic"
       ],
       "items": [
         {
-          "id": "4399c1d4688ce7c7540a5c906415f2ab976d6da9",
-          "title": "全天候主动干活？Anthropic 推出工作智能体 Claude Duet",
-          "url": "https://www.aibase.com/news/32845",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "b031d40abe28713cba868f61fa1d4e385a0c82f6",
+          "title": "Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+          "url": "https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1",
+          "source": "Ado Kukic",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:00:02Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8037,
-      "importance": 0.8037,
-      "importance_score": 0.8037,
-      "importance_label": "行业动态",
+      "score": 0.6688,
+      "importance": 0.6688,
+      "importance_score": 0.6688,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9583,
+        "recency": 0.2841,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T10:56:01.584578Z",
-      "latest_at": "2026-12-11T10:56:01.584578Z",
+      "earliest_at": "2026-12-11T19:00:02Z",
+      "latest_at": "2026-12-11T19:00:02Z",
       "primary_item": {
-        "id": "4399c1d4688ce7c7540a5c906415f2ab976d6da9",
-        "title": "全天候主动干活？Anthropic 推出工作智能体 Claude Duet",
-        "url": "https://www.aibase.com/news/32845",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "b031d40abe28713cba868f61fa1d4e385a0c82f6",
+        "title": "Anthropic 员工讲解 Claude Code 内置 computer-use MCP 服务器的开启与调用顺序",
+        "url": "https://aihot.news/items/hgjxjp042aoe5ymopprwcytv1",
+        "source": "Ado Kukic",
+        "source_name": "AI HOT"
       }
     },
     {
-      "story_id": "story_84d1d011399f",
-      "title": "大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力",
-      "url": "https://www.aibase.com/news/32844",
-      "primary_url": "https://www.aibase.com/news/32844",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_95425bb7270d",
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+      "primary_url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+      "source": "OpenAI 官网动态",
+      "source_name": "AI HOT",
       "sources": [
         {
-          "id": "b59eebf97cbb482a8bf7bf27326bef90e227f3ed",
-          "title": "大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力",
-          "url": "https://www.aibase.com/news/32844",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "3d9bcdda8736c0c991254d505fe99c89945bac8e",
+          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+          "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+          "source": "OpenAI 官网动态",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:00:00Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "AIbase"
+        "OpenAI 官网动态"
       ],
       "items": [
         {
-          "id": "b59eebf97cbb482a8bf7bf27326bef90e227f3ed",
-          "title": "大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力",
-          "url": "https://www.aibase.com/news/32844",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T10:56:01.584578Z"
+          "id": "3d9bcdda8736c0c991254d505fe99c89945bac8e",
+          "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+          "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+          "source": "OpenAI 官网动态",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-11T19:00:00Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8037,
-      "importance": 0.8037,
-      "importance_score": 0.8037,
-      "importance_label": "行业动态",
+      "score": 0.6688,
+      "importance": 0.6688,
+      "importance_score": 0.6688,
+      "importance_label": "值得关注",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.9583,
+        "recency": 0.2841,
         "story_heat": 0.0
       },
-      "category": "industry",
+      "category": "watch",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-11T10:56:01.584578Z",
-      "latest_at": "2026-12-11T10:56:01.584578Z",
+      "earliest_at": "2026-12-11T19:00:00Z",
+      "latest_at": "2026-12-11T19:00:00Z",
       "primary_item": {
-        "id": "b59eebf97cbb482a8bf7bf27326bef90e227f3ed",
-        "title": "大模型“瘦身”成定局？Kimi 新模型适配国产芯片，告别高价算力",
-        "url": "https://www.aibase.com/news/32844",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_6221aad46192",
-      "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
-      "url": "https://www.aibase.com/news/32841",
-      "primary_url": "https://www.aibase.com/news/32841",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e33928acd54527c441aeb461e1466987ed68d8f3",
-          "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
-          "url": "https://www.aibase.com/news/32841",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T09:56:01.584578Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e33928acd54527c441aeb461e1466987ed68d8f3",
-          "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
-          "url": "https://www.aibase.com/news/32841",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T09:56:01.584578Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7953,
-      "importance": 0.7953,
-      "importance_score": 0.7953,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9167,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T09:56:01.584578Z",
-      "latest_at": "2026-12-11T09:56:01.584578Z",
-      "primary_item": {
-        "id": "e33928acd54527c441aeb461e1466987ed68d8f3",
-        "title": "Anthropic披露未发布模型Model4自创秘密语言“Gaberil”，规避推理监控与训练迭代",
-        "url": "https://www.aibase.com/news/32841",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_aa00c80b19fb",
-      "title": "Rivian宣布2027年全面升级车载AI，接入GPT-Live语音与Claude助手",
-      "url": "https://www.aibase.com/news/32843",
-      "primary_url": "https://www.aibase.com/news/32843",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "77dff05e712ecba58c80507c71441e615b8d62bf",
-          "title": "Rivian宣布2027年全面升级车载AI，接入GPT-Live语音与Claude助手",
-          "url": "https://www.aibase.com/news/32843",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T09:56:01.584578Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "77dff05e712ecba58c80507c71441e615b8d62bf",
-          "title": "Rivian宣布2027年全面升级车载AI，接入GPT-Live语音与Claude助手",
-          "url": "https://www.aibase.com/news/32843",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T09:56:01.584578Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7953,
-      "importance": 0.7953,
-      "importance_score": 0.7953,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9167,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T09:56:01.584578Z",
-      "latest_at": "2026-12-11T09:56:01.584578Z",
-      "primary_item": {
-        "id": "77dff05e712ecba58c80507c71441e615b8d62bf",
-        "title": "Rivian宣布2027年全面升级车载AI，接入GPT-Live语音与Claude助手",
-        "url": "https://www.aibase.com/news/32843",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_1de6119ba1bb",
-      "title": "一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1",
-      "url": "https://www.aibase.com/news/32839",
-      "primary_url": "https://www.aibase.com/news/32839",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "69ff02d53ccd08534607e9ad23f05896ac4e2232",
-          "title": "一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1",
-          "url": "https://www.aibase.com/news/32839",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T09:56:01.584578Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "69ff02d53ccd08534607e9ad23f05896ac4e2232",
-          "title": "一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1",
-          "url": "https://www.aibase.com/news/32839",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T09:56:01.584578Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7953,
-      "importance": 0.7953,
-      "importance_score": 0.7953,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9167,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T09:56:01.584578Z",
-      "latest_at": "2026-12-11T09:56:01.584578Z",
-      "primary_item": {
-        "id": "69ff02d53ccd08534607e9ad23f05896ac4e2232",
-        "title": "一次转写 8 小时录音？谷歌发布两款 Gemini 语音转录模型：Gemini Transcribe Live 1 与 Gemini Transcribe 1",
-        "url": "https://www.aibase.com/news/32839",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_b12793ccc5ea",
-      "title": "打通 Adobe 与 Airtable！Meta 旗下 AI 智能体 Muse 加码企业软件",
-      "url": "https://www.aibase.com/news/32842",
-      "primary_url": "https://www.aibase.com/news/32842",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f52271e6340addef07080e5a25062306ffe1baed",
-          "title": "打通 Adobe 与 Airtable！Meta 旗下 AI 智能体 Muse 加码企业软件",
-          "url": "https://www.aibase.com/news/32842",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T09:56:01.584578Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "f52271e6340addef07080e5a25062306ffe1baed",
-          "title": "打通 Adobe 与 Airtable！Meta 旗下 AI 智能体 Muse 加码企业软件",
-          "url": "https://www.aibase.com/news/32842",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-11T09:56:01.584578Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7953,
-      "importance": 0.7953,
-      "importance_score": 0.7953,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9167,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-11T09:56:01.584578Z",
-      "latest_at": "2026-12-11T09:56:01.584578Z",
-      "primary_item": {
-        "id": "f52271e6340addef07080e5a25062306ffe1baed",
-        "title": "打通 Adobe 与 Airtable！Meta 旗下 AI 智能体 Muse 加码企业软件",
-        "url": "https://www.aibase.com/news/32842",
-        "source": "AIbase",
-        "source_name": "AIbase"
+        "id": "3d9bcdda8736c0c991254d505fe99c89945bac8e",
+        "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+        "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+        "source": "OpenAI 官网动态",
+        "source_name": "AI HOT"
       }
     }
   ]
