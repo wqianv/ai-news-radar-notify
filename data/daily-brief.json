@@ -1,112 +1,51 @@
 {
-  "generated_at": "2026-12-13T09:54:44.505658Z",
+  "generated_at": "2026-12-14T10:30:51.350060Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_edd0991a2df6",
-      "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "primary_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_5cfd0770b186",
+      "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+      "url": "https://www.aibase.com/news/32871",
+      "primary_url": "https://www.aibase.com/news/32871",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
-          "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T20:14:56Z"
+          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
+          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+          "url": "https://www.aibase.com/news/32871",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub Changelog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
-          "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T20:14:56Z"
+          "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
+          "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+          "url": "https://www.aibase.com/news/32871",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7591,
-      "importance": 0.7591,
-      "importance_score": 0.7591,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.4307,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-12T20:14:56Z",
-      "latest_at": "2026-12-12T20:14:56Z",
-      "primary_item": {
-        "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
-        "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_f8f5a0180a2c",
-      "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
-      "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
-      "primary_url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
-      "source": "MarkTechPost",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "6da0633171767b5a39d8773b2cfd430d2e9989fd",
-          "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
-          "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
-          "source": "MarkTechPost",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-13T03:17:46Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "MarkTechPost"
-      ],
-      "items": [
-        {
-          "id": "6da0633171767b5a39d8773b2cfd430d2e9989fd",
-          "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
-          "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
-          "source": "MarkTechPost",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-13T03:17:46Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7569,
-      "importance": 0.7569,
-      "importance_score": 0.7569,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.7243,
+        "recency": 1.0,
         "story_heat": 0.0
       },
       "category": "industry",
@@ -114,1076 +53,1154 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-13T03:17:46Z",
-      "latest_at": "2026-12-13T03:17:46Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "6da0633171767b5a39d8773b2cfd430d2e9989fd",
-        "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
-        "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
-        "source": "MarkTechPost",
-        "source_name": "AI HOT"
+        "id": "2f11d7a5aed9545441e5f71af0650865265fe3ea",
+        "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
+        "url": "https://www.aibase.com/news/32871",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_a27be6899230",
-      "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
-      "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
-      "primary_url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
-      "source": "Arena",
-      "source_name": "AI HOT",
+      "story_id": "story_bff91fc8573e",
+      "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
+      "url": "https://www.aibase.com/news/32869",
+      "primary_url": "https://www.aibase.com/news/32869",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "4783c31f1202839a99cf59fa987bf531d2e79828",
-          "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
-          "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
-          "source": "Arena",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T22:48:08Z"
+          "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
+          "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
+          "url": "https://www.aibase.com/news/32869",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Arena"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "4783c31f1202839a99cf59fa987bf531d2e79828",
-          "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
-          "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
-          "source": "Arena",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T22:48:08Z"
+          "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
+          "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
+          "url": "https://www.aibase.com/news/32869",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7194,
-      "importance": 0.7194,
-      "importance_score": 0.7194,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.5371,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-12T22:48:08Z",
-      "latest_at": "2026-12-12T22:48:08Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "4783c31f1202839a99cf59fa987bf531d2e79828",
-        "title": "GPT-6.3 Astra 登顶 Agent Arena Index 第 2 名，$200 订阅可用任务量升至 2,650 个",
-        "url": "https://aihot.news/items/z07oejd83rtsyq20gvv6cen7c",
-        "source": "Arena",
-        "source_name": "AI HOT"
+        "id": "090390bcad76afa16625edcd6dc6e5d1e8829d69",
+        "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
+        "url": "https://www.aibase.com/news/32869",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_1104e5f46082",
-      "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-      "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
-      "primary_url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
-      "source": "Arena",
-      "source_name": "AI HOT",
+      "story_id": "story_5bfa9ff3af08",
+      "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+      "url": "https://www.aibase.com/news/32872",
+      "primary_url": "https://www.aibase.com/news/32872",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "9087e18d389e9d8d9136fa4b2f24b54b7121389d",
-          "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-          "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
-          "source": "Arena",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T20:10:33Z"
+          "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
+          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "url": "https://www.aibase.com/news/32872",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Arena"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "9087e18d389e9d8d9136fa4b2f24b54b7121389d",
-          "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-          "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
-          "source": "Arena",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T20:10:33Z"
+          "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
+          "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+          "url": "https://www.aibase.com/news/32872",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6975,
-      "importance": 0.6975,
-      "importance_score": 0.6975,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.4276,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-12T20:10:33Z",
-      "latest_at": "2026-12-12T20:10:33Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "9087e18d389e9d8d9136fa4b2f24b54b7121389d",
-        "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
-        "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
-        "source": "Arena",
-        "source_name": "AI HOT"
+        "id": "55ccd62e46c0cbec656930ff8f1faf7e993a8712",
+        "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
+        "url": "https://www.aibase.com/news/32872",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_026ddcf7cb99",
-      "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
-      "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
-      "primary_url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
-      "source": "Ado Kukic",
-      "source_name": "AI HOT",
+      "story_id": "story_cb622b810423",
+      "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+      "url": "https://www.aibase.com/news/32886",
+      "primary_url": "https://www.aibase.com/news/32886",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "5ec69227998a3f7924c0428f9ac034e4a93c31b2",
-          "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
-          "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T19:00:01Z"
+          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
+          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "url": "https://www.aibase.com/news/32886",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Ado Kukic"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "5ec69227998a3f7924c0428f9ac034e4a93c31b2",
-          "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
-          "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
-          "source": "Ado Kukic",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T19:00:01Z"
+          "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
+          "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+          "url": "https://www.aibase.com/news/32886",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6877,
-      "importance": 0.6877,
-      "importance_score": 0.6877,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.3787,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "high_ai_relevance"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-12T19:00:01Z",
-      "latest_at": "2026-12-12T19:00:01Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "5ec69227998a3f7924c0428f9ac034e4a93c31b2",
-        "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
-        "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
-        "source": "Ado Kukic",
-        "source_name": "AI HOT"
+        "id": "169a88bb4216341b40679fb52b2acd8302e4d1e9",
+        "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
+        "url": "https://www.aibase.com/news/32886",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_9fa294c86e51",
-      "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
-      "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
-      "primary_url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
-      "source": "TechCrunch：AI",
-      "source_name": "AI HOT",
+      "story_id": "story_8b5a0b0fb732",
+      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+      "url": "https://www.aibase.com/news/32881",
+      "primary_url": "https://www.aibase.com/news/32881",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "50ce3aaa87c467d780d1574582d00da401f8e497",
-          "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
-          "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T17:27:55Z"
+          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
+          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "url": "https://www.aibase.com/news/32881",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "TechCrunch：AI"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "50ce3aaa87c467d780d1574582d00da401f8e497",
-          "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
-          "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
-          "source": "TechCrunch：AI",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T17:27:55Z"
+          "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
+          "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+          "url": "https://www.aibase.com/news/32881",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6749,
-      "importance": 0.6749,
-      "importance_score": 0.6749,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.3147,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-12T17:27:55Z",
-      "latest_at": "2026-12-12T17:27:55Z",
-      "primary_item": {
-        "id": "50ce3aaa87c467d780d1574582d00da401f8e497",
-        "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
-        "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
-        "source": "TechCrunch：AI",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_bd2da4625ff6",
-      "title": "如果您有 FOMO 感觉并且认为您的订阅有误，请私信我，我们将赠送您一个月免费的 Pro 100 来试用 GPT-6.3 Astra。我有 500 个代码要分发。 / If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.",
-      "url": "https://x.com/thsottiaux/status/2131982894872789205",
-      "primary_url": "https://x.com/thsottiaux/status/2131982894872789205",
-      "source": "Follow Builders · X · Thibault Sottiaux",
-      "source_name": "Follow Builders",
-      "sources": [
-        {
-          "id": "f7cae8a98aa068c416fbf23a54a127a1e43bdc51",
-          "title": "如果您有 FOMO 感觉并且认为您的订阅有误，请私信我，我们将赠送您一个月免费的 Pro 100 来试用 GPT-6.3 Astra。我有 500 个代码要分发。 / If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.",
-          "url": "https://x.com/thsottiaux/status/2131982894872789205",
-          "source": "Follow Builders · X · Thibault Sottiaux",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-13T05:21:47Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Thibault Sottiaux"
-      ],
-      "items": [
-        {
-          "id": "f7cae8a98aa068c416fbf23a54a127a1e43bdc51",
-          "title": "如果您有 FOMO 感觉并且认为您的订阅有误，请私信我，我们将赠送您一个月免费的 Pro 100 来试用 GPT-6.3 Astra。我有 500 个代码要分发。 / If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.",
-          "url": "https://x.com/thsottiaux/status/2131982894872789205",
-          "source": "Follow Builders · X · Thibault Sottiaux",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-13T05:21:47Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.6531,
-      "importance": 0.6531,
-      "importance_score": 0.6531,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.62,
-        "ai_relevance": 0.81,
-        "recency": 0.8104,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-13T05:21:47Z",
-      "latest_at": "2026-12-13T05:21:47Z",
-      "primary_item": {
-        "id": "f7cae8a98aa068c416fbf23a54a127a1e43bdc51",
-        "title": "如果您有 FOMO 感觉并且认为您的订阅有误，请私信我，我们将赠送您一个月免费的 Pro 100 来试用 GPT-6.3 Astra。我有 500 个代码要分发。 / If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra. I have 500 codes to hand out.",
-        "url": "https://x.com/thsottiaux/status/2131982894872789205",
-        "source": "Follow Builders · X · Thibault Sottiaux",
-        "source_name": "Follow Builders"
-      }
-    },
-    {
-      "story_id": "story_9c90710462e6",
-      "title": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼 made this on my way back with gpt-6.3 astra runs in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset https://t.co/8utjl19Zi0 https://t.co...",
-      "url": "https://x.com/ryolu_/status/2131953317786083708",
-      "primary_url": "https://x.com/ryolu_/status/2131953317786083708",
-      "source": "Follow Builders · X · Ryo Lu",
-      "source_name": "Follow Builders",
-      "sources": [
-        {
-          "id": "72a13334b1a86bc3794d6de84edbcdb3c584abe4",
-          "title": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼 made this on my way back with gpt-6.3 astra runs in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset https://t.co/8utjl19Zi0 https://t.co...",
-          "url": "https://x.com/ryolu_/status/2131953317786083708",
-          "source": "Follow Builders · X · Ryo Lu",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-13T03:24:15Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Ryo Lu"
-      ],
-      "items": [
-        {
-          "id": "72a13334b1a86bc3794d6de84edbcdb3c584abe4",
-          "title": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼 made this on my way back with gpt-6.3 astra runs in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset https://t.co/8utjl19Zi0 https://t.co...",
-          "url": "https://x.com/ryolu_/status/2131953317786083708",
-          "source": "Follow Builders · X · Ryo Lu",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-13T03:24:15Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.6458,
-      "importance": 0.6458,
-      "importance_score": 0.6458,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.62,
-        "ai_relevance": 0.84,
-        "recency": 0.7288,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-13T03:24:15Z",
-      "latest_at": "2026-12-13T03:24:15Z",
-      "primary_item": {
-        "id": "72a13334b1a86bc3794d6de84edbcdb3c584abe4",
-        "title": "was just at 日月潭 (sun moon lake) in taiwan 🇹🇼 made this on my way back with gpt-6.3 astra runs in real time in your browser with webgpu. turn on sound, make it rain, stay for sunset https://t.co/8utjl19Zi0 https://t.co...",
-        "url": "https://x.com/ryolu_/status/2131953317786083708",
-        "source": "Follow Builders · X · Ryo Lu",
-        "source_name": "Follow Builders"
-      }
-    },
-    {
-      "story_id": "story_808a36f711e0",
-      "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
-      "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0",
-      "primary_url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0",
-      "source": "InfoQ CN",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "d40663cd4f1adf1b684c2431307fbab94ed4ba98",
-          "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
-          "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0",
-          "source": "InfoQ CN",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-13T10:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "InfoQ CN"
-      ],
-      "items": [
-        {
-          "id": "d40663cd4f1adf1b684c2431307fbab94ed4ba98",
-          "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
-          "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0",
-          "source": "InfoQ CN",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-13T10:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.622,
-      "importance": 0.622,
-      "importance_score": 0.622,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.74,
         "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "recent_ai_signal"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-13T10:00:00Z",
-      "latest_at": "2026-12-13T10:00:00Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "d40663cd4f1adf1b684c2431307fbab94ed4ba98",
-        "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
-        "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0",
-        "source": "InfoQ CN",
-        "source_name": "OPML RSS"
+        "id": "c51a69a5229d61295f964444fd1d463e2ff1163f",
+        "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
+        "url": "https://www.aibase.com/news/32881",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_29a161524d04",
-      "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
-      "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
-      "primary_url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
-      "source": "The Decoder：AI News",
-      "source_name": "AI HOT",
+      "story_id": "story_2faeeccce8d7",
+      "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+      "url": "https://www.aibase.com/news/32878",
+      "primary_url": "https://www.aibase.com/news/32878",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "5b60f385761561eeb9e5daa768bf4827619662ae",
-          "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
-          "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
-          "source": "The Decoder：AI News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T11:01:38Z"
+          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
+          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "url": "https://www.aibase.com/news/32878",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "The Decoder：AI News"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "5b60f385761561eeb9e5daa768bf4827619662ae",
-          "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
-          "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
-          "source": "The Decoder：AI News",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-12T11:01:38Z"
+          "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
+          "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+          "url": "https://www.aibase.com/news/32878",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.6213,
-      "importance": 0.6213,
-      "importance_score": 0.6213,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 0.0465,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-12T11:01:38Z",
-      "latest_at": "2026-12-12T11:01:38Z",
-      "primary_item": {
-        "id": "5b60f385761561eeb9e5daa768bf4827619662ae",
-        "title": "OpenAI 11 月几乎全部季度目标未达成，仍瞄准 2027 上半年 IPO",
-        "url": "https://aihot.news/items/s3crmz1h2bqzw4d6nhhozwn8b",
-        "source": "The Decoder：AI News",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_24930e26a9b1",
-      "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
-      "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj",
-      "primary_url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj",
-      "source": "InfoQ CN",
-      "source_name": "OPML RSS",
-      "sources": [
-        {
-          "id": "803f96ef415e4ab5ea32b5144888868ebe7ef4cc",
-          "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
-          "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj",
-          "source": "InfoQ CN",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-13T10:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "InfoQ CN"
-      ],
-      "items": [
-        {
-          "id": "803f96ef415e4ab5ea32b5144888868ebe7ef4cc",
-          "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
-          "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj",
-          "source": "InfoQ CN",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-13T10:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.601,
-      "importance": 0.601,
-      "importance_score": 0.601,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
         "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "recent_ai_signal"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-13T10:00:00Z",
-      "latest_at": "2026-12-13T10:00:00Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "803f96ef415e4ab5ea32b5144888868ebe7ef4cc",
-        "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
-        "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj",
-        "source": "InfoQ CN",
-        "source_name": "OPML RSS"
+        "id": "eb1f7b5e926732c6c12ef30f36f34f40161bf44b",
+        "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
+        "url": "https://www.aibase.com/news/32878",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_f69912be1c3a",
-      "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
-      "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt",
-      "primary_url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt",
-      "source": "InfoQ CN",
-      "source_name": "OPML RSS",
+      "story_id": "story_0ff0fea59751",
+      "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+      "url": "https://www.aibase.com/news/32885",
+      "primary_url": "https://www.aibase.com/news/32885",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "e86a41e68de67c00557c932ed74a01d37fef0f17",
-          "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
-          "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt",
-          "source": "InfoQ CN",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-13T11:00:00Z"
+          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
+          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "url": "https://www.aibase.com/news/32885",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "InfoQ CN"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "e86a41e68de67c00557c932ed74a01d37fef0f17",
-          "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
-          "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt",
-          "source": "InfoQ CN",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-13T11:00:00Z"
+          "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
+          "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+          "url": "https://www.aibase.com/news/32885",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.601,
-      "importance": 0.601,
-      "importance_score": 0.601,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
         "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "recent_ai_signal"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-13T11:00:00Z",
-      "latest_at": "2026-12-13T11:00:00Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "e86a41e68de67c00557c932ed74a01d37fef0f17",
-        "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
-        "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt",
-        "source": "InfoQ CN",
-        "source_name": "OPML RSS"
+        "id": "094d7b7970a4d4619febe7f8659767d69a54dbf9",
+        "title": "澳大利亚领导会见三大 AI 巨头，督促守住人类控制权防网攻",
+        "url": "https://www.aibase.com/news/32885",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_2bb5489355cd",
-      "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
-      "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr",
-      "primary_url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr",
-      "source": "InfoQ CN",
-      "source_name": "OPML RSS",
+      "story_id": "story_71f597a55da8",
+      "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+      "url": "https://www.aibase.com/news/32874",
+      "primary_url": "https://www.aibase.com/news/32874",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "52cf26398aef5f7878d283c04160569d651028e0",
-          "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
-          "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr",
-          "source": "InfoQ CN",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-13T12:00:00Z"
+          "id": "a2897ddef91997159fcb757c0020339d160984cc",
+          "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+          "url": "https://www.aibase.com/news/32874",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "InfoQ CN"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "52cf26398aef5f7878d283c04160569d651028e0",
-          "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
-          "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr",
-          "source": "InfoQ CN",
-          "source_name": "OPML RSS",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-13T12:00:00Z"
+          "id": "a2897ddef91997159fcb757c0020339d160984cc",
+          "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+          "url": "https://www.aibase.com/news/32874",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.601,
-      "importance": 0.601,
-      "importance_score": 0.601,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 0.5,
-        "ai_relevance": 0.67,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
         "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "recent_ai_signal"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-13T12:00:00Z",
-      "latest_at": "2026-12-13T12:00:00Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "52cf26398aef5f7878d283c04160569d651028e0",
-        "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
-        "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr",
-        "source": "InfoQ CN",
-        "source_name": "OPML RSS"
+        "id": "a2897ddef91997159fcb757c0020339d160984cc",
+        "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
+        "url": "https://www.aibase.com/news/32874",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_4380bc0615f6",
-      "title": "GPT-6.3 Astra 的持久模式可视化：这是 Astra 6.3 在 high 与 xhigh 与持久上执行相同的任务（重写 vivi-coded slop 代码库） https://t.co/7JUJXepkhY / GPT-6.3 Astra's Persistent mode visualized: This is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent https://t.co/7JUJXepkhY",
-      "url": "https://x.com/danshipper/status/2131880392089075846",
-      "primary_url": "https://x.com/danshipper/status/2131880392089075846",
-      "source": "Follow Builders · X · Dan Shipper",
-      "source_name": "Follow Builders",
+      "story_id": "story_ade4ee0f3638",
+      "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+      "url": "https://www.aibase.com/news/32876",
+      "primary_url": "https://www.aibase.com/news/32876",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "58147646917d7b1ecd97cfb120d4c83e3767a739",
-          "title": "GPT-6.3 Astra 的持久模式可视化：这是 Astra 6.3 在 high 与 xhigh 与持久上执行相同的任务（重写 vivi-coded slop 代码库） https://t.co/7JUJXepkhY / GPT-6.3 Astra's Persistent mode visualized: This is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent https://t.co/7JUJXepkhY",
-          "url": "https://x.com/danshipper/status/2131880392089075846",
-          "source": "Follow Builders · X · Dan Shipper",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-12T22:34:28Z"
+          "id": "55b6dd88567424096502dc4072a56ca374e70ed0",
+          "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "url": "https://www.aibase.com/news/32876",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "Follow Builders · X · Dan Shipper"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "58147646917d7b1ecd97cfb120d4c83e3767a739",
-          "title": "GPT-6.3 Astra 的持久模式可视化：这是 Astra 6.3 在 high 与 xhigh 与持久上执行相同的任务（重写 vivi-coded slop 代码库） https://t.co/7JUJXepkhY / GPT-6.3 Astra's Persistent mode visualized: This is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent https://t.co/7JUJXepkhY",
-          "url": "https://x.com/danshipper/status/2131880392089075846",
-          "source": "Follow Builders · X · Dan Shipper",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-12T22:34:28Z"
+          "id": "55b6dd88567424096502dc4072a56ca374e70ed0",
+          "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+          "url": "https://www.aibase.com/news/32876",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.5965,
-      "importance": 0.5965,
-      "importance_score": 0.5965,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 0.62,
-        "ai_relevance": 0.81,
-        "recency": 0.5276,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-12T22:34:28Z",
-      "latest_at": "2026-12-12T22:34:28Z",
-      "primary_item": {
-        "id": "58147646917d7b1ecd97cfb120d4c83e3767a739",
-        "title": "GPT-6.3 Astra 的持久模式可视化：这是 Astra 6.3 在 high 与 xhigh 与持久上执行相同的任务（重写 vivi-coded slop 代码库） https://t.co/7JUJXepkhY / GPT-6.3 Astra's Persistent mode visualized: This is Astra 6.3 doing the same task (a rewrite of a vibe-coded slop codebase) on high vs. xhigh vs. persistent https://t.co/7JUJXepkhY",
-        "url": "https://x.com/danshipper/status/2131880392089075846",
-        "source": "Follow Builders · X · Dan Shipper",
-        "source_name": "Follow Builders"
-      }
-    },
-    {
-      "story_id": "story_9e8f8ade34e2",
-      "title": "我要求 GPT-6.3 Astra 和 Gemini 4 Neon 生成一篇讽刺文章，内容是一位人工智能影响者大肆宣传新型号的发布。你能猜出哪一个是 Neon，哪一个是 Astra？ 📌观看我的视频即可了解：https://t.c... / I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch. Can you guess which one is Neon and which one is Astra? 📌 Watch my video to find out: https://t.c...",
-      "url": "https://x.com/petergyang/status/2131856665037418497",
-      "primary_url": "https://x.com/petergyang/status/2131856665037418497",
-      "source": "Follow Builders · X · Peter Yang",
-      "source_name": "Follow Builders",
-      "sources": [
-        {
-          "id": "9f4be27015c65506247f52fdbba2cec3ec08f6fc",
-          "title": "我要求 GPT-6.3 Astra 和 Gemini 4 Neon 生成一篇讽刺文章，内容是一位人工智能影响者大肆宣传新型号的发布。你能猜出哪一个是 Neon，哪一个是 Astra？ 📌观看我的视频即可了解：https://t.c... / I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch. Can you guess which one is Neon and which one is Astra? 📌 Watch my video to find out: https://t.c...",
-          "url": "https://x.com/petergyang/status/2131856665037418497",
-          "source": "Follow Builders · X · Peter Yang",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-12T21:00:11Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Peter Yang"
-      ],
-      "items": [
-        {
-          "id": "9f4be27015c65506247f52fdbba2cec3ec08f6fc",
-          "title": "我要求 GPT-6.3 Astra 和 Gemini 4 Neon 生成一篇讽刺文章，内容是一位人工智能影响者大肆宣传新型号的发布。你能猜出哪一个是 Neon，哪一个是 Astra？ 📌观看我的视频即可了解：https://t.c... / I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch. Can you guess which one is Neon and which one is Astra? 📌 Watch my video to find out: https://t.c...",
-          "url": "https://x.com/petergyang/status/2131856665037418497",
-          "source": "Follow Builders · X · Peter Yang",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-12T21:00:11Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.5954,
-      "importance": 0.5954,
-      "importance_score": 0.5954,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.62,
-        "ai_relevance": 0.85,
-        "recency": 0.4621,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-12T21:00:11Z",
-      "latest_at": "2026-12-12T21:00:11Z",
-      "primary_item": {
-        "id": "9f4be27015c65506247f52fdbba2cec3ec08f6fc",
-        "title": "我要求 GPT-6.3 Astra 和 Gemini 4 Neon 生成一篇讽刺文章，内容是一位人工智能影响者大肆宣传新型号的发布。你能猜出哪一个是 Neon，哪一个是 Astra？ 📌观看我的视频即可了解：https://t.c... / I asked GPT-6.3 Astra and Gemini 4 Neon to generate a satirical essay of an AI influencer hyping up a new model launch. Can you guess which one is Neon and which one is Astra? 📌 Watch my video to find out: https://t.c...",
-        "url": "https://x.com/petergyang/status/2131856665037418497",
-        "source": "Follow Builders · X · Peter Yang",
-        "source_name": "Follow Builders"
-      }
-    },
-    {
-      "story_id": "story_f71d0de1a54c",
-      "title": "模型们肯定会变得疯狂。由于人工智能，任何纯代码或相邻代码都将获得巨大的加速提升。因为我们在过去的几十年里一直在为主要领域构建数字工具...... / The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. Because we’ve spent the past few decades building digital tools for major areas...",
-      "url": "https://x.com/levie/status/2131805294619676965",
-      "primary_url": "https://x.com/levie/status/2131805294619676965",
-      "source": "Follow Builders · X · Aaron Levie",
-      "source_name": "Follow Builders",
-      "sources": [
-        {
-          "id": "c2a483305eeda841041092b47bb31c37f14b2c57",
-          "title": "模型们肯定会变得疯狂。由于人工智能，任何纯代码或相邻代码都将获得巨大的加速提升。因为我们在过去的几十年里一直在为主要领域构建数字工具...... / The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. Because we’ve spent the past few decades building digital tools for major areas...",
-          "url": "https://x.com/levie/status/2131805294619676965",
-          "source": "Follow Builders · X · Aaron Levie",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-12T17:36:03Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Aaron Levie"
-      ],
-      "items": [
-        {
-          "id": "c2a483305eeda841041092b47bb31c37f14b2c57",
-          "title": "模型们肯定会变得疯狂。由于人工智能，任何纯代码或相邻代码都将获得巨大的加速提升。因为我们在过去的几十年里一直在为主要领域构建数字工具...... / The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. Because we’ve spent the past few decades building digital tools for major areas...",
-          "url": "https://x.com/levie/status/2131805294619676965",
-          "source": "Follow Builders · X · Aaron Levie",
-          "source_name": "Follow Builders",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-12T17:36:03Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.5431,
-      "importance": 0.5431,
-      "importance_score": 0.5431,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.62,
-        "ai_relevance": 0.77,
-        "recency": 0.3204,
-        "story_heat": 0.0
-      },
-      "category": "watch",
-      "reasons": [
-        "recent_ai_signal"
-      ],
-      "earliest_at": "2026-12-12T17:36:03Z",
-      "latest_at": "2026-12-12T17:36:03Z",
-      "primary_item": {
-        "id": "c2a483305eeda841041092b47bb31c37f14b2c57",
-        "title": "模型们肯定会变得疯狂。由于人工智能，任何纯代码或相邻代码都将获得巨大的加速提升。因为我们在过去的几十年里一直在为主要领域构建数字工具...... / The models are definitely getting insane. Anything that is pure code or code adjacent will see a massive boost of acceleration due to AI. Because we’ve spent the past few decades building digital tools for major areas...",
-        "url": "https://x.com/levie/status/2131805294619676965",
-        "source": "Follow Builders · X · Aaron Levie",
-        "source_name": "Follow Builders"
-      }
-    },
-    {
-      "story_id": "story_3d32dd980eee",
-      "title": "仙工智能叶杨笙：具身智能不等「ChatGPT 时刻」，先把机器人放进真实场景",
-      "url": "https://www.ithome.com/1/041/190.htm",
-      "primary_url": "https://www.ithome.com/1/041/190.htm",
-      "source": "Readhub · AI",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "22aee7fa7ff446ad9e343649f199841fafbd8e0e",
-          "title": "仙工智能叶杨笙：具身智能不等「ChatGPT 时刻」，先把机器人放进真实场景",
-          "url": "https://www.ithome.com/1/041/190.htm",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Readhub · AI"
-      ],
-      "items": [
-        {
-          "id": "22aee7fa7ff446ad9e343649f199841fafbd8e0e",
-          "title": "仙工智能叶杨笙：具身智能不等「ChatGPT 时刻」，先把机器人放进真实场景",
-          "url": "https://www.ithome.com/1/041/190.htm",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.526,
-      "importance": 0.526,
-      "importance_score": 0.526,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.66,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
         "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "recent_ai_signal"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-13T09:54:44.505658Z",
-      "latest_at": "2026-12-13T09:54:44.505658Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "22aee7fa7ff446ad9e343649f199841fafbd8e0e",
-        "title": "仙工智能叶杨笙：具身智能不等「ChatGPT 时刻」，先把机器人放进真实场景",
-        "url": "https://www.ithome.com/1/041/190.htm",
-        "source": "Readhub · AI",
-        "source_name": "TopHub"
+        "id": "55b6dd88567424096502dc4072a56ca374e70ed0",
+        "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
+        "url": "https://www.aibase.com/news/32876",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_87452a453a4b",
-      "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究",
-      "url": "https://www.36kr.com/p/4110345211397635",
-      "primary_url": "https://www.36kr.com/p/4110345211397635",
-      "source": "36氪 · 24小时热榜",
-      "source_name": "TopHub",
+      "story_id": "story_91cc247372c5",
+      "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+      "url": "https://www.aibase.com/news/32877",
+      "primary_url": "https://www.aibase.com/news/32877",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "4329d379c01b3fca668c52332ebfc49938fd4266",
-          "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究",
-          "url": "https://www.36kr.com/p/4110345211397635",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "b1de38cd0a58cb7cb64bb18a371195f922f2c494",
+          "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+          "url": "https://www.aibase.com/news/32877",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "36氪 · 24小时热榜"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "4329d379c01b3fca668c52332ebfc49938fd4266",
-          "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究",
-          "url": "https://www.36kr.com/p/4110345211397635",
-          "source": "36氪 · 24小时热榜",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "b1de38cd0a58cb7cb64bb18a371195f922f2c494",
+          "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+          "url": "https://www.aibase.com/news/32877",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
         "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "recent_ai_signal"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-13T09:54:44.505658Z",
-      "latest_at": "2026-12-13T09:54:44.505658Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "4329d379c01b3fca668c52332ebfc49938fd4266",
-        "title": "200多名密码学者发联名信，要求OpenAI与Anthropic放开密码研究",
-        "url": "https://www.36kr.com/p/4110345211397635",
-        "source": "36氪 · 24小时热榜",
-        "source_name": "TopHub"
+        "id": "b1de38cd0a58cb7cb64bb18a371195f922f2c494",
+        "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
+        "url": "https://www.aibase.com/news/32877",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_b88a460b2f32",
-      "title": "47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南",
-      "url": "https://juejin.cn/post/7717714933547712546",
-      "primary_url": "https://juejin.cn/post/7717714933547712546",
-      "source": "juejin",
-      "source_name": "NewsNow",
+      "story_id": "story_6a8118c7398f",
+      "title": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
+      "url": "https://www.aibase.com/news/32879",
+      "primary_url": "https://www.aibase.com/news/32879",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "588a028067b0e36d16aa4503a82e59b55dd2ca6a",
-          "title": "47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南",
-          "url": "https://juejin.cn/post/7717714933547712546",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T09:58:01.874000Z"
+          "id": "da0304ff129829bf753101b8d1d72ef68587053f",
+          "title": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
+          "url": "https://www.aibase.com/news/32879",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "juejin"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "588a028067b0e36d16aa4503a82e59b55dd2ca6a",
-          "title": "47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南",
-          "url": "https://juejin.cn/post/7717714933547712546",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T09:58:01.874000Z"
+          "id": "da0304ff129829bf753101b8d1d72ef68587053f",
+          "title": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
+          "url": "https://www.aibase.com/news/32879",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
         "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "recent_ai_signal"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-13T09:58:01.874000Z",
-      "latest_at": "2026-12-13T09:58:01.874000Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "588a028067b0e36d16aa4503a82e59b55dd2ca6a",
-        "title": "47.8K Star 开源 AI 网关 Magpie 实测：多号 Free 额度池化、智能路由与云服务器部署全指南",
-        "url": "https://juejin.cn/post/7717714933547712546",
-        "source": "juejin",
-        "source_name": "NewsNow"
+        "id": "da0304ff129829bf753101b8d1d72ef68587053f",
+        "title": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
+        "url": "https://www.aibase.com/news/32879",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_52e96087df77",
-      "title": "AI 写代码前先问清楚，写起来只改一行：把两条指令合成一条 Trae 命令",
-      "url": "https://juejin.cn/post/7717522783443206153",
-      "primary_url": "https://juejin.cn/post/7717522783443206153",
-      "source": "juejin",
-      "source_name": "NewsNow",
+      "story_id": "story_dac82ac40f72",
+      "title": "自家研究员喊 AI 灭绝概率超 10%，Anthropic CEO 反驳：远没那么高",
+      "url": "https://www.aibase.com/news/32873",
+      "primary_url": "https://www.aibase.com/news/32873",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "5c6cfb88bea4336da39496250336ec5ffb0d3a5f",
-          "title": "AI 写代码前先问清楚，写起来只改一行：把两条指令合成一条 Trae 命令",
-          "url": "https://juejin.cn/post/7717522783443206153",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T09:58:01.874000Z"
+          "id": "4cd1375f08a0f0150504a732f97b380c0c2108af",
+          "title": "自家研究员喊 AI 灭绝概率超 10%，Anthropic CEO 反驳：远没那么高",
+          "url": "https://www.aibase.com/news/32873",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "juejin"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "5c6cfb88bea4336da39496250336ec5ffb0d3a5f",
-          "title": "AI 写代码前先问清楚，写起来只改一行：把两条指令合成一条 Trae 命令",
-          "url": "https://juejin.cn/post/7717522783443206153",
-          "source": "juejin",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-13T09:58:01.874000Z"
+          "id": "4cd1375f08a0f0150504a732f97b380c0c2108af",
+          "title": "自家研究员喊 AI 灭绝概率超 10%，Anthropic CEO 反驳：远没那么高",
+          "url": "https://www.aibase.com/news/32873",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.523,
-      "importance": 0.523,
-      "importance_score": 0.523,
-      "importance_label": "值得关注",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
         "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "watch",
+      "category": "industry",
       "reasons": [
-        "recent_ai_signal"
+        "high_ai_relevance",
+        "high_importance"
       ],
-      "earliest_at": "2026-12-13T09:58:01.874000Z",
-      "latest_at": "2026-12-13T09:58:01.874000Z",
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
       "primary_item": {
-        "id": "5c6cfb88bea4336da39496250336ec5ffb0d3a5f",
-        "title": "AI 写代码前先问清楚，写起来只改一行：把两条指令合成一条 Trae 命令",
-        "url": "https://juejin.cn/post/7717522783443206153",
-        "source": "juejin",
-        "source_name": "NewsNow"
+        "id": "4cd1375f08a0f0150504a732f97b380c0c2108af",
+        "title": "自家研究员喊 AI 灭绝概率超 10%，Anthropic CEO 反驳：远没那么高",
+        "url": "https://www.aibase.com/news/32873",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_be698e88c5bd",
+      "title": "苹果 2027 年拟升级云端AI服务器，M5 Ultra芯片或伴随词元限额收紧",
+      "url": "https://www.aibase.com/news/32870",
+      "primary_url": "https://www.aibase.com/news/32870",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "1f6ff6caef0e02b761750a2907225051a87d5391",
+          "title": "苹果 2027 年拟升级云端AI服务器，M5 Ultra芯片或伴随词元限额收紧",
+          "url": "https://www.aibase.com/news/32870",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "1f6ff6caef0e02b761750a2907225051a87d5391",
+          "title": "苹果 2027 年拟升级云端AI服务器，M5 Ultra芯片或伴随词元限额收紧",
+          "url": "https://www.aibase.com/news/32870",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
+      "primary_item": {
+        "id": "1f6ff6caef0e02b761750a2907225051a87d5391",
+        "title": "苹果 2027 年拟升级云端AI服务器，M5 Ultra芯片或伴随词元限额收紧",
+        "url": "https://www.aibase.com/news/32870",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_02dc55fda6e8",
+      "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+      "url": "https://www.aibase.com/news/32883",
+      "primary_url": "https://www.aibase.com/news/32883",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
+          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "url": "https://www.aibase.com/news/32883",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
+          "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+          "url": "https://www.aibase.com/news/32883",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
+      "primary_item": {
+        "id": "459a7cf147698b2176a9255427c5c17a88a181f2",
+        "title": "让AI黑客沉迷玩游戏?安全公司用电子游戏陷阱干扰攻击智能体",
+        "url": "https://www.aibase.com/news/32883",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_0d9feaa613d1",
+      "title": "豆包手机助手12月14日下线系统级智能体服务，涉及两款努比亚机型",
+      "url": "https://www.aibase.com/news/32875",
+      "primary_url": "https://www.aibase.com/news/32875",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "61c0cef80ebbbc4274aa4e6277cd787f6b17aba3",
+          "title": "豆包手机助手12月14日下线系统级智能体服务，涉及两款努比亚机型",
+          "url": "https://www.aibase.com/news/32875",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "61c0cef80ebbbc4274aa4e6277cd787f6b17aba3",
+          "title": "豆包手机助手12月14日下线系统级智能体服务，涉及两款努比亚机型",
+          "url": "https://www.aibase.com/news/32875",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
+      "primary_item": {
+        "id": "61c0cef80ebbbc4274aa4e6277cd787f6b17aba3",
+        "title": "豆包手机助手12月14日下线系统级智能体服务，涉及两款努比亚机型",
+        "url": "https://www.aibase.com/news/32875",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_0e5a1fde5afa",
+      "title": "豆包手机核心功能下线，M153和NaviX Ultra用户可申请补偿",
+      "url": "https://www.aibase.com/news/32880",
+      "primary_url": "https://www.aibase.com/news/32880",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "f37b83e9691830761df9daabc9b0d764dee9de75",
+          "title": "豆包手机核心功能下线，M153和NaviX Ultra用户可申请补偿",
+          "url": "https://www.aibase.com/news/32880",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "f37b83e9691830761df9daabc9b0d764dee9de75",
+          "title": "豆包手机核心功能下线，M153和NaviX Ultra用户可申请补偿",
+          "url": "https://www.aibase.com/news/32880",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
+      "primary_item": {
+        "id": "f37b83e9691830761df9daabc9b0d764dee9de75",
+        "title": "豆包手机核心功能下线，M153和NaviX Ultra用户可申请补偿",
+        "url": "https://www.aibase.com/news/32880",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_381f0c957d51",
+      "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+      "url": "https://www.aibase.com/news/32882",
+      "primary_url": "https://www.aibase.com/news/32882",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
+          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "url": "https://www.aibase.com/news/32882",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
+          "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+          "url": "https://www.aibase.com/news/32882",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:30:51.350060Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:30:51.350060Z",
+      "latest_at": "2026-12-14T10:30:51.350060Z",
+      "primary_item": {
+        "id": "6d18b7471f7e934d85c7f43d7fe4ea51acbb345a",
+        "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
+        "url": "https://www.aibase.com/news/32882",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_2f25f554b4a9",
+      "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
+      "url": "https://www.aibase.com/news/32868",
+      "primary_url": "https://www.aibase.com/news/32868",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "f4596f3b83cf79574deb425a7b7a31c3b993ea73",
+          "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
+          "url": "https://www.aibase.com/news/32868",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:29:51.350060Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "f4596f3b83cf79574deb425a7b7a31c3b993ea73",
+          "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
+          "url": "https://www.aibase.com/news/32868",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T10:29:51.350060Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8119,
+      "importance": 0.8119,
+      "importance_score": 0.8119,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9993,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T10:29:51.350060Z",
+      "latest_at": "2026-12-14T10:29:51.350060Z",
+      "primary_item": {
+        "id": "f4596f3b83cf79574deb425a7b7a31c3b993ea73",
+        "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
+        "url": "https://www.aibase.com/news/32868",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_0514f1071741",
+      "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+      "url": "https://www.aibase.com/news/32867",
+      "primary_url": "https://www.aibase.com/news/32867",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "c8dfc78075dbee02dfc64a267d1607ef7842ad66",
+          "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+          "url": "https://www.aibase.com/news/32867",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T09:50:51.350060Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "c8dfc78075dbee02dfc64a267d1607ef7842ad66",
+          "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+          "url": "https://www.aibase.com/news/32867",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T09:50:51.350060Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8064,
+      "importance": 0.8064,
+      "importance_score": 0.8064,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9722,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T09:50:51.350060Z",
+      "latest_at": "2026-12-14T09:50:51.350060Z",
+      "primary_item": {
+        "id": "c8dfc78075dbee02dfc64a267d1607ef7842ad66",
+        "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
+        "url": "https://www.aibase.com/news/32867",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_8329eaa8e456",
+      "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
+      "url": "https://www.aibase.com/news/32866",
+      "primary_url": "https://www.aibase.com/news/32866",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "3e3c10b10372cbbb3fa9059a6a4787601e3ca6f3",
+          "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
+          "url": "https://www.aibase.com/news/32866",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T09:43:51.350060Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "3e3c10b10372cbbb3fa9059a6a4787601e3ca6f3",
+          "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
+          "url": "https://www.aibase.com/news/32866",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-14T09:43:51.350060Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8055,
+      "importance": 0.8055,
+      "importance_score": 0.8055,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9674,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-14T09:43:51.350060Z",
+      "latest_at": "2026-12-14T09:43:51.350060Z",
+      "primary_item": {
+        "id": "3e3c10b10372cbbb3fa9059a6a4787601e3ca6f3",
+        "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
+        "url": "https://www.aibase.com/news/32866",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     }
   ]
