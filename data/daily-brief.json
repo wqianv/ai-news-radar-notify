@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-17T03:02:56.906283Z",
+  "generated_at": "2026-12-18T01:58:01.137647Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_d685a3546b45",
-      "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "story_id": "story_1938c173d879",
+      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z"
+          "published_at": "2026-12-18T00:58:37Z"
         }
       ],
       "source_count": 1,
@@ -27,25 +27,25 @@
       ],
       "items": [
         {
-          "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-          "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+          "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+          "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+          "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-17T01:09:56Z"
+          "published_at": "2026-12-18T00:58:37Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8573,
-      "importance": 0.8573,
-      "importance_score": 0.8573,
+      "score": 0.8647,
+      "importance": 0.8647,
+      "importance_score": 0.8647,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.9215,
+        "recency": 0.9587,
         "story_heat": 0.0
       },
       "category": "official",
@@ -54,32 +54,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-17T01:09:56Z",
-      "latest_at": "2026-12-17T01:09:56Z",
+      "earliest_at": "2026-12-18T00:58:37Z",
+      "latest_at": "2026-12-18T00:58:37Z",
       "primary_item": {
-        "id": "daf7c15ceeb94a33f5b742d24a47c12905b06a62",
-        "title": "GitHub Copilot 现已在 Xcode 中全面可用 / GitHub Copilot is now generally available in Xcode",
-        "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+        "id": "03daec83e7315e784d733baf53c7e4e56b2e754e",
+        "title": "更正了 Copilot 使用指标中的 VS Code 代理计数 / Corrected VS Code agent counts in Copilot usage metrics",
+        "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_8416bf8ab345",
-      "title": "GitHub CLI：新登录的令牌默认过期 / GitHub CLI: Expiring tokens by default for new sign-ins",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "story_id": "story_6ec8930205f5",
+      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "2fa345e5c384967930deb0f26f4bf34652157389",
-          "title": "GitHub CLI：新登录的令牌默认过期 / GitHub CLI: Expiring tokens by default for new sign-ins",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T21:58:26Z"
+          "published_at": "2026-12-18T00:46:43Z"
         }
       ],
       "source_count": 1,
@@ -88,25 +88,25 @@
       ],
       "items": [
         {
-          "id": "2fa345e5c384967930deb0f26f4bf34652157389",
-          "title": "GitHub CLI：新登录的令牌默认过期 / GitHub CLI: Expiring tokens by default for new sign-ins",
-          "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+          "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+          "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+          "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T21:58:26Z"
+          "published_at": "2026-12-18T00:46:43Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8187,
-      "importance": 0.8187,
-      "importance_score": 0.8187,
+      "score": 0.8631,
+      "importance": 0.8631,
+      "importance_score": 0.8631,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7885,
+        "ai_relevance": 0.91,
+        "recency": 0.9505,
         "story_heat": 0.0
       },
       "category": "official",
@@ -115,1055 +115,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T21:58:26Z",
-      "latest_at": "2026-12-16T21:58:26Z",
+      "earliest_at": "2026-12-18T00:46:43Z",
+      "latest_at": "2026-12-18T00:46:43Z",
       "primary_item": {
-        "id": "2fa345e5c384967930deb0f26f4bf34652157389",
-        "title": "GitHub CLI：新登录的令牌默认过期 / GitHub CLI: Expiring tokens by default for new sign-ins",
-        "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+        "id": "e120124be42b625f0177c0cfee24833ddfc5eedd",
+        "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供 / GitHub Copilot app versions now available in the usage metrics API",
+        "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_8024999d41d0",
-      "title": "企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members",
-      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "6c346bf1314f0d8b9a54cb4afeb3a5cf649fe1e3",
-          "title": "企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members",
-          "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T21:24:56Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "6c346bf1314f0d8b9a54cb4afeb3a5cf649fe1e3",
-          "title": "企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members",
-          "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T21:24:56Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8141,
-      "importance": 0.8141,
-      "importance_score": 0.8141,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.7653,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T21:24:56Z",
-      "latest_at": "2026-12-16T21:24:56Z",
-      "primary_item": {
-        "id": "6c346bf1314f0d8b9a54cb4afeb3a5cf649fe1e3",
-        "title": "企业团队现在支持多达 15,000 名成员 / Enterprise teams now support up to 15,000 members",
-        "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_9602290b9782",
-      "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-      "url": "https://www.aibase.com/news/32946",
-      "primary_url": "https://www.aibase.com/news/32946",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "68eee274cb3d84f6b361d81b0e559b8dfe22c74e",
-          "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-          "url": "https://www.aibase.com/news/32946",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "68eee274cb3d84f6b361d81b0e559b8dfe22c74e",
-          "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-          "url": "https://www.aibase.com/news/32946",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "68eee274cb3d84f6b361d81b0e559b8dfe22c74e",
-        "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
-        "url": "https://www.aibase.com/news/32946",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_c25dacdf1ddb",
-      "title": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-      "url": "https://www.aibase.com/news/32945",
-      "primary_url": "https://www.aibase.com/news/32945",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "b3199f863987d847a5ecc05d25ca2241b53292ea",
-          "title": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-          "url": "https://www.aibase.com/news/32945",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "b3199f863987d847a5ecc05d25ca2241b53292ea",
-          "title": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-          "url": "https://www.aibase.com/news/32945",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "b3199f863987d847a5ecc05d25ca2241b53292ea",
-        "title": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
-        "url": "https://www.aibase.com/news/32945",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_c150e3623f06",
-      "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-      "url": "https://www.aibase.com/news/32942",
-      "primary_url": "https://www.aibase.com/news/32942",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "52d8b188fc426bf81fb7668a74798d24d5123b28",
-          "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-          "url": "https://www.aibase.com/news/32942",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "52d8b188fc426bf81fb7668a74798d24d5123b28",
-          "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-          "url": "https://www.aibase.com/news/32942",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "52d8b188fc426bf81fb7668a74798d24d5123b28",
-        "title": "ElevenLabs发布ElevenCreative MCP，将音频与图像生成能力接入ChatGPT",
-        "url": "https://www.aibase.com/news/32942",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_5c673cf0a541",
-      "title": "Meta 拟按岗位给员工 AI Token 设月度上限，明年 1 月生效",
-      "url": "https://www.aibase.com/news/32953",
-      "primary_url": "https://www.aibase.com/news/32953",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "53c382f3451c70084020d4fa6bc61349e132e6a6",
-          "title": "Meta 拟按岗位给员工 AI Token 设月度上限，明年 1 月生效",
-          "url": "https://www.aibase.com/news/32953",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "53c382f3451c70084020d4fa6bc61349e132e6a6",
-          "title": "Meta 拟按岗位给员工 AI Token 设月度上限，明年 1 月生效",
-          "url": "https://www.aibase.com/news/32953",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "53c382f3451c70084020d4fa6bc61349e132e6a6",
-        "title": "Meta 拟按岗位给员工 AI Token 设月度上限，明年 1 月生效",
-        "url": "https://www.aibase.com/news/32953",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_8f72babb1e9e",
-      "title": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
-      "url": "https://www.aibase.com/news/32950",
-      "primary_url": "https://www.aibase.com/news/32950",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "6c2d957ad24060ae8ba540cedeab42859a3fba03",
-          "title": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
-          "url": "https://www.aibase.com/news/32950",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "6c2d957ad24060ae8ba540cedeab42859a3fba03",
-          "title": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
-          "url": "https://www.aibase.com/news/32950",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "6c2d957ad24060ae8ba540cedeab42859a3fba03",
-        "title": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
-        "url": "https://www.aibase.com/news/32950",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_fb7501d3747f",
-      "title": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-      "url": "https://www.aibase.com/news/32944",
-      "primary_url": "https://www.aibase.com/news/32944",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "4ffdfdd57aa8a62871e4ba48ab4be87c6f4441c0",
-          "title": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-          "url": "https://www.aibase.com/news/32944",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "4ffdfdd57aa8a62871e4ba48ab4be87c6f4441c0",
-          "title": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-          "url": "https://www.aibase.com/news/32944",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "4ffdfdd57aa8a62871e4ba48ab4be87c6f4441c0",
-        "title": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
-        "url": "https://www.aibase.com/news/32944",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_fad3064b0d84",
-      "title": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
-      "url": "https://www.aibase.com/news/32947",
-      "primary_url": "https://www.aibase.com/news/32947",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "f9b520cddaae04efa30f1d597baede4840706a3a",
-          "title": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
-          "url": "https://www.aibase.com/news/32947",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "f9b520cddaae04efa30f1d597baede4840706a3a",
-          "title": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
-          "url": "https://www.aibase.com/news/32947",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "f9b520cddaae04efa30f1d597baede4840706a3a",
-        "title": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
-        "url": "https://www.aibase.com/news/32947",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_59a015bdf4b6",
-      "title": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
-      "url": "https://www.aibase.com/news/32948",
-      "primary_url": "https://www.aibase.com/news/32948",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "bb56f16c346151c393806afecc1a9ac164d96297",
-          "title": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
-          "url": "https://www.aibase.com/news/32948",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "bb56f16c346151c393806afecc1a9ac164d96297",
-          "title": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
-          "url": "https://www.aibase.com/news/32948",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "bb56f16c346151c393806afecc1a9ac164d96297",
-        "title": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
-        "url": "https://www.aibase.com/news/32948",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_939af3f8dd77",
-      "title": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
-      "url": "https://www.aibase.com/news/32949",
-      "primary_url": "https://www.aibase.com/news/32949",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d99afe5fda8cf033d985801f4fc2c58e68d68606",
-          "title": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
-          "url": "https://www.aibase.com/news/32949",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d99afe5fda8cf033d985801f4fc2c58e68d68606",
-          "title": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
-          "url": "https://www.aibase.com/news/32949",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "d99afe5fda8cf033d985801f4fc2c58e68d68606",
-        "title": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
-        "url": "https://www.aibase.com/news/32949",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_17ff339408b1",
-      "title": "从\"拆不开\"到能关掉：谷歌认罚 10 亿美元，校园搜索给 AI 松绑",
-      "url": "https://www.aibase.com/news/32952",
-      "primary_url": "https://www.aibase.com/news/32952",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "500fa686e4717cec2e62853b7e0291c7c4454241",
-          "title": "从\"拆不开\"到能关掉：谷歌认罚 10 亿美元，校园搜索给 AI 松绑",
-          "url": "https://www.aibase.com/news/32952",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "500fa686e4717cec2e62853b7e0291c7c4454241",
-          "title": "从\"拆不开\"到能关掉：谷歌认罚 10 亿美元，校园搜索给 AI 松绑",
-          "url": "https://www.aibase.com/news/32952",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "500fa686e4717cec2e62853b7e0291c7c4454241",
-        "title": "从\"拆不开\"到能关掉：谷歌认罚 10 亿美元，校园搜索给 AI 松绑",
-        "url": "https://www.aibase.com/news/32952",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_1181fe7eb72d",
-      "title": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-      "url": "https://www.aibase.com/news/32943",
-      "primary_url": "https://www.aibase.com/news/32943",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "ea6f14b50bac3d8f3ec8fc24b276a1b18baf8359",
-          "title": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-          "url": "https://www.aibase.com/news/32943",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "ea6f14b50bac3d8f3ec8fc24b276a1b18baf8359",
-          "title": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-          "url": "https://www.aibase.com/news/32943",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "ea6f14b50bac3d8f3ec8fc24b276a1b18baf8359",
-        "title": "前研究员宣誓证词指控OpenAI与Anthropic为抢占先机弱化安全标准",
-        "url": "https://www.aibase.com/news/32943",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_f671be89de72",
-      "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
-      "url": "https://www.aibase.com/news/32951",
-      "primary_url": "https://www.aibase.com/news/32951",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "11a8dd197656e645f1ac0e5b6635295e7cccc5cd",
-          "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
-          "url": "https://www.aibase.com/news/32951",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "11a8dd197656e645f1ac0e5b6635295e7cccc5cd",
-          "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
-          "url": "https://www.aibase.com/news/32951",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-17T03:02:56.906283Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T03:02:56.906283Z",
-      "latest_at": "2026-12-17T03:02:56.906283Z",
-      "primary_item": {
-        "id": "11a8dd197656e645f1ac0e5b6635295e7cccc5cd",
-        "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
-        "url": "https://www.aibase.com/news/32951",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_74642c43e77c",
-      "title": "GPT-6.3 Astra 20种玩法整理：从3D复原到手写机器码，附原版提示词",
-      "url": "https://aihot.news/items/vkq52squerh8l4bxokif6f5ok",
-      "primary_url": "https://aihot.news/items/vkq52squerh8l4bxokif6f5ok",
-      "source": "公众号：卡尔的AI沃茨",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "1b307232001a02ee7df83de37fa74ac5a249d928",
-          "title": "GPT-6.3 Astra 20种玩法整理：从3D复原到手写机器码，附原版提示词",
-          "url": "https://aihot.news/items/vkq52squerh8l4bxokif6f5ok",
-          "source": "公众号：卡尔的AI沃茨",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T02:35:01Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "公众号：卡尔的AI沃茨"
-      ],
-      "items": [
-        {
-          "id": "1b307232001a02ee7df83de37fa74ac5a249d928",
-          "title": "GPT-6.3 Astra 20种玩法整理：从3D复原到手写机器码，附原版提示词",
-          "url": "https://aihot.news/items/vkq52squerh8l4bxokif6f5ok",
-          "source": "公众号：卡尔的AI沃茨",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T02:35:01Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8081,
-      "importance": 0.8081,
-      "importance_score": 0.8081,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9806,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T02:35:01Z",
-      "latest_at": "2026-12-17T02:35:01Z",
-      "primary_item": {
-        "id": "1b307232001a02ee7df83de37fa74ac5a249d928",
-        "title": "GPT-6.3 Astra 20种玩法整理：从3D复原到手写机器码，附原版提示词",
-        "url": "https://aihot.news/items/vkq52squerh8l4bxokif6f5ok",
-        "source": "公众号：卡尔的AI沃茨",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_bcd6e1aa500e",
-      "title": "MCP Apps in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "dedb062d23d96adeb40ef1b97ea833c62efdab70",
-          "title": "MCP Apps in the GitHub Copilot app",
-          "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T16:50:08Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "dedb062d23d96adeb40ef1b97ea833c62efdab70",
-          "title": "MCP Apps in the GitHub Copilot app",
-          "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T16:50:08Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7999,
-      "importance": 0.7999,
-      "importance_score": 0.7999,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.5744,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T16:50:08Z",
-      "latest_at": "2026-12-16T16:50:08Z",
-      "primary_item": {
-        "id": "dedb062d23d96adeb40ef1b97ea833c62efdab70",
-        "title": "MCP Apps in the GitHub Copilot app",
-        "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_4ce6c4a51857",
-      "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
-      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
-      "primary_url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "327c92e927c77b8d9941b12d57df17040cde2ca8",
-          "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
-          "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T19:42:21Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "327c92e927c77b8d9941b12d57df17040cde2ca8",
-          "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
-          "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-16T19:42:21Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7998,
-      "importance": 0.7998,
-      "importance_score": 0.7998,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.694,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-16T19:42:21Z",
-      "latest_at": "2026-12-16T19:42:21Z",
-      "primary_item": {
-        "id": "327c92e927c77b8d9941b12d57df17040cde2ca8",
-        "title": "通过 REST API 将代码扫描警报分配给代理自动修复 / Assign code scanning alerts to agentic autofix via REST API",
-        "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_cd7c7d64a70c",
-      "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
-      "url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-      "primary_url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-      "source": "IT之家·人工智能",
-      "source_name": "AI HOT",
-      "sources": [
-        {
-          "id": "5214f3aad4ed9aed6df7033b7e2c0deb716950d5",
-          "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
-          "url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T01:28:39Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "IT之家·人工智能"
-      ],
-      "items": [
-        {
-          "id": "5214f3aad4ed9aed6df7033b7e2c0deb716950d5",
-          "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
-          "url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-          "source": "IT之家·人工智能",
-          "source_name": "AI HOT",
-          "site_id": "aihot",
-          "published_at": "2026-12-17T01:28:39Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7989,
-      "importance": 0.7989,
-      "importance_score": 0.7989,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9345,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-17T01:28:39Z",
-      "latest_at": "2026-12-17T01:28:39Z",
-      "primary_item": {
-        "id": "5214f3aad4ed9aed6df7033b7e2c0deb716950d5",
-        "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
-        "url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-        "source": "IT之家·人工智能",
-        "source_name": "AI HOT"
-      }
-    },
-    {
-      "story_id": "story_43c0f01b1d2e",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "story_id": "story_91706a6749a5",
+      "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "primary_url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
       "source": "GitHub AI & ML",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
-          "title": "How to use evals to make GitHub Copilot more effective",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
+          "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T17:31:44Z"
+          "published_at": "2026-12-17T23:34:10Z"
         }
       ],
       "source_count": 1,
@@ -1172,25 +149,25 @@
       ],
       "items": [
         {
-          "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
-          "title": "How to use evals to make GitHub Copilot more effective",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+          "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
+          "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+          "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-16T17:31:44Z"
+          "published_at": "2026-12-17T23:34:10Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.7937,
-      "importance": 0.7937,
-      "importance_score": 0.7937,
+      "score": 0.853,
+      "importance": 0.853,
+      "importance_score": 0.853,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.91,
-        "recency": 0.6033,
+        "recency": 0.9001,
         "story_heat": 0.0
       },
       "category": "official",
@@ -1199,13 +176,1040 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-16T17:31:44Z",
-      "latest_at": "2026-12-16T17:31:44Z",
+      "earliest_at": "2026-12-17T23:34:10Z",
+      "latest_at": "2026-12-17T23:34:10Z",
       "primary_item": {
-        "id": "9a1300fe04e79d06d130eebc6136c526fd387ae2",
-        "title": "How to use evals to make GitHub Copilot more effective",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+        "id": "30c5abefac1f78e9ed47be94e024a1cda933279d",
+        "title": "GitHub Copilot Fusion 如何选择模型，以及 GitHub Copilot Day 中的其他问题 / How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
         "source": "GitHub AI & ML",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_bc2af7fbda42",
+      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T21:38:38Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+          "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+          "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T21:38:38Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.837,
+      "importance": 0.837,
+      "importance_score": 0.837,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.91,
+        "recency": 0.8199,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T21:38:38Z",
+      "latest_at": "2026-12-17T21:38:38Z",
+      "primary_item": {
+        "id": "4ca6cae4b0fd1cd8eb2299d361405726cc257a74",
+        "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果 / List GitHub Code Quality findings with the GitHub MCP server",
+        "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_be0f8a79232d",
+      "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T20:17:50Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+          "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+          "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T20:17:50Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8138,
+      "importance": 0.8138,
+      "importance_score": 0.8138,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.7638,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T20:17:50Z",
+      "latest_at": "2026-12-17T20:17:50Z",
+      "primary_item": {
+        "id": "aeb517b1de09eec0b69d6af5216a73fa37bbf652",
+        "title": "重新运行检查并管理拉取请求中的评论 / Rerun checks and manage reviews from pull request Overview",
+        "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_da3b0da547a1",
+      "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:45:23Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+          "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:45:23Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8136,
+      "importance": 0.8136,
+      "importance_score": 0.8136,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.94,
+        "recency": 0.6579,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T17:45:23Z",
+      "latest_at": "2026-12-17T17:45:23Z",
+      "primary_item": {
+        "id": "18d7d64feb25096ca7d818109a327605ad5f1e8b",
+        "title": "使用点文件在云中自定义 GitHub Copilot / Customize GitHub Copilot in the cloud with dotfiles",
+        "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_88bd2f76ecf4",
+      "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
+      "url": "https://www.aibase.com/news/32970",
+      "primary_url": "https://www.aibase.com/news/32970",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "ccce4cc9a583f01f45a6541c2fb7515975a121ee",
+          "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
+          "url": "https://www.aibase.com/news/32970",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "ccce4cc9a583f01f45a6541c2fb7515975a121ee",
+          "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
+          "url": "https://www.aibase.com/news/32970",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T01:58:01.137647Z",
+      "latest_at": "2026-12-18T01:58:01.137647Z",
+      "primary_item": {
+        "id": "ccce4cc9a583f01f45a6541c2fb7515975a121ee",
+        "title": "Anthropic 桌面端上线测试版 Quick Write，支持跨应用语音输入与60种语言识别",
+        "url": "https://www.aibase.com/news/32970",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_07def4ee8192",
+      "title": "GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素",
+      "url": "https://www.aibase.com/news/32971",
+      "primary_url": "https://www.aibase.com/news/32971",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "11f60380c5bb8b2777e3e59add88766c5c93f79d",
+          "title": "GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素",
+          "url": "https://www.aibase.com/news/32971",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "11f60380c5bb8b2777e3e59add88766c5c93f79d",
+          "title": "GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素",
+          "url": "https://www.aibase.com/news/32971",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T01:58:01.137647Z",
+      "latest_at": "2026-12-18T01:58:01.137647Z",
+      "primary_item": {
+        "id": "11f60380c5bb8b2777e3e59add88766c5c93f79d",
+        "title": "GPT-6.3 Astra 解析马赛克实测：22 分钟补全聊天记录，靠推理而非还原像素",
+        "url": "https://www.aibase.com/news/32971",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_88dd40b9c71d",
+      "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+      "url": "https://www.aibase.com/news/32969",
+      "primary_url": "https://www.aibase.com/news/32969",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "95323f4ca04fb028ed35e28d8015567c712859a1",
+          "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+          "url": "https://www.aibase.com/news/32969",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "95323f4ca04fb028ed35e28d8015567c712859a1",
+          "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+          "url": "https://www.aibase.com/news/32969",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T01:58:01.137647Z",
+      "latest_at": "2026-12-18T01:58:01.137647Z",
+      "primary_item": {
+        "id": "95323f4ca04fb028ed35e28d8015567c712859a1",
+        "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+        "url": "https://www.aibase.com/news/32969",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_4a6ce40b54c6",
+      "title": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
+      "url": "https://www.aibase.com/news/32967",
+      "primary_url": "https://www.aibase.com/news/32967",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "8aa8c3f64e998c599a63827a8582e2459a7c6a1b",
+          "title": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
+          "url": "https://www.aibase.com/news/32967",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "8aa8c3f64e998c599a63827a8582e2459a7c6a1b",
+          "title": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
+          "url": "https://www.aibase.com/news/32967",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T01:58:01.137647Z",
+      "latest_at": "2026-12-18T01:58:01.137647Z",
+      "primary_item": {
+        "id": "8aa8c3f64e998c599a63827a8582e2459a7c6a1b",
+        "title": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
+        "url": "https://www.aibase.com/news/32967",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_d270f9961212",
+      "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
+      "url": "https://www.aibase.com/news/32968",
+      "primary_url": "https://www.aibase.com/news/32968",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "799b4b3d4f88e0ca32b87fda4ab793247a4ca9ec",
+          "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
+          "url": "https://www.aibase.com/news/32968",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "799b4b3d4f88e0ca32b87fda4ab793247a4ca9ec",
+          "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
+          "url": "https://www.aibase.com/news/32968",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T01:58:01.137647Z",
+      "latest_at": "2026-12-18T01:58:01.137647Z",
+      "primary_item": {
+        "id": "799b4b3d4f88e0ca32b87fda4ab793247a4ca9ec",
+        "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
+        "url": "https://www.aibase.com/news/32968",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_44e6bd55015c",
+      "title": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
+      "url": "https://www.aibase.com/news/32966",
+      "primary_url": "https://www.aibase.com/news/32966",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "f4b29a354aac64f6aebd52655bbfcc83cc7a6fb7",
+          "title": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
+          "url": "https://www.aibase.com/news/32966",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "f4b29a354aac64f6aebd52655bbfcc83cc7a6fb7",
+          "title": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
+          "url": "https://www.aibase.com/news/32966",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T01:58:01.137647Z",
+      "latest_at": "2026-12-18T01:58:01.137647Z",
+      "primary_item": {
+        "id": "f4b29a354aac64f6aebd52655bbfcc83cc7a6fb7",
+        "title": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
+        "url": "https://www.aibase.com/news/32966",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_55bf9323d0f7",
+      "title": "谷歌内部文件曝光向儿童强推 Gemini：高管要求员工别当\"乖孩子\"\"老好人\"",
+      "url": "https://www.aibase.com/news/32972",
+      "primary_url": "https://www.aibase.com/news/32972",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d9ef34b17f80e36d5b0e3cc45ec6d42e43ec450a",
+          "title": "谷歌内部文件曝光向儿童强推 Gemini：高管要求员工别当\"乖孩子\"\"老好人\"",
+          "url": "https://www.aibase.com/news/32972",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d9ef34b17f80e36d5b0e3cc45ec6d42e43ec450a",
+          "title": "谷歌内部文件曝光向儿童强推 Gemini：高管要求员工别当\"乖孩子\"\"老好人\"",
+          "url": "https://www.aibase.com/news/32972",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T01:58:01.137647Z",
+      "latest_at": "2026-12-18T01:58:01.137647Z",
+      "primary_item": {
+        "id": "d9ef34b17f80e36d5b0e3cc45ec6d42e43ec450a",
+        "title": "谷歌内部文件曝光向儿童强推 Gemini：高管要求员工别当\"乖孩子\"\"老好人\"",
+        "url": "https://www.aibase.com/news/32972",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_e64830285890",
+      "title": "谷歌推出 iOS 版 Google Finance 应用，内置 AI 解答投资组合问题",
+      "url": "https://www.aibase.com/news/32973",
+      "primary_url": "https://www.aibase.com/news/32973",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "abcadcb3132dd77a2f5eb82f13b0dac196e63392",
+          "title": "谷歌推出 iOS 版 Google Finance 应用，内置 AI 解答投资组合问题",
+          "url": "https://www.aibase.com/news/32973",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "abcadcb3132dd77a2f5eb82f13b0dac196e63392",
+          "title": "谷歌推出 iOS 版 Google Finance 应用，内置 AI 解答投资组合问题",
+          "url": "https://www.aibase.com/news/32973",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-18T01:58:01.137647Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T01:58:01.137647Z",
+      "latest_at": "2026-12-18T01:58:01.137647Z",
+      "primary_item": {
+        "id": "abcadcb3132dd77a2f5eb82f13b0dac196e63392",
+        "title": "谷歌推出 iOS 版 Google Finance 应用，内置 AI 解答投资组合问题",
+        "url": "https://www.aibase.com/news/32973",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_5b8d58399fd3",
+      "title": "FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解",
+      "url": "https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj",
+      "primary_url": "https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj",
+      "source": "IT之家·人工智能",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "4c32dca1f00d7be31390350dfc009c6759c471f1",
+          "title": "FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解",
+          "url": "https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-18T00:06:56Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "IT之家·人工智能"
+      ],
+      "items": [
+        {
+          "id": "4c32dca1f00d7be31390350dfc009c6759c471f1",
+          "title": "FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解",
+          "url": "https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj",
+          "source": "IT之家·人工智能",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-18T00:06:56Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7966,
+      "importance": 0.7966,
+      "importance_score": 0.7966,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9229,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T00:06:56Z",
+      "latest_at": "2026-12-18T00:06:56Z",
+      "primary_item": {
+        "id": "4c32dca1f00d7be31390350dfc009c6759c471f1",
+        "title": "FTC 诉讼文件披露谷歌曾激进推广 Gemini，最终以 10 亿美元和解",
+        "url": "https://aihot.news/items/uatkg2rrz6s7lrw1tcmzllznj",
+        "source": "IT之家·人工智能",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_facb22c63291",
+      "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+      "url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+      "primary_url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+      "source": "公众号：数字生命卡兹克",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "f4f341f081540faae614c9fd46fd9cde3c8c9c76",
+          "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+          "url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-18T00:03:20Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "公众号：数字生命卡兹克"
+      ],
+      "items": [
+        {
+          "id": "f4f341f081540faae614c9fd46fd9cde3c8c9c76",
+          "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+          "url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+          "source": "公众号：数字生命卡兹克",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-18T00:03:20Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7961,
+      "importance": 0.7961,
+      "importance_score": 0.7961,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.9204,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-18T00:03:20Z",
+      "latest_at": "2026-12-18T00:03:20Z",
+      "primary_item": {
+        "id": "f4f341f081540faae614c9fd46fd9cde3c8c9c76",
+        "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+        "url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+        "source": "公众号：数字生命卡兹克",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_5004236b2894",
+      "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "primary_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "aa9543d28d77dbdd0e76b0901eb1c2185b4d44c7",
+          "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "aa9543d28d77dbdd0e76b0901eb1c2185b4d44c7",
+          "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7863,
+      "importance": 0.7863,
+      "importance_score": 0.7863,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.6264,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T17:00:00Z",
+      "latest_at": "2026-12-17T17:00:00Z",
+      "primary_item": {
+        "id": "aa9543d28d77dbdd0e76b0901eb1c2185b4d44c7",
+        "title": "尝试 iOS 上的新 Google 财经应用，获取实时市场数据和即时见解。 / Try the new Google Finance app on iOS for real-time market data and instant insights.",
+        "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_224080d5625f",
+      "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "primary_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+      "source": "Google AI Blog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "160ab760979daeefe0dc02461d795de50b51168a",
+          "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:00:00Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Google AI Blog"
+      ],
+      "items": [
+        {
+          "id": "160ab760979daeefe0dc02461d795de50b51168a",
+          "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+          "source": "Google AI Blog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7863,
+      "importance": 0.7863,
+      "importance_score": 0.7863,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.6264,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T17:00:00Z",
+      "latest_at": "2026-12-17T17:00:00Z",
+      "primary_item": {
+        "id": "160ab760979daeefe0dc02461d795de50b51168a",
+        "title": "生物医学 EmbeddingGemma 简介 / Introducing EmbeddingGemma for Biomedicine",
+        "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed",
+        "source": "Google AI Blog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_4ed35e5c009b",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "Secret risk assessments now show enterprise public leaks",
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T16:46:51Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+          "title": "Secret risk assessments now show enterprise public leaks",
+          "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T16:46:51Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7844,
+      "importance": 0.7844,
+      "importance_score": 0.7844,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.6172,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T16:46:51Z",
+      "latest_at": "2026-12-17T16:46:51Z",
+      "primary_item": {
+        "id": "702f31da3bc94e3d680997f0d0219f822b992760",
+        "title": "Secret risk assessments now show enterprise public leaks",
+        "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+        "source": "GitHub Changelog",
+        "source_name": "Official AI Updates"
+      }
+    },
+    {
+      "story_id": "story_af9ed4a517ae",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "primary_url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "source": "GitHub Changelog",
+      "source_name": "Official AI Updates",
+      "sources": [
+        {
+          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
+          "title": "GitHub Code Quality checks billing before you enable it",
+          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T16:20:31Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "GitHub Changelog"
+      ],
+      "items": [
+        {
+          "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
+          "title": "GitHub Code Quality checks billing before you enable it",
+          "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+          "source": "GitHub Changelog",
+          "source_name": "Official AI Updates",
+          "site_id": "official_ai",
+          "published_at": "2026-12-17T16:20:31Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7808,
+      "importance": 0.7808,
+      "importance_score": 0.7808,
+      "importance_label": "官方更新",
+      "importance_breakdown": {
+        "source_tier": 1.0,
+        "ai_relevance": 0.87,
+        "recency": 0.599,
+        "story_heat": 0.0
+      },
+      "category": "official",
+      "reasons": [
+        "official_source",
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-17T16:20:31Z",
+      "latest_at": "2026-12-17T16:20:31Z",
+      "primary_item": {
+        "id": "660793080010d4d4f2f069f8b0c5ecb0f89be6f5",
+        "title": "GitHub Code Quality checks billing before you enable it",
+        "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+        "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     }
