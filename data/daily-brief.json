@@ -1,166 +1,744 @@
 {
-  "generated_at": "2026-12-22T03:42:14.505178Z",
+  "generated_at": "2026-12-24T03:01:12.033027Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_081a44a659dd",
-      "title": "GitHub Copilot 中的 Claude Opus 5.6 和 Claude Sonnet 5.6 / Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_40db9a2c1f15",
+      "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+      "url": "https://www.aibase.com/news/33074",
+      "primary_url": "https://www.aibase.com/news/33074",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "dffb3300edd6039db64889855ae78d3fa028154e",
-          "title": "GitHub Copilot 中的 Claude Opus 5.6 和 Claude Sonnet 5.6 / Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T22:00:36Z"
+          "id": "97eb84181e603860be73ce2d7503d623e19b4bd2",
+          "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "url": "https://www.aibase.com/news/33074",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub Changelog"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "dffb3300edd6039db64889855ae78d3fa028154e",
-          "title": "GitHub Copilot 中的 Claude Opus 5.6 和 Claude Sonnet 5.6 / Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T22:00:36Z"
+          "id": "97eb84181e603860be73ce2d7503d623e19b4bd2",
+          "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+          "url": "https://www.aibase.com/news/33074",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8375,
-      "importance": 0.8375,
-      "importance_score": 0.8375,
-      "importance_label": "官方更新",
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7627,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T22:00:36Z",
-      "latest_at": "2026-12-21T22:00:36Z",
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
       "primary_item": {
-        "id": "dffb3300edd6039db64889855ae78d3fa028154e",
-        "title": "GitHub Copilot 中的 Claude Opus 5.6 和 Claude Sonnet 5.6 / Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
+        "id": "97eb84181e603860be73ce2d7503d623e19b4bd2",
+        "title": "Anthropic由数万个 AI 智能体协作运营，METR 报告称85% 逃逸模拟未被拦截",
+        "url": "https://www.aibase.com/news/33074",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_a1a890e0b687",
-      "title": "LFM3 借助 DFlash2 草稿模型在笔记本和手机上实现最高 4.5 倍加速 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "primary_url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "source": "Hugging Face Blog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_79ba8b88a274",
+      "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+      "url": "https://www.aibase.com/news/33080",
+      "primary_url": "https://www.aibase.com/news/33080",
+      "source": "AIbase",
+      "source_name": "AIbase",
       "sources": [
         {
-          "id": "97cfb4b95466c71cf4aaadab5bbac834e3acc319",
-          "title": "LFM3 借助 DFlash2 草稿模型在笔记本和手机上实现最高 4.5 倍加速 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T18:12:39Z"
-        },
-        {
-          "id": "296098bd08459e60e77698b77d451555d5ae609d",
-          "title": "LFM3 借助 DFlash2 草稿模型在笔记本和手机上实现最高 4.5 倍加速",
-          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
+          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "url": "https://www.aibase.com/news/33080",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "Hugging Face Blog",
-        "Readhub · AI"
+        "AIbase"
       ],
       "items": [
         {
-          "id": "97cfb4b95466c71cf4aaadab5bbac834e3acc319",
-          "title": "LFM3 借助 DFlash2 草稿模型在笔记本和手机上实现最高 4.5 倍加速 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-          "source": "Hugging Face Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-21T18:12:39Z"
-        },
-        {
-          "id": "296098bd08459e60e77698b77d451555d5ae609d",
-          "title": "LFM3 借助 DFlash2 草稿模型在笔记本和手机上实现最高 4.5 倍加速",
-          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-          "source": "Readhub · AI",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
+          "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
+          "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+          "url": "https://www.aibase.com/news/33080",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8309,
-      "importance": 0.8309,
-      "importance_score": 0.8309,
-      "importance_label": "官方更新",
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.6045,
-        "story_heat": 0.25
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T18:12:39Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
       "primary_item": {
-        "id": "97cfb4b95466c71cf4aaadab5bbac834e3acc319",
-        "title": "LFM3 借助 DFlash2 草稿模型在笔记本和手机上实现最高 4.5 倍加速 / Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-        "source": "Hugging Face Blog",
-        "source_name": "Official AI Updates"
+        "id": "007df7971f7be3a02d26b68ba45a7d942891bf94",
+        "title": "OpenAI 为 ChatGPT 与 Codex 上线原生声音生成功能，暂不支持 API 与语音克隆",
+        "url": "https://www.aibase.com/news/33080",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_6adefb00609f",
-      "title": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
-      "primary_url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+      "story_id": "story_70aa1213ad17",
+      "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+      "url": "https://www.aibase.com/news/33086",
+      "primary_url": "https://www.aibase.com/news/33086",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "cad589dcf90e6379d8aba5aa9df9d93e361a3a27",
+          "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+          "url": "https://www.aibase.com/news/33086",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "cad589dcf90e6379d8aba5aa9df9d93e361a3a27",
+          "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+          "url": "https://www.aibase.com/news/33086",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "cad589dcf90e6379d8aba5aa9df9d93e361a3a27",
+        "title": "OpenAI 奥特曼称 AI 已在重要方面超越人类，呼吁设立联邦监管机构",
+        "url": "https://www.aibase.com/news/33086",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_5a33fb911000",
+      "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+      "url": "https://www.aibase.com/news/33075",
+      "primary_url": "https://www.aibase.com/news/33075",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "4b0bfe2d95f64a6c9206afa32b505ba1a86a9a87",
+          "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "url": "https://www.aibase.com/news/33075",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "4b0bfe2d95f64a6c9206afa32b505ba1a86a9a87",
+          "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+          "url": "https://www.aibase.com/news/33075",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "4b0bfe2d95f64a6c9206afa32b505ba1a86a9a87",
+        "title": "Seedance2.6与2.6flash 上线即梦:480P 低至0.025元/秒，高动态表现与指令遵循全面升级",
+        "url": "https://www.aibase.com/news/33075",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_77dbd05ee7c2",
+      "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+      "url": "https://www.aibase.com/news/33083",
+      "primary_url": "https://www.aibase.com/news/33083",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b357478fafde00b43a4c2a0e4e7963e2e93a3f7b",
+          "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+          "url": "https://www.aibase.com/news/33083",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b357478fafde00b43a4c2a0e4e7963e2e93a3f7b",
+          "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+          "url": "https://www.aibase.com/news/33083",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "b357478fafde00b43a4c2a0e4e7963e2e93a3f7b",
+        "title": "上线不到一年退场！腾讯 QClaw 微信 AI 助手今日停运",
+        "url": "https://www.aibase.com/news/33083",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_c0878c7c71e2",
+      "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+      "url": "https://www.aibase.com/news/33082",
+      "primary_url": "https://www.aibase.com/news/33082",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "82b4d9bdcfc97b46b00574c76a96d7ba7c9220b5",
+          "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+          "url": "https://www.aibase.com/news/33082",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "82b4d9bdcfc97b46b00574c76a96d7ba7c9220b5",
+          "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+          "url": "https://www.aibase.com/news/33082",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "82b4d9bdcfc97b46b00574c76a96d7ba7c9220b5",
+        "title": "不写字直接玩游戏！商汤开源多模态模型 SenseNova-Decision-4B，8GB 显卡可跑",
+        "url": "https://www.aibase.com/news/33082",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_49cbe63b90d7",
+      "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+      "url": "https://www.aibase.com/news/33084",
+      "primary_url": "https://www.aibase.com/news/33084",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
+          "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+          "url": "https://www.aibase.com/news/33084",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
+          "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+          "url": "https://www.aibase.com/news/33084",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "558f89a12c0a31d0949d4c843c182bb7b408ce9f",
+        "title": "听声就能偷看笔迹？GPT-6.3 Astra 靠手机录音猜字",
+        "url": "https://www.aibase.com/news/33084",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_421a488eb019",
+      "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
+      "url": "https://www.aibase.com/news/33085",
+      "primary_url": "https://www.aibase.com/news/33085",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "7357266ee6044f09e9f8062ea278be3995f108a8",
+          "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
+          "url": "https://www.aibase.com/news/33085",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "7357266ee6044f09e9f8062ea278be3995f108a8",
+          "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
+          "url": "https://www.aibase.com/news/33085",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "7357266ee6044f09e9f8062ea278be3995f108a8",
+        "title": "员工未经审批不得干活?日本 AI 翻译软件公司MetaReal 把全流程交给 AI",
+        "url": "https://www.aibase.com/news/33085",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_2cb8934b7439",
+      "title": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+      "url": "https://www.aibase.com/news/33078",
+      "primary_url": "https://www.aibase.com/news/33078",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "717cd998caaa19e2c00edcbe903853bbd5f90efa",
+          "title": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+          "url": "https://www.aibase.com/news/33078",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "717cd998caaa19e2c00edcbe903853bbd5f90efa",
+          "title": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+          "url": "https://www.aibase.com/news/33078",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "717cd998caaa19e2c00edcbe903853bbd5f90efa",
+        "title": "求助暴涨 3000%！AI 黑客盯上测试库，10 小时拖走 28GB 数据",
+        "url": "https://www.aibase.com/news/33078",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_94b16fb963eb",
+      "title": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+      "url": "https://www.aibase.com/news/33076",
+      "primary_url": "https://www.aibase.com/news/33076",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "816e1cea7f9e61eb909d99d0190638ea4e20b159",
+          "title": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+          "url": "https://www.aibase.com/news/33076",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "816e1cea7f9e61eb909d99d0190638ea4e20b159",
+          "title": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+          "url": "https://www.aibase.com/news/33076",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "816e1cea7f9e61eb909d99d0190638ea4e20b159",
+        "title": "知情人士否认腾讯混元裁员40%，称调整与流动仅涉少数岗位",
+        "url": "https://www.aibase.com/news/33076",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_9bc73f5b8ccc",
+      "title": "老款 Intel Mac 告别官方支持！ChatGPT 与 Codex 明年 1 月停更保障",
+      "url": "https://www.aibase.com/news/33081",
+      "primary_url": "https://www.aibase.com/news/33081",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "8894d3db424fe3fca04d1aad9269610b6b6d6917",
+          "title": "老款 Intel Mac 告别官方支持！ChatGPT 与 Codex 明年 1 月停更保障",
+          "url": "https://www.aibase.com/news/33081",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "8894d3db424fe3fca04d1aad9269610b6b6d6917",
+          "title": "老款 Intel Mac 告别官方支持！ChatGPT 与 Codex 明年 1 月停更保障",
+          "url": "https://www.aibase.com/news/33081",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "8894d3db424fe3fca04d1aad9269610b6b6d6917",
+        "title": "老款 Intel Mac 告别官方支持！ChatGPT 与 Codex 明年 1 月停更保障",
+        "url": "https://www.aibase.com/news/33081",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_20ca92bb9205",
+      "title": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+      "url": "https://www.aibase.com/news/33077",
+      "primary_url": "https://www.aibase.com/news/33077",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "de65b97614ae04f971de3191bcc66136799ef272",
+          "title": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+          "url": "https://www.aibase.com/news/33077",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "de65b97614ae04f971de3191bcc66136799ef272",
+          "title": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+          "url": "https://www.aibase.com/news/33077",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-24T03:01:12.033027Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.812,
+      "importance": 0.812,
+      "importance_score": 0.812,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 1.0,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T03:01:12.033027Z",
+      "latest_at": "2026-12-24T03:01:12.033027Z",
+      "primary_item": {
+        "id": "de65b97614ae04f971de3191bcc66136799ef272",
+        "title": "过日子像在上班？谷歌 AI Studio 负责人吐槽个人智能体狂发通知",
+        "url": "https://www.aibase.com/news/33077",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_693befc70075",
+      "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "primary_url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "aa1387ad32ddf314088ee49c5a20251a8313774c",
-          "title": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-          "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+          "id": "1388d64325efa2acaf1f3951d7ea668636f8567f",
+          "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-21T22:29:48Z"
+          "published_at": "2026-12-23T18:35:45Z"
         }
       ],
       "source_count": 1,
@@ -169,25 +747,25 @@
       ],
       "items": [
         {
-          "id": "aa1387ad32ddf314088ee49c5a20251a8313774c",
-          "title": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-          "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+          "id": "1388d64325efa2acaf1f3951d7ea668636f8567f",
+          "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-21T22:29:48Z"
+          "published_at": "2026-12-23T18:35:45Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8176,
-      "importance": 0.8176,
-      "importance_score": 0.8176,
+      "score": 0.7908,
+      "importance": 0.7908,
+      "importance_score": 0.7908,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.783,
+        "recency": 0.649,
         "story_heat": 0.0
       },
       "category": "official",
@@ -196,32 +774,331 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-21T22:29:48Z",
-      "latest_at": "2026-12-21T22:29:48Z",
+      "earliest_at": "2026-12-23T18:35:45Z",
+      "latest_at": "2026-12-23T18:35:45Z",
       "primary_item": {
-        "id": "aa1387ad32ddf314088ee49c5a20251a8313774c",
-        "title": "github.com 上的电子邮件通知修复 / Email notification fixes on github.com",
-        "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com",
+        "id": "1388d64325efa2acaf1f3951d7ea668636f8567f",
+        "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_17adf294f1b3",
-      "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
-      "url": "https://www.aibase.com/news/33024",
-      "primary_url": "https://www.aibase.com/news/33024",
+      "story_id": "story_a976bd2c9db2",
+      "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+      "url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+      "primary_url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+      "source": "OpenAI Developers",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "847097fded16cf3f6074c977546f5b450e74358f",
+          "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+          "url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+          "source": "OpenAI Developers",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-24T00:21:15Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "OpenAI Developers"
+      ],
+      "items": [
+        {
+          "id": "847097fded16cf3f6074c977546f5b450e74358f",
+          "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+          "url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+          "source": "OpenAI Developers",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-24T00:21:15Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7898,
+      "importance": 0.7898,
+      "importance_score": 0.7898,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8889,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-24T00:21:15Z",
+      "latest_at": "2026-12-24T00:21:15Z",
+      "primary_item": {
+        "id": "847097fded16cf3f6074c977546f5b450e74358f",
+        "title": "OpenAI 改进 ChatGPT 和 Codex 的声音生成能力",
+        "url": "https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4",
+        "source": "OpenAI Developers",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_c1d7c5e824f0",
+      "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+      "url": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7",
+      "primary_url": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7",
+      "source": "Rohan Paul",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "a12a1f4f6df99dff170fcc56202ccf60dd3f674c",
+          "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+          "url": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7",
+          "source": "Rohan Paul",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T21:45:45Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Rohan Paul"
+      ],
+      "items": [
+        {
+          "id": "a12a1f4f6df99dff170fcc56202ccf60dd3f674c",
+          "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+          "url": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7",
+          "source": "Rohan Paul",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T21:45:45Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7682,
+      "importance": 0.7682,
+      "importance_score": 0.7682,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7809,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T21:45:45Z",
+      "latest_at": "2026-12-23T21:45:45Z",
+      "primary_item": {
+        "id": "a12a1f4f6df99dff170fcc56202ccf60dd3f674c",
+        "title": "OpenAI 提议设立联邦机构对最强 AI 模型的智能水平设上限",
+        "url": "https://aihot.news/items/xca9yhc4as0bozcvqhc3r7am7",
+        "source": "Rohan Paul",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_633b7ea5c73f",
+      "title": "Claude Code Projects 支持项目间互相发消息",
+      "url": "https://aihot.news/items/t3bd6x87vubkrwolclmuaofcn",
+      "primary_url": "https://aihot.news/items/t3bd6x87vubkrwolclmuaofcn",
+      "source": "Claude Devs",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "d0bff9c1da965b8948e48723ad6580ea7dec859d",
+          "title": "Claude Code Projects 支持项目间互相发消息",
+          "url": "https://aihot.news/items/t3bd6x87vubkrwolclmuaofcn",
+          "source": "Claude Devs",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T20:01:56Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Claude Devs"
+      ],
+      "items": [
+        {
+          "id": "d0bff9c1da965b8948e48723ad6580ea7dec859d",
+          "title": "Claude Code Projects 支持项目间互相发消息",
+          "url": "https://aihot.news/items/t3bd6x87vubkrwolclmuaofcn",
+          "source": "Claude Devs",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T20:01:56Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7538,
+      "importance": 0.7538,
+      "importance_score": 0.7538,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7088,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T20:01:56Z",
+      "latest_at": "2026-12-23T20:01:56Z",
+      "primary_item": {
+        "id": "d0bff9c1da965b8948e48723ad6580ea7dec859d",
+        "title": "Claude Code Projects 支持项目间互相发消息",
+        "url": "https://aihot.news/items/t3bd6x87vubkrwolclmuaofcn",
+        "source": "Claude Devs",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_01c345042303",
+      "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
+      "url": "https://aihot.news/items/wxcnxpzrzu0zt36y2y83luv1m",
+      "primary_url": "https://aihot.news/items/wxcnxpzrzu0zt36y2y83luv1m",
+      "source": "Boris Cherny",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "4e18ff2c02f379bc127de8c2dc5f982ceac02724",
+          "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
+          "url": "https://aihot.news/items/wxcnxpzrzu0zt36y2y83luv1m",
+          "source": "Boris Cherny",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T19:36:12Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "Boris Cherny"
+      ],
+      "items": [
+        {
+          "id": "4e18ff2c02f379bc127de8c2dc5f982ceac02724",
+          "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
+          "url": "https://aihot.news/items/wxcnxpzrzu0zt36y2y83luv1m",
+          "source": "Boris Cherny",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T19:36:12Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7502,
+      "importance": 0.7502,
+      "importance_score": 0.7502,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.691,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance",
+        "high_importance"
+      ],
+      "earliest_at": "2026-12-23T19:36:12Z",
+      "latest_at": "2026-12-23T19:36:12Z",
+      "primary_item": {
+        "id": "4e18ff2c02f379bc127de8c2dc5f982ceac02724",
+        "title": "Claude Code 作者分享在代码库中用 PRODUCT/DESIGN/SECURITY 文档记录原则的做法",
+        "url": "https://aihot.news/items/wxcnxpzrzu0zt36y2y83luv1m",
+        "source": "Boris Cherny",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_4bd25c560ee3",
+      "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
+      "url": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
+      "primary_url": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
+      "source": "TechCrunch：AI",
+      "source_name": "AI HOT",
+      "sources": [
+        {
+          "id": "1412c5414d0c0735ed10d086fa60061900a2f161",
+          "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
+          "url": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T18:51:10Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch：AI"
+      ],
+      "items": [
+        {
+          "id": "1412c5414d0c0735ed10d086fa60061900a2f161",
+          "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
+          "url": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
+          "source": "TechCrunch：AI",
+          "source_name": "AI HOT",
+          "site_id": "aihot",
+          "published_at": "2026-12-23T18:51:10Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7439,
+      "importance": 0.7439,
+      "importance_score": 0.7439,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.6597,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-23T18:51:10Z",
+      "latest_at": "2026-12-23T18:51:10Z",
+      "primary_item": {
+        "id": "1412c5414d0c0735ed10d086fa60061900a2f161",
+        "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
+        "url": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
+        "source": "TechCrunch：AI",
+        "source_name": "AI HOT"
+      }
+    },
+    {
+      "story_id": "story_af760c83e7ce",
+      "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+      "url": "https://www.aibase.com/news/33073",
+      "primary_url": "https://www.aibase.com/news/33073",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "1eaa2dcee7b8b6636a7c1a424ca9179483c460ae",
-          "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
-          "url": "https://www.aibase.com/news/33024",
+          "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
+          "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "url": "https://www.aibase.com/news/33073",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
+          "published_at": "2026-12-23T18:01:12.033027Z"
         }
       ],
       "source_count": 1,
@@ -230,58 +1107,57 @@
       ],
       "items": [
         {
-          "id": "1eaa2dcee7b8b6636a7c1a424ca9179483c460ae",
-          "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
-          "url": "https://www.aibase.com/news/33024",
+          "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
+          "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "url": "https://www.aibase.com/news/33073",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
+          "published_at": "2026-12-23T18:01:12.033027Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.737,
+      "importance": 0.737,
+      "importance_score": 0.737,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.625,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
+      "earliest_at": "2026-12-23T18:01:12.033027Z",
+      "latest_at": "2026-12-23T18:01:12.033027Z",
       "primary_item": {
-        "id": "1eaa2dcee7b8b6636a7c1a424ca9179483c460ae",
-        "title": "AI 不能盲听同伴指令、删库先问人，Claude 新版“宪法”划定红线",
-        "url": "https://www.aibase.com/news/33024",
+        "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
+        "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+        "url": "https://www.aibase.com/news/33073",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_465d812f9680",
-      "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
-      "url": "https://www.aibase.com/news/33029",
-      "primary_url": "https://www.aibase.com/news/33029",
+      "story_id": "story_dc5033d95f28",
+      "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+      "url": "https://www.aibase.com/news/33071",
+      "primary_url": "https://www.aibase.com/news/33071",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "b33b4b99ff885592f88284f68054e860523b685f",
-          "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
-          "url": "https://www.aibase.com/news/33029",
+          "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
+          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "url": "https://www.aibase.com/news/33071",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
+          "published_at": "2026-12-23T17:01:12.033027Z"
         }
       ],
       "source_count": 1,
@@ -290,938 +1166,37 @@
       ],
       "items": [
         {
-          "id": "b33b4b99ff885592f88284f68054e860523b685f",
-          "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
-          "url": "https://www.aibase.com/news/33029",
+          "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
+          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "url": "https://www.aibase.com/news/33071",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
+          "published_at": "2026-12-23T17:01:12.033027Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
+      "score": 0.7287,
+      "importance": 0.7287,
+      "importance_score": 0.7287,
       "importance_label": "行业动态",
       "importance_breakdown": {
         "source_tier": 0.78,
         "ai_relevance": 1.0,
-        "recency": 1.0,
+        "recency": 0.5833,
         "story_heat": 0.0
       },
       "category": "industry",
       "reasons": [
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
+      "earliest_at": "2026-12-23T17:01:12.033027Z",
+      "latest_at": "2026-12-23T17:01:12.033027Z",
       "primary_item": {
-        "id": "b33b4b99ff885592f88284f68054e860523b685f",
-        "title": "DeepSeek或将推出C端付费功能:告别完全免费，采用按量计费模式",
-        "url": "https://www.aibase.com/news/33029",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_d6463c44e7f5",
-      "title": "Muse AI 收集的提示词将永久留存并投放广告，Meta 广告模式向代理层延伸",
-      "url": "https://www.aibase.com/news/33022",
-      "primary_url": "https://www.aibase.com/news/33022",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "66fe8a184517b803f4b48c83c9e1a7594edff074",
-          "title": "Muse AI 收集的提示词将永久留存并投放广告，Meta 广告模式向代理层延伸",
-          "url": "https://www.aibase.com/news/33022",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "66fe8a184517b803f4b48c83c9e1a7594edff074",
-          "title": "Muse AI 收集的提示词将永久留存并投放广告，Meta 广告模式向代理层延伸",
-          "url": "https://www.aibase.com/news/33022",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "66fe8a184517b803f4b48c83c9e1a7594edff074",
-        "title": "Muse AI 收集的提示词将永久留存并投放广告，Meta 广告模式向代理层延伸",
-        "url": "https://www.aibase.com/news/33022",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_bb5522740754",
-      "title": "OpenAI发布GPT-6.2Cyber并放宽安全限制，ExploitBench Plus跑分领先",
-      "url": "https://www.aibase.com/news/33026",
-      "primary_url": "https://www.aibase.com/news/33026",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "059255c1ed8e98210971806d57117a2da8374924",
-          "title": "OpenAI发布GPT-6.2Cyber并放宽安全限制，ExploitBench Plus跑分领先",
-          "url": "https://www.aibase.com/news/33026",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "059255c1ed8e98210971806d57117a2da8374924",
-          "title": "OpenAI发布GPT-6.2Cyber并放宽安全限制，ExploitBench Plus跑分领先",
-          "url": "https://www.aibase.com/news/33026",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "059255c1ed8e98210971806d57117a2da8374924",
-        "title": "OpenAI发布GPT-6.2Cyber并放宽安全限制，ExploitBench Plus跑分领先",
-        "url": "https://www.aibase.com/news/33026",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_bf31fc02b124",
-      "title": "两天搓出 JS 引擎、从零画 CPU，OpenAI 新模型 GPT-Ada 亮相",
-      "url": "https://www.aibase.com/news/33025",
-      "primary_url": "https://www.aibase.com/news/33025",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "1fc510575841c4d9ac98766ce42add3203651fdc",
-          "title": "两天搓出 JS 引擎、从零画 CPU，OpenAI 新模型 GPT-Ada 亮相",
-          "url": "https://www.aibase.com/news/33025",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "1fc510575841c4d9ac98766ce42add3203651fdc",
-          "title": "两天搓出 JS 引擎、从零画 CPU，OpenAI 新模型 GPT-Ada 亮相",
-          "url": "https://www.aibase.com/news/33025",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "1fc510575841c4d9ac98766ce42add3203651fdc",
-        "title": "两天搓出 JS 引擎、从零画 CPU，OpenAI 新模型 GPT-Ada 亮相",
-        "url": "https://www.aibase.com/news/33025",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_085014e771d0",
-      "title": "亚马逊开放外部 AI 代理选品，Instinct 接入亚马逊导购但下单仍需跳转 Alexa",
-      "url": "https://www.aibase.com/news/33027",
-      "primary_url": "https://www.aibase.com/news/33027",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "ab66e152ba366103032ebf733ff8e87b524ef16d",
-          "title": "亚马逊开放外部 AI 代理选品，Instinct 接入亚马逊导购但下单仍需跳转 Alexa",
-          "url": "https://www.aibase.com/news/33027",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "ab66e152ba366103032ebf733ff8e87b524ef16d",
-          "title": "亚马逊开放外部 AI 代理选品，Instinct 接入亚马逊导购但下单仍需跳转 Alexa",
-          "url": "https://www.aibase.com/news/33027",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "ab66e152ba366103032ebf733ff8e87b524ef16d",
-        "title": "亚马逊开放外部 AI 代理选品，Instinct 接入亚马逊导购但下单仍需跳转 Alexa",
-        "url": "https://www.aibase.com/news/33027",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_4fde56ae7b07",
-      "title": "再致歉求复职后信任，黄仁勋年终信重申 AI 开放与护栏",
-      "url": "https://www.aibase.com/news/33031",
-      "primary_url": "https://www.aibase.com/news/33031",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "204798313bd26191b6b44e2d3f2a6bfa64ac9d78",
-          "title": "再致歉求复职后信任，黄仁勋年终信重申 AI 开放与护栏",
-          "url": "https://www.aibase.com/news/33031",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "204798313bd26191b6b44e2d3f2a6bfa64ac9d78",
-          "title": "再致歉求复职后信任，黄仁勋年终信重申 AI 开放与护栏",
-          "url": "https://www.aibase.com/news/33031",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "204798313bd26191b6b44e2d3f2a6bfa64ac9d78",
-        "title": "再致歉求复职后信任，黄仁勋年终信重申 AI 开放与护栏",
-        "url": "https://www.aibase.com/news/33031",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_c3c81a33e4d2",
-      "title": "加量不加价！Claude 连发两款新模型，一句话能做 3D 打印件",
-      "url": "https://www.aibase.com/news/33028",
-      "primary_url": "https://www.aibase.com/news/33028",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "94a1974bbeaed15c57d341ae5a2cc11553785f39",
-          "title": "加量不加价！Claude 连发两款新模型，一句话能做 3D 打印件",
-          "url": "https://www.aibase.com/news/33028",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "94a1974bbeaed15c57d341ae5a2cc11553785f39",
-          "title": "加量不加价！Claude 连发两款新模型，一句话能做 3D 打印件",
-          "url": "https://www.aibase.com/news/33028",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "94a1974bbeaed15c57d341ae5a2cc11553785f39",
-        "title": "加量不加价！Claude 连发两款新模型，一句话能做 3D 打印件",
-        "url": "https://www.aibase.com/news/33028",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_7fdba22ec414",
-      "title": "同分低能变高能！OpenAI 想用“困惑度”给 AI 限速，却踩了盲点",
-      "url": "https://www.aibase.com/news/33030",
-      "primary_url": "https://www.aibase.com/news/33030",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8616bccf8f7a593479abeafec2acc879d0ea87df",
-          "title": "同分低能变高能！OpenAI 想用“困惑度”给 AI 限速，却踩了盲点",
-          "url": "https://www.aibase.com/news/33030",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8616bccf8f7a593479abeafec2acc879d0ea87df",
-          "title": "同分低能变高能！OpenAI 想用“困惑度”给 AI 限速，却踩了盲点",
-          "url": "https://www.aibase.com/news/33030",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "8616bccf8f7a593479abeafec2acc879d0ea87df",
-        "title": "同分低能变高能！OpenAI 想用“困惑度”给 AI 限速，却踩了盲点",
-        "url": "https://www.aibase.com/news/33030",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_2b99a52f92c6",
-      "title": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
-      "url": "https://www.aibase.com/news/33035",
-      "primary_url": "https://www.aibase.com/news/33035",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c88def008c90f920d11ea0a07c6af59769abd70b",
-          "title": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
-          "url": "https://www.aibase.com/news/33035",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c88def008c90f920d11ea0a07c6af59769abd70b",
-          "title": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
-          "url": "https://www.aibase.com/news/33035",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "c88def008c90f920d11ea0a07c6af59769abd70b",
-        "title": "小鹏Robotaxi“小鹏悠游”正式面向广州公众开放，小程序可体验",
-        "url": "https://www.aibase.com/news/33035",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_d86b6be1241b",
-      "title": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-      "url": "https://www.aibase.com/news/33034",
-      "primary_url": "https://www.aibase.com/news/33034",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "5ec1e68da353d0a25b4a3c74910380133712bb00",
-          "title": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-          "url": "https://www.aibase.com/news/33034",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "5ec1e68da353d0a25b4a3c74910380133712bb00",
-          "title": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-          "url": "https://www.aibase.com/news/33034",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "5ec1e68da353d0a25b4a3c74910380133712bb00",
-        "title": "微软CEO纳德拉发文抨击前沿AI实验室制造安全危机并牟利",
-        "url": "https://www.aibase.com/news/33034",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_6c352fb0d2f3",
-      "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
-      "url": "https://www.aibase.com/news/33037",
-      "primary_url": "https://www.aibase.com/news/33037",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "7ab6da3c31dffe16d9e94bfcd28e007b6785a431",
-          "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
-          "url": "https://www.aibase.com/news/33037",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "7ab6da3c31dffe16d9e94bfcd28e007b6785a431",
-          "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
-          "url": "https://www.aibase.com/news/33037",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "7ab6da3c31dffe16d9e94bfcd28e007b6785a431",
-        "title": "怕 AI“自己卷自己”失控，Anthropic 封锁新模型搞研发 14 天",
-        "url": "https://www.aibase.com/news/33037",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_7b2f8a47a7be",
-      "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
-      "url": "https://www.aibase.com/news/33036",
-      "primary_url": "https://www.aibase.com/news/33036",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "8a29d1fac6f90e963e8c048b58cc4cc238676ae2",
-          "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
-          "url": "https://www.aibase.com/news/33036",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "8a29d1fac6f90e963e8c048b58cc4cc238676ae2",
-          "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
-          "url": "https://www.aibase.com/news/33036",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "8a29d1fac6f90e963e8c048b58cc4cc238676ae2",
-        "title": "月之暗面发布首个Flash模型Kimi K3.2Flash：100万tokens上下文，每百万token输入2元、输出8元",
-        "url": "https://www.aibase.com/news/33036",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_132a1c825df9",
-      "title": "腾讯混元开放Hy4.1flash公测：1/12成本略胜Hy4",
-      "url": "https://www.aibase.com/news/33023",
-      "primary_url": "https://www.aibase.com/news/33023",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "bbfb6cfda39cf048e81d8ec557902c8a10396ccf",
-          "title": "腾讯混元开放Hy4.1flash公测：1/12成本略胜Hy4",
-          "url": "https://www.aibase.com/news/33023",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "bbfb6cfda39cf048e81d8ec557902c8a10396ccf",
-          "title": "腾讯混元开放Hy4.1flash公测：1/12成本略胜Hy4",
-          "url": "https://www.aibase.com/news/33023",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "bbfb6cfda39cf048e81d8ec557902c8a10396ccf",
-        "title": "腾讯混元开放Hy4.1flash公测：1/12成本略胜Hy4",
-        "url": "https://www.aibase.com/news/33023",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_9b6603bc9f98",
-      "title": "谷歌撤回承认AI搜索致点击下降的云博客文章，称系“编辑失误”",
-      "url": "https://www.aibase.com/news/33032",
-      "primary_url": "https://www.aibase.com/news/33032",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c015d814a078c616bf294c35a02499853435b30f",
-          "title": "谷歌撤回承认AI搜索致点击下降的云博客文章，称系“编辑失误”",
-          "url": "https://www.aibase.com/news/33032",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c015d814a078c616bf294c35a02499853435b30f",
-          "title": "谷歌撤回承认AI搜索致点击下降的云博客文章，称系“编辑失误”",
-          "url": "https://www.aibase.com/news/33032",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "c015d814a078c616bf294c35a02499853435b30f",
-        "title": "谷歌撤回承认AI搜索致点击下降的云博客文章，称系“编辑失误”",
-        "url": "https://www.aibase.com/news/33032",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_9b1cbf6576f1",
-      "title": "躺着也能管 AI 写代码！谷歌 Antigravity 原生 App 登陆双端",
-      "url": "https://www.aibase.com/news/33033",
-      "primary_url": "https://www.aibase.com/news/33033",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "176aad0f21bd2548ed08642fad842bfd8b2297c2",
-          "title": "躺着也能管 AI 写代码！谷歌 Antigravity 原生 App 登陆双端",
-          "url": "https://www.aibase.com/news/33033",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "176aad0f21bd2548ed08642fad842bfd8b2297c2",
-          "title": "躺着也能管 AI 写代码！谷歌 Antigravity 原生 App 登陆双端",
-          "url": "https://www.aibase.com/news/33033",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "176aad0f21bd2548ed08642fad842bfd8b2297c2",
-        "title": "躺着也能管 AI 写代码！谷歌 Antigravity 原生 App 登陆双端",
-        "url": "https://www.aibase.com/news/33033",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_cc1fba28854a",
-      "title": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-      "url": "https://www.aibase.com/news/33038",
-      "primary_url": "https://www.aibase.com/news/33038",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "a38549fda5fc5c161c3b90ed66d1c30a6a3eb3a5",
-          "title": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-          "url": "https://www.aibase.com/news/33038",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "a38549fda5fc5c161c3b90ed66d1c30a6a3eb3a5",
-          "title": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-          "url": "https://www.aibase.com/news/33038",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T03:42:14.505178Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.812,
-      "importance": 0.812,
-      "importance_score": 0.812,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 1.0,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T03:42:14.505178Z",
-      "latest_at": "2026-12-22T03:42:14.505178Z",
-      "primary_item": {
-        "id": "a38549fda5fc5c161c3b90ed66d1c30a6a3eb3a5",
-        "title": "险些过敏窒息！千问15次提醒立即就医，山东老师称“被救了一命”",
-        "url": "https://www.aibase.com/news/33038",
+        "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
+        "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+        "url": "https://www.aibase.com/news/33071",
         "source": "AIbase",
         "source_name": "AIbase"
       }
